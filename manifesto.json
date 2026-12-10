@@ -1,0 +1,18 @@
+{
+  "data": "2026-12-10",
+  "arquivos_sha256": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "index.html": "0d3e051b542bf3ac750727c7cd5cfda9808edc31e524b4dfee10b7227f5bb95b",
+    "README.md": "34a142f58ce3e9e2fe960ae0a21e880ebe72837910365151769305e43fe3be12",
+    ".gitignore": "6882d3d7292e34a6ac2f8bae0c2b4189bd415f1269dd99e235572a7cc213044f",
+    "assets/estilo.css": "5e5e1c0533e652edde2b4ad017157157a297f0597d093bbcee9aca2302b79dbd",
+    "ba/solucao-intermediaria/deslocamento_municipal.png": "628e90e4582fe8634a7f462f07a290c033ce80df1f5737c68318a7ff9ff21172",
+    "ba/solucao-intermediaria/index.html": "42316579b7e046728e3fc4e6e58c7b8db5b9c2d6cf45a4aa8c0640ce87cbf78a",
+    "ba/solucao-intermediaria/municipios.geojson": "85b0520fbbdf2644709581b7ae12422e75422d742114b468b664db7054a40533",
+    "ba/solucao-intermediaria/quantidade_distancia.png": "cd018d8fa696b8ac185ffcffc3896d8380f32b48d751136c97cd89139c4dd369",
+    "ba/solucao-intermediaria/solucao.json": "43a32e6cc1722090d12653abb023bd9befe76c0c2e204323405b6abbaf46b740",
+    "ba/solucao-intermediaria/pareto_selecao.png": "44c03f8ffa60971c49abbd54cff4ecff2423e7a8e13a75616d2c4f93e16712ac",
+    "ba/solucao-intermediaria/mapas_atendimento.png": "bcce87f84db3be53c1614f894ed022fb450dfc9019c934ff0f006e151892ca7d",
+    "ba/solucao-intermediaria/deslocamento_municipal.csv": "793a22b24c42a84c60fc88a11ff7a4f66ad7c15becfb411a5c015f7b22626c0f"
+  }
+}
