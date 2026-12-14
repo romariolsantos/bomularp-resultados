@@ -33,3 +33,25 @@ Limites municipais: IBGE, malha municipal da Bahia de 2024, simplificada para ex
 ## Adicionar relatórios
 
 Crie uma pasta por estado e estudo, mantenha seus arquivos associados e adicione um cartão na página inicial. Preserve a data e a identificação do experimento para que cada relatório continue reproduzível.
+
+## Rondônia — 11/12/2026
+
+`ro/comparacao-evolutivos/index.html`: 30 execuções novas, 30 históricas e referência parcial do método exato; certificados estritos e aceitos a 0,001% aparecem separados. `ro/solucao-intermediaria/index.html`: solução intermediária auditada, semente 1026, com 28 fixas e 3 MMUs. Mapas mostram indicadores no município de residência das usuárias.
+
+## Comparação CE — 11/12/2026
+
+`ce/comparacao-evolutivos/index.html` compara 30 execuções históricas, 30 da indireta corrigida e 30 da explícita ajustada. Campanha concluída, 30 pares sem falhas, sementes 1000–1029. Inclui hipervolume, cobertura, tempos e testes exploratórios/pareados. A associação Exec/semente do histórico não foi inferida. `ce/solucao-intermediaria/index.html` abre uma solução auditada da união final.
+
+## Bahia — atualização final de 12/12/2026
+
+`ba/comparacao-evolutivos/index.html`: 30 execuções ajustadas, 30 do controle explícito anterior e 30 históricas do artigo. A solução aberta em `ba/solucao-intermediaria/index.html` foi selecionada da união final e auditada. Não houve publicação remota automática.
+
+
+## MT e TO — resultados finais de 13/12/2026
+
+Instâncias A, baseline; 30 sementes 1000–1029 por método, orçamento de um milhão de avaliações. Relatórios comparativos da versão explícita ajustada com a campanha consolidada, referência parcial do método exato e soluções intermediárias auditadas.
+
+- `mt/comparacao-evolutivos/index.html` e `mt/solucao-intermediaria/index.html`.
+- `to/comparacao-evolutivos/index.html` e `to/solucao-intermediaria/index.html`.
+
+Os tempos usam máquinas diferentes e não representam um ensaio controlado de velocidade. A referência exata é parcial; não é uma fronteira ótima completa. Os mapas atribuem a cor ao município de residência das usuárias. Os novos relatórios estão preparados localmente; a publicação no GitHub continua sendo uma etapa separada.

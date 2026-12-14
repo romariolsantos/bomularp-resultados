@@ -1,0 +1,5731 @@
+{
+  "selection": {
+    "source": "CE/stable_on/semente_1002",
+    "seed": 1002,
+    "index": 39,
+    "selection": "Ponto da união não dominada das 30 execuções ajustadas (1000–1029), mais próximo do centro dos objetivos normalizados pelos extremos dessa união"
+  },
+  "solution": {
+    "fixed_counts": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      31,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      2,
+      0,
+      7,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      1,
+      4,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "allocations": [
+      {
+        "host": 2,
+        "origin": 2,
+        "quantity": 4027
+      },
+      {
+        "host": 2,
+        "origin": 52,
+        "quantity": 345
+      },
+      {
+        "host": 2,
+        "origin": 89,
+        "quantity": 2386
+      },
+      {
+        "host": 3,
+        "origin": 3,
+        "quantity": 3569
+      },
+      {
+        "host": 3,
+        "origin": 41,
+        "quantity": 788
+      },
+      {
+        "host": 3,
+        "origin": 53,
+        "quantity": 725
+      },
+      {
+        "host": 11,
+        "origin": 11,
+        "quantity": 5857
+      },
+      {
+        "host": 12,
+        "origin": 12,
+        "quantity": 5623
+      },
+      {
+        "host": 12,
+        "origin": 59,
+        "quantity": 1278
+      },
+      {
+        "host": 12,
+        "origin": 74,
+        "quantity": 1551
+      },
+      {
+        "host": 12,
+        "origin": 84,
+        "quantity": 622
+      },
+      {
+        "host": 22,
+        "origin": 22,
+        "quantity": 4944
+      },
+      {
+        "host": 22,
+        "origin": 113,
+        "quantity": 2405
+      },
+      {
+        "host": 26,
+        "origin": 13,
+        "quantity": 885
+      },
+      {
+        "host": 26,
+        "origin": 26,
+        "quantity": 2513
+      },
+      {
+        "host": 26,
+        "origin": 68,
+        "quantity": 395
+      },
+      {
+        "host": 26,
+        "origin": 88,
+        "quantity": 1232
+      },
+      {
+        "host": 26,
+        "origin": 120,
+        "quantity": 711
+      },
+      {
+        "host": 26,
+        "origin": 128,
+        "quantity": 811
+      },
+      {
+        "host": 27,
+        "origin": 27,
+        "quantity": 3965
+      },
+      {
+        "host": 28,
+        "origin": 28,
+        "quantity": 2160
+      },
+      {
+        "host": 28,
+        "origin": 105,
+        "quantity": 1290
+      },
+      {
+        "host": 29,
+        "origin": 29,
+        "quantity": 3695
+      },
+      {
+        "host": 30,
+        "origin": 0,
+        "quantity": 688
+      },
+      {
+        "host": 30,
+        "origin": 30,
+        "quantity": 3600
+      },
+      {
+        "host": 30,
+        "origin": 96,
+        "quantity": 570
+      },
+      {
+        "host": 30,
+        "origin": 137,
+        "quantity": 612
+      },
+      {
+        "host": 31,
+        "origin": 25,
+        "quantity": 954
+      },
+      {
+        "host": 31,
+        "origin": 31,
+        "quantity": 4312
+      },
+      {
+        "host": 31,
+        "origin": 45,
+        "quantity": 844
+      },
+      {
+        "host": 32,
+        "origin": 15,
+        "quantity": 1333
+      },
+      {
+        "host": 32,
+        "origin": 32,
+        "quantity": 1992
+      },
+      {
+        "host": 32,
+        "origin": 156,
+        "quantity": 1004
+      },
+      {
+        "host": 33,
+        "origin": 33,
+        "quantity": 5231
+      },
+      {
+        "host": 33,
+        "origin": 35,
+        "quantity": 139
+      },
+      {
+        "host": 40,
+        "origin": 40,
+        "quantity": 5448
+      },
+      {
+        "host": 43,
+        "origin": 43,
+        "quantity": 25303
+      },
+      {
+        "host": 49,
+        "origin": 49,
+        "quantity": 6063
+      },
+      {
+        "host": 49,
+        "origin": 77,
+        "quantity": 1941
+      },
+      {
+        "host": 49,
+        "origin": 78,
+        "quantity": 943
+      },
+      {
+        "host": 50,
+        "origin": 50,
+        "quantity": 9717
+      },
+      {
+        "host": 55,
+        "origin": 55,
+        "quantity": 4500
+      },
+      {
+        "host": 58,
+        "origin": 58,
+        "quantity": 207907
+      },
+      {
+        "host": 63,
+        "origin": 63,
+        "quantity": 3258
+      },
+      {
+        "host": 63,
+        "origin": 106,
+        "quantity": 671
+      },
+      {
+        "host": 67,
+        "origin": 39,
+        "quantity": 247
+      },
+      {
+        "host": 67,
+        "origin": 51,
+        "quantity": 1308
+      },
+      {
+        "host": 67,
+        "origin": 67,
+        "quantity": 2813
+      },
+      {
+        "host": 75,
+        "origin": 75,
+        "quantity": 4901
+      },
+      {
+        "host": 75,
+        "origin": 125,
+        "quantity": 1724
+      },
+      {
+        "host": 76,
+        "origin": 76,
+        "quantity": 7749
+      },
+      {
+        "host": 76,
+        "origin": 99,
+        "quantity": 1804
+      },
+      {
+        "host": 76,
+        "origin": 149,
+        "quantity": 1299
+      },
+      {
+        "host": 80,
+        "origin": 80,
+        "quantity": 2909
+      },
+      {
+        "host": 80,
+        "origin": 81,
+        "quantity": 2809
+      },
+      {
+        "host": 80,
+        "origin": 142,
+        "quantity": 746
+      },
+      {
+        "host": 85,
+        "origin": 66,
+        "quantity": 379
+      },
+      {
+        "host": 85,
+        "origin": 85,
+        "quantity": 3370
+      },
+      {
+        "host": 86,
+        "origin": 86,
+        "quantity": 3147
+      },
+      {
+        "host": 86,
+        "origin": 175,
+        "quantity": 1027
+      },
+      {
+        "host": 87,
+        "origin": 87,
+        "quantity": 6420
+      },
+      {
+        "host": 93,
+        "origin": 54,
+        "quantity": 497
+      },
+      {
+        "host": 93,
+        "origin": 93,
+        "quantity": 2711
+      },
+      {
+        "host": 93,
+        "origin": 139,
+        "quantity": 1142
+      },
+      {
+        "host": 98,
+        "origin": 98,
+        "quantity": 19634
+      },
+      {
+        "host": 101,
+        "origin": 101,
+        "quantity": 4852
+      },
+      {
+        "host": 101,
+        "origin": 151,
+        "quantity": 1515
+      },
+      {
+        "host": 103,
+        "origin": 103,
+        "quantity": 17159
+      },
+      {
+        "host": 104,
+        "origin": 104,
+        "quantity": 6758
+      },
+      {
+        "host": 108,
+        "origin": 108,
+        "quantity": 3124
+      },
+      {
+        "host": 114,
+        "origin": 114,
+        "quantity": 2840
+      },
+      {
+        "host": 114,
+        "origin": 141,
+        "quantity": 484
+      },
+      {
+        "host": 115,
+        "origin": 115,
+        "quantity": 1254
+      },
+      {
+        "host": 116,
+        "origin": 73,
+        "quantity": 85
+      },
+      {
+        "host": 116,
+        "origin": 116,
+        "quantity": 4830
+      },
+      {
+        "host": 122,
+        "origin": 14,
+        "quantity": 831
+      },
+      {
+        "host": 122,
+        "origin": 122,
+        "quantity": 2394
+      },
+      {
+        "host": 122,
+        "origin": 143,
+        "quantity": 860
+      },
+      {
+        "host": 123,
+        "origin": 123,
+        "quantity": 2184
+      },
+      {
+        "host": 123,
+        "origin": 147,
+        "quantity": 1566
+      },
+      {
+        "host": 126,
+        "origin": 47,
+        "quantity": 1435
+      },
+      {
+        "host": 126,
+        "origin": 126,
+        "quantity": 4847
+      },
+      {
+        "host": 127,
+        "origin": 66,
+        "quantity": 1243
+      },
+      {
+        "host": 127,
+        "origin": 127,
+        "quantity": 5515
+      },
+      {
+        "host": 132,
+        "origin": 132,
+        "quantity": 2768
+      },
+      {
+        "host": 132,
+        "origin": 133,
+        "quantity": 2198
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 2461
+      },
+      {
+        "host": 136,
+        "origin": 136,
+        "quantity": 2987
+      },
+      {
+        "host": 138,
+        "origin": 138,
+        "quantity": 2667
+      },
+      {
+        "host": 138,
+        "origin": 178,
+        "quantity": 1090
+      },
+      {
+        "host": 148,
+        "origin": 21,
+        "quantity": 1173
+      },
+      {
+        "host": 148,
+        "origin": 46,
+        "quantity": 816
+      },
+      {
+        "host": 148,
+        "origin": 148,
+        "quantity": 5873
+      },
+      {
+        "host": 150,
+        "origin": 150,
+        "quantity": 5830
+      },
+      {
+        "host": 154,
+        "origin": 94,
+        "quantity": 2428
+      },
+      {
+        "host": 154,
+        "origin": 130,
+        "quantity": 736
+      },
+      {
+        "host": 154,
+        "origin": 154,
+        "quantity": 5546
+      },
+      {
+        "host": 159,
+        "origin": 159,
+        "quantity": 2983
+      },
+      {
+        "host": 160,
+        "origin": 39,
+        "quantity": 955
+      },
+      {
+        "host": 160,
+        "origin": 62,
+        "quantity": 1013
+      },
+      {
+        "host": 160,
+        "origin": 72,
+        "quantity": 1662
+      },
+      {
+        "host": 160,
+        "origin": 160,
+        "quantity": 3128
+      },
+      {
+        "host": 161,
+        "origin": 161,
+        "quantity": 3467
+      },
+      {
+        "host": 166,
+        "origin": 107,
+        "quantity": 2428
+      },
+      {
+        "host": 166,
+        "origin": 166,
+        "quantity": 13935
+      },
+      {
+        "host": 170,
+        "origin": 170,
+        "quantity": 595
+      },
+      {
+        "host": 171,
+        "origin": 17,
+        "quantity": 574
+      },
+      {
+        "host": 171,
+        "origin": 171,
+        "quantity": 4665
+      },
+      {
+        "host": 173,
+        "origin": 173,
+        "quantity": 4895
+      },
+      {
+        "host": 173,
+        "origin": 176,
+        "quantity": 2150
+      },
+      {
+        "host": 174,
+        "origin": 174,
+        "quantity": 3666
+      },
+      {
+        "host": 183,
+        "origin": 183,
+        "quantity": 3620
+      }
+    ],
+    "routes": [
+      {
+        "base": 148,
+        "stops": [
+          91,
+          167,
+          111,
+          53,
+          141,
+          164
+        ],
+        "quantities": {
+          "91": 1348,
+          "167": 1501,
+          "111": 1093,
+          "53": 1,
+          "141": 790,
+          "164": 1960
+        },
+        "distance": 433.399,
+        "time": 101368.399,
+        "users": 6693,
+        "utilization": 99.99250217013889
+      },
+      {
+        "base": 166,
+        "stops": [
+          119,
+          129,
+          69,
+          169,
+          42
+        ],
+        "quantities": {
+          "119": 1101,
+          "129": 500,
+          "69": 1312,
+          "169": 1905,
+          "42": 756
+        },
+        "distance": 421.5041,
+        "time": 84481.5041,
+        "users": 5574,
+        "utilization": 83.3348170178346
+      },
+      {
+        "base": 166,
+        "stops": [
+          109,
+          5,
+          48,
+          117,
+          60
+        ],
+        "quantities": {
+          "109": 996,
+          "5": 807,
+          "48": 1420,
+          "117": 519,
+          "60": 950
+        },
+        "distance": 195.19670000000002,
+        "time": 71025.1967,
+        "users": 4692,
+        "utilization": 70.06115520438763
+      },
+      {
+        "base": 98,
+        "stops": [
+          95,
+          144,
+          24,
+          110
+        ],
+        "quantities": {
+          "95": 1831,
+          "144": 1129,
+          "24": 1550,
+          "110": 1986
+        },
+        "distance": 229.8779,
+        "time": 98029.8779,
+        "users": 6496,
+        "utilization": 96.69929559264521
+      },
+      {
+        "base": 58,
+        "stops": [
+          163,
+          178,
+          10,
+          172,
+          61,
+          135,
+          35,
+          131,
+          104
+        ],
+        "quantities": {
+          "163": 825,
+          "178": 1,
+          "10": 931,
+          "172": 1035,
+          "61": 435,
+          "135": 748,
+          "35": 1002,
+          "131": 724,
+          "104": 978
+        },
+        "distance": 366.8107,
+        "time": 101361.8107,
+        "users": 6679,
+        "utilization": 99.98600329466541
+      },
+      {
+        "base": 166,
+        "stops": [
+          8,
+          87,
+          179,
+          83
+        ],
+        "quantities": {
+          "8": 2362,
+          "87": 1627,
+          "179": 1257,
+          "83": 1471
+        },
+        "distance": 260.9522,
+        "time": 101375.9522,
+        "users": 6717,
+        "utilization": 99.99995284880052
+      },
+      {
+        "base": 58,
+        "stops": [
+          1,
+          152,
+          13,
+          34,
+          23
+        ],
+        "quantities": {
+          "1": 962,
+          "152": 2004,
+          "13": 977,
+          "34": 1198,
+          "23": 1572
+        },
+        "distance": 227.1473,
+        "time": 101372.1473,
+        "users": 6713,
+        "utilization": 99.99619959359218
+      },
+      {
+        "base": 166,
+        "stops": [
+          112,
+          118,
+          105,
+          52,
+          97,
+          180,
+          165
+        ],
+        "quantities": {
+          "112": 854,
+          "118": 1337,
+          "105": 218,
+          "52": 1575,
+          "97": 1407,
+          "180": 848,
+          "165": 450
+        },
+        "distance": 403.4154,
+        "time": 101368.4154,
+        "users": 6689,
+        "utilization": 99.99251834753787
+      },
+      {
+        "base": 58,
+        "stops": [
+          70,
+          140
+        ],
+        "quantities": {
+          "70": 4715,
+          "140": 1696
+        },
+        "distance": 149.4176,
+        "time": 96494.4176,
+        "users": 6411,
+        "utilization": 95.1846764520202
+      },
+      {
+        "base": 148,
+        "stops": [
+          102,
+          90,
+          16,
+          124,
+          71,
+          73
+        ],
+        "quantities": {
+          "102": 1177,
+          "90": 1339,
+          "16": 758,
+          "124": 1847,
+          "71": 832,
+          "73": 737
+        },
+        "distance": 473.3127,
+        "time": 101363.3127,
+        "users": 6690,
+        "utilization": 99.98748490767045
+      },
+      {
+        "base": 98,
+        "stops": [
+          9,
+          4,
+          155,
+          38,
+          44
+        ],
+        "quantities": {
+          "9": 555,
+          "4": 1080,
+          "155": 1074,
+          "38": 1361,
+          "44": 1822
+        },
+        "distance": 419.8191,
+        "time": 89249.8191,
+        "users": 5892,
+        "utilization": 88.03841057054925
+      },
+      {
+        "base": 98,
+        "stops": [
+          19,
+          177,
+          20,
+          79,
+          100
+        ],
+        "quantities": {
+          "19": 1797,
+          "177": 545,
+          "20": 451,
+          "79": 873,
+          "100": 2348
+        },
+        "distance": 286.28999999999996,
+        "time": 90946.29,
+        "users": 6014,
+        "utilization": 89.71185487689394
+      },
+      {
+        "base": 101,
+        "stops": [
+          162,
+          92,
+          82,
+          146,
+          7,
+          168
+        ],
+        "quantities": {
+          "162": 582,
+          "92": 747,
+          "82": 1093,
+          "146": 438,
+          "7": 1090,
+          "168": 2635
+        },
+        "distance": 416.4829,
+        "time": 99731.4829,
+        "users": 6585,
+        "utilization": 98.37780431265784
+      },
+      {
+        "base": 98,
+        "stops": [
+          50,
+          56,
+          182,
+          64,
+          37
+        ],
+        "quantities": {
+          "50": 146,
+          "56": 1367,
+          "182": 3015,
+          "64": 346,
+          "37": 1841
+        },
+        "distance": 197.0616,
+        "time": 101372.0616,
+        "users": 6715,
+        "utilization": 99.99611505681818
+      },
+      {
+        "base": 98,
+        "stops": [
+          158,
+          145,
+          18,
+          6,
+          121
+        ],
+        "quantities": {
+          "158": 1142,
+          "145": 656,
+          "18": 1615,
+          "6": 499,
+          "121": 985
+        },
+        "distance": 258.5403,
+        "time": 74163.5403,
+        "users": 4897,
+        "utilization": 73.15690133759469
+      },
+      {
+        "base": 166,
+        "stops": [
+          157
+        ],
+        "quantities": {
+          "157": 1886
+        },
+        "distance": 73.5392,
+        "time": 28453.5392,
+        "users": 1886,
+        "utilization": 28.067332702020202
+      },
+      {
+        "base": 166,
+        "stops": [
+          57,
+          65,
+          36,
+          181,
+          153
+        ],
+        "quantities": {
+          "57": 1655,
+          "65": 841,
+          "36": 1301,
+          "181": 1225,
+          "153": 1319
+        },
+        "distance": 184.5164,
+        "time": 95749.5164,
+        "users": 6341,
+        "utilization": 94.44988596906565
+      }
+    ],
+    "f1": 1863820.9415999998,
+    "f2": 4997.283099999999
+  },
+  "audit": {
+    "valid": true,
+    "errors": [],
+    "f1": 1863820.9415999998,
+    "f2": 4997.2831,
+    "total_covered": 657212,
+    "fixed_equipment": 130,
+    "mobile_equipment": 17,
+    "mobile_times": [
+      101368.399,
+      84481.5041,
+      71025.1967,
+      98029.8779,
+      101361.8107,
+      101375.9522,
+      101372.1473,
+      101368.4154,
+      96494.4176,
+      101363.3127,
+      89249.8191,
+      90946.29,
+      99731.4829,
+      101372.0616,
+      74163.5403,
+      28453.5392,
+      95749.5164
+    ]
+  },
+  "parameters": {
+    "access": 60,
+    "cap": 6758,
+    "max_leg": 180,
+    "speed": 1,
+    "setup_time": 90,
+    "exam_time": 15,
+    "annual_time": 101376
+  },
+  "municipalities": [
+    {
+      "id": 0,
+      "code": "2300101",
+      "name": "Abaiara",
+      "demand": 688,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 688,
+      "mobile": 0,
+      "travellers": 688,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 32.1618,
+      "max_travel_km": 32.1618,
+      "mean_all_km": 32.1618,
+      "contribution": 22127.3184,
+      "destinations": [
+        {
+          "host": 30,
+          "name": "Brejo Santo",
+          "users": 688,
+          "distance": 32.1618
+        }
+      ],
+      "longitude": -39.04,
+      "latitude": -7.35
+    },
+    {
+      "id": 1,
+      "code": "2300150",
+      "name": "Acarape",
+      "demand": 962,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 962,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.7,
+      "latitude": -4.22
+    },
+    {
+      "id": 2,
+      "code": "2300200",
+      "name": "Acaraú",
+      "demand": 4027,
+      "fixed_units": 1,
+      "fixed_local": 4027,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.11,
+      "latitude": -2.88
+    },
+    {
+      "id": 3,
+      "code": "2300309",
+      "name": "Acopiara",
+      "demand": 3569,
+      "fixed_units": 1,
+      "fixed_local": 3569,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.45,
+      "latitude": -6.09
+    },
+    {
+      "id": 4,
+      "code": "2300408",
+      "name": "Aiuaba",
+      "demand": 1080,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1080,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.12,
+      "latitude": -6.57
+    },
+    {
+      "id": 5,
+      "code": "2300507",
+      "name": "Alcântaras",
+      "demand": 807,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 807,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.54,
+      "latitude": -3.58
+    },
+    {
+      "id": 6,
+      "code": "2300606",
+      "name": "Altaneira",
+      "demand": 499,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 499,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.74,
+      "latitude": -7.0
+    },
+    {
+      "id": 7,
+      "code": "2300705",
+      "name": "Alto Santo",
+      "demand": 1090,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1090,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.27,
+      "latitude": -5.52
+    },
+    {
+      "id": 8,
+      "code": "2300754",
+      "name": "Amontada",
+      "demand": 2362,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 2362,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.83,
+      "latitude": -3.36
+    },
+    {
+      "id": 9,
+      "code": "2300804",
+      "name": "Antonina do Norte",
+      "demand": 555,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 555,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.98,
+      "latitude": -6.77
+    },
+    {
+      "id": 10,
+      "code": "2300903",
+      "name": "Apuiarés",
+      "demand": 931,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 931,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.43,
+      "latitude": -3.94
+    },
+    {
+      "id": 11,
+      "code": "2301000",
+      "name": "Aquiraz",
+      "demand": 5857,
+      "fixed_units": 1,
+      "fixed_local": 5857,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.39,
+      "latitude": -3.9
+    },
+    {
+      "id": 12,
+      "code": "2301109",
+      "name": "Aracati",
+      "demand": 5623,
+      "fixed_units": 2,
+      "fixed_local": 5623,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -37.77,
+      "latitude": -4.56
+    },
+    {
+      "id": 13,
+      "code": "2301208",
+      "name": "Aracoiaba",
+      "demand": 1862,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 885,
+      "mobile": 977,
+      "travellers": 885,
+      "travellers_pct": 47.52953813104189,
+      "mean_travel_km": 12.5637,
+      "max_travel_km": 12.5637,
+      "mean_all_km": 5.9714685821697095,
+      "contribution": 11118.8745,
+      "destinations": [
+        {
+          "host": 26,
+          "name": "Baturité",
+          "users": 885,
+          "distance": 12.5637
+        }
+      ],
+      "longitude": -38.81,
+      "latitude": -4.37
+    },
+    {
+      "id": 14,
+      "code": "2301257",
+      "name": "Ararendá",
+      "demand": 831,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 831,
+      "mobile": 0,
+      "travellers": 831,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 32.5463,
+      "max_travel_km": 32.5463,
+      "mean_all_km": 32.5463,
+      "contribution": 27045.975300000002,
+      "destinations": [
+        {
+          "host": 122,
+          "name": "Nova Russas",
+          "users": 831,
+          "distance": 32.5463
+        }
+      ],
+      "longitude": -40.83,
+      "latitude": -4.75
+    },
+    {
+      "id": 15,
+      "code": "2301307",
+      "name": "Araripe",
+      "demand": 1333,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1333,
+      "mobile": 0,
+      "travellers": 1333,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 34.7158,
+      "max_travel_km": 34.7158,
+      "mean_all_km": 34.7158,
+      "contribution": 46276.161400000005,
+      "destinations": [
+        {
+          "host": 32,
+          "name": "Campos Sales",
+          "users": 1333,
+          "distance": 34.7158
+        }
+      ],
+      "longitude": -40.04,
+      "latitude": -7.21
+    },
+    {
+      "id": 16,
+      "code": "2301406",
+      "name": "Aratuba",
+      "demand": 758,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 758,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.04,
+      "latitude": -4.41
+    },
+    {
+      "id": 17,
+      "code": "2301505",
+      "name": "Arneiroz",
+      "demand": 574,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 574,
+      "mobile": 0,
+      "travellers": 574,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 45.6232,
+      "max_travel_km": 45.6232,
+      "mean_all_km": 45.6232,
+      "contribution": 26187.7168,
+      "destinations": [
+        {
+          "host": 171,
+          "name": "Tauá",
+          "users": 574,
+          "distance": 45.6232
+        }
+      ],
+      "longitude": -40.16,
+      "latitude": -6.32
+    },
+    {
+      "id": 18,
+      "code": "2301604",
+      "name": "Assaré",
+      "demand": 1615,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1615,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.87,
+      "latitude": -6.87
+    },
+    {
+      "id": 19,
+      "code": "2301703",
+      "name": "Aurora",
+      "demand": 1797,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1797,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.96,
+      "latitude": -6.94
+    },
+    {
+      "id": 20,
+      "code": "2301802",
+      "name": "Baixio",
+      "demand": 451,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 451,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.71,
+      "latitude": -6.73
+    },
+    {
+      "id": 21,
+      "code": "2301851",
+      "name": "Banabuiú",
+      "demand": 1173,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1173,
+      "mobile": 0,
+      "travellers": 1173,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 56.51380000000001,
+      "max_travel_km": 56.5138,
+      "mean_all_km": 56.51380000000001,
+      "contribution": 66290.68740000001,
+      "destinations": [
+        {
+          "host": 148,
+          "name": "Quixadá",
+          "users": 1173,
+          "distance": 56.5138
+        }
+      ],
+      "longitude": -38.92,
+      "latitude": -5.3
+    },
+    {
+      "id": 22,
+      "code": "2301901",
+      "name": "Barbalha",
+      "demand": 4944,
+      "fixed_units": 3,
+      "fixed_local": 4944,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.3,
+      "latitude": -7.3
+    },
+    {
+      "id": 23,
+      "code": "2301950",
+      "name": "Barreira",
+      "demand": 1572,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1572,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.64,
+      "latitude": -4.28
+    },
+    {
+      "id": 24,
+      "code": "2302008",
+      "name": "Barro",
+      "demand": 1550,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1550,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.78,
+      "latitude": -7.17
+    },
+    {
+      "id": 25,
+      "code": "2302057",
+      "name": "Barroquinha",
+      "demand": 954,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 954,
+      "mobile": 0,
+      "travellers": 954,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 38.1959,
+      "max_travel_km": 38.1959,
+      "mean_all_km": 38.1959,
+      "contribution": 36438.8886,
+      "destinations": [
+        {
+          "host": 31,
+          "name": "Camocim",
+          "users": 954,
+          "distance": 38.1959
+        }
+      ],
+      "longitude": -41.13,
+      "latitude": -3.01
+    },
+    {
+      "id": 26,
+      "code": "2302107",
+      "name": "Baturité",
+      "demand": 2513,
+      "fixed_units": 1,
+      "fixed_local": 2513,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.88,
+      "latitude": -4.32
+    },
+    {
+      "id": 27,
+      "code": "2302206",
+      "name": "Beberibe",
+      "demand": 3965,
+      "fixed_units": 1,
+      "fixed_local": 3965,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.13,
+      "latitude": -4.17
+    },
+    {
+      "id": 28,
+      "code": "2302305",
+      "name": "Bela Cruz",
+      "demand": 2160,
+      "fixed_units": 1,
+      "fixed_local": 2160,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.16,
+      "latitude": -3.05
+    },
+    {
+      "id": 29,
+      "code": "2302404",
+      "name": "Boa Viagem",
+      "demand": 3695,
+      "fixed_units": 1,
+      "fixed_local": 3695,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.73,
+      "latitude": -5.12
+    },
+    {
+      "id": 30,
+      "code": "2302503",
+      "name": "Brejo Santo",
+      "demand": 3600,
+      "fixed_units": 3,
+      "fixed_local": 3600,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.98,
+      "latitude": -7.49
+    },
+    {
+      "id": 31,
+      "code": "2302602",
+      "name": "Camocim",
+      "demand": 4312,
+      "fixed_units": 1,
+      "fixed_local": 4312,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.84,
+      "latitude": -2.9
+    },
+    {
+      "id": 32,
+      "code": "2302701",
+      "name": "Campos Sales",
+      "demand": 1992,
+      "fixed_units": 1,
+      "fixed_local": 1992,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.37,
+      "latitude": -7.07
+    },
+    {
+      "id": 33,
+      "code": "2302800",
+      "name": "Canindé",
+      "demand": 5231,
+      "fixed_units": 2,
+      "fixed_local": 5231,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.31,
+      "latitude": -4.35
+    },
+    {
+      "id": 34,
+      "code": "2302909",
+      "name": "Capistrano",
+      "demand": 1198,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1198,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.9,
+      "latitude": -4.46
+    },
+    {
+      "id": 35,
+      "code": "2303006",
+      "name": "Caridade",
+      "demand": 1141,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 139,
+      "mobile": 1002,
+      "travellers": 139,
+      "travellers_pct": 12.182296231375986,
+      "mean_travel_km": 22.6249,
+      "max_travel_km": 22.6249,
+      "mean_all_km": 2.7562323400525854,
+      "contribution": 3144.8611,
+      "destinations": [
+        {
+          "host": 33,
+          "name": "Canindé",
+          "users": 139,
+          "distance": 22.6249
+        }
+      ],
+      "longitude": -39.19,
+      "latitude": -4.23
+    },
+    {
+      "id": 36,
+      "code": "2303105",
+      "name": "Cariré",
+      "demand": 1301,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1301,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.47,
+      "latitude": -3.95
+    },
+    {
+      "id": 37,
+      "code": "2303204",
+      "name": "Caririaçu",
+      "demand": 1841,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1841,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.28,
+      "latitude": -7.04
+    },
+    {
+      "id": 38,
+      "code": "2303303",
+      "name": "Cariús",
+      "demand": 1361,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1361,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.49,
+      "latitude": -6.53
+    },
+    {
+      "id": 39,
+      "code": "2303402",
+      "name": "Carnaubal",
+      "demand": 1202,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1202,
+      "mobile": 0,
+      "travellers": 1202,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 19.638700249584023,
+      "max_travel_km": 26.5321,
+      "mean_all_km": 19.638700249584023,
+      "contribution": 23605.717699999997,
+      "destinations": [
+        {
+          "host": 67,
+          "name": "Guaraciaba do Norte",
+          "users": 247,
+          "distance": 26.5321
+        },
+        {
+          "host": 160,
+          "name": "São Benedito",
+          "users": 955,
+          "distance": 17.8558
+        }
+      ],
+      "longitude": -40.94,
+      "latitude": -4.16
+    },
+    {
+      "id": 40,
+      "code": "2303501",
+      "name": "Cascavel",
+      "demand": 5448,
+      "fixed_units": 1,
+      "fixed_local": 5448,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.23,
+      "latitude": -4.13
+    },
+    {
+      "id": 41,
+      "code": "2303600",
+      "name": "Catarina",
+      "demand": 788,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 788,
+      "mobile": 0,
+      "travellers": 788,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 58.667199999999994,
+      "max_travel_km": 58.667199999999994,
+      "mean_all_km": 58.667199999999994,
+      "contribution": 46229.7536,
+      "destinations": [
+        {
+          "host": 3,
+          "name": "Acopiara",
+          "users": 788,
+          "distance": 58.667199999999994
+        }
+      ],
+      "longitude": -39.87,
+      "latitude": -6.13
+    },
+    {
+      "id": 42,
+      "code": "2303659",
+      "name": "Catunda",
+      "demand": 756,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 756,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.2,
+      "latitude": -4.64
+    },
+    {
+      "id": 43,
+      "code": "2303709",
+      "name": "Caucaia",
+      "demand": 25303,
+      "fixed_units": 4,
+      "fixed_local": 25303,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.65,
+      "latitude": -3.73
+    },
+    {
+      "id": 44,
+      "code": "2303808",
+      "name": "Cedro",
+      "demand": 1822,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1822,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.06,
+      "latitude": -6.6
+    },
+    {
+      "id": 45,
+      "code": "2303907",
+      "name": "Chaval",
+      "demand": 844,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 844,
+      "mobile": 0,
+      "travellers": 844,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 52.07490000000001,
+      "max_travel_km": 52.0749,
+      "mean_all_km": 52.07490000000001,
+      "contribution": 43951.2156,
+      "destinations": [
+        {
+          "host": 31,
+          "name": "Camocim",
+          "users": 844,
+          "distance": 52.0749
+        }
+      ],
+      "longitude": -41.24,
+      "latitude": -3.03
+    },
+    {
+      "id": 46,
+      "code": "2303931",
+      "name": "Choró",
+      "demand": 816,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 816,
+      "mobile": 0,
+      "travellers": 816,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 27.3214,
+      "max_travel_km": 27.3214,
+      "mean_all_km": 27.3214,
+      "contribution": 22294.2624,
+      "destinations": [
+        {
+          "host": 148,
+          "name": "Quixadá",
+          "users": 816,
+          "distance": 27.3214
+        }
+      ],
+      "longitude": -39.14,
+      "latitude": -4.84
+    },
+    {
+      "id": 47,
+      "code": "2303956",
+      "name": "Chorozinho",
+      "demand": 1435,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1435,
+      "mobile": 0,
+      "travellers": 1435,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 15.0681,
+      "max_travel_km": 15.068100000000001,
+      "mean_all_km": 15.0681,
+      "contribution": 21622.7235,
+      "destinations": [
+        {
+          "host": 126,
+          "name": "Pacajus",
+          "users": 1435,
+          "distance": 15.068100000000001
+        }
+      ],
+      "longitude": -38.49,
+      "latitude": -4.3
+    },
+    {
+      "id": 48,
+      "code": "2304004",
+      "name": "Coreaú",
+      "demand": 1420,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1420,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.65,
+      "latitude": -3.53
+    },
+    {
+      "id": 49,
+      "code": "2304103",
+      "name": "Crateús",
+      "demand": 6063,
+      "fixed_units": 3,
+      "fixed_local": 6063,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.67,
+      "latitude": -5.17
+    },
+    {
+      "id": 50,
+      "code": "2304202",
+      "name": "Crato",
+      "demand": 9863,
+      "fixed_units": 4,
+      "fixed_local": 9717,
+      "fixed_external": 0,
+      "mobile": 146,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.4,
+      "latitude": -7.23
+    },
+    {
+      "id": 51,
+      "code": "2304236",
+      "name": "Croatá",
+      "demand": 1308,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1308,
+      "mobile": 0,
+      "travellers": 1308,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 35.8314,
+      "max_travel_km": 35.8314,
+      "mean_all_km": 35.8314,
+      "contribution": 46867.4712,
+      "destinations": [
+        {
+          "host": 67,
+          "name": "Guaraciaba do Norte",
+          "users": 1308,
+          "distance": 35.8314
+        }
+      ],
+      "longitude": -40.91,
+      "latitude": -4.4
+    },
+    {
+      "id": 52,
+      "code": "2304251",
+      "name": "Cruz",
+      "demand": 1920,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 345,
+      "mobile": 1575,
+      "travellers": 345,
+      "travellers_pct": 17.96875,
+      "mean_travel_km": 9.9297,
+      "max_travel_km": 9.9297,
+      "mean_all_km": 1.78424296875,
+      "contribution": 3425.7465,
+      "destinations": [
+        {
+          "host": 2,
+          "name": "Acaraú",
+          "users": 345,
+          "distance": 9.9297
+        }
+      ],
+      "longitude": -40.17,
+      "latitude": -2.91
+    },
+    {
+      "id": 53,
+      "code": "2304269",
+      "name": "Deputado Irapuan Pinheiro",
+      "demand": 726,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 725,
+      "mobile": 1,
+      "travellers": 725,
+      "travellers_pct": 99.86225895316804,
+      "mean_travel_km": 34.436,
+      "max_travel_km": 34.436,
+      "mean_all_km": 34.388567493112944,
+      "contribution": 24966.1,
+      "destinations": [
+        {
+          "host": 3,
+          "name": "Acopiara",
+          "users": 725,
+          "distance": 34.436
+        }
+      ],
+      "longitude": -39.26,
+      "latitude": -5.91
+    },
+    {
+      "id": 54,
+      "code": "2304277",
+      "name": "Ereré",
+      "demand": 497,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 497,
+      "mobile": 0,
+      "travellers": 497,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 56.0523,
+      "max_travel_km": 56.0523,
+      "mean_all_km": 56.0523,
+      "contribution": 27857.9931,
+      "destinations": [
+        {
+          "host": 93,
+          "name": "Jaguaribe",
+          "users": 497,
+          "distance": 56.0523
+        }
+      ],
+      "longitude": -38.34,
+      "latitude": -6.03
+    },
+    {
+      "id": 55,
+      "code": "2304285",
+      "name": "Eusébio",
+      "demand": 4500,
+      "fixed_units": 1,
+      "fixed_local": 4500,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.45,
+      "latitude": -3.89
+    },
+    {
+      "id": 56,
+      "code": "2304301",
+      "name": "Farias Brito",
+      "demand": 1367,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1367,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.56,
+      "latitude": -6.93
+    },
+    {
+      "id": 57,
+      "code": "2304350",
+      "name": "Forquilha",
+      "demand": 1655,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1655,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.26,
+      "latitude": -3.79
+    },
+    {
+      "id": 58,
+      "code": "2304400",
+      "name": "Fortaleza",
+      "demand": 207907,
+      "fixed_units": 31,
+      "fixed_local": 207907,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.54,
+      "latitude": -3.71
+    },
+    {
+      "id": 59,
+      "code": "2304459",
+      "name": "Fortim",
+      "demand": 1278,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1278,
+      "mobile": 0,
+      "travellers": 1278,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 19.7057,
+      "max_travel_km": 19.7057,
+      "mean_all_km": 19.7057,
+      "contribution": 25183.8846,
+      "destinations": [
+        {
+          "host": 12,
+          "name": "Aracati",
+          "users": 1278,
+          "distance": 19.7057
+        }
+      ],
+      "longitude": -37.79,
+      "latitude": -4.45
+    },
+    {
+      "id": 60,
+      "code": "2304509",
+      "name": "Frecheirinha",
+      "demand": 950,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 950,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.81,
+      "latitude": -3.75
+    },
+    {
+      "id": 61,
+      "code": "2304608",
+      "name": "General Sampaio",
+      "demand": 435,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 435,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.45,
+      "latitude": -4.05
+    },
+    {
+      "id": 62,
+      "code": "2304657",
+      "name": "Graça",
+      "demand": 1013,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1013,
+      "mobile": 0,
+      "travellers": 1013,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 24.357200000000002,
+      "max_travel_km": 24.357200000000002,
+      "mean_all_km": 24.357200000000002,
+      "contribution": 24673.843600000004,
+      "destinations": [
+        {
+          "host": 160,
+          "name": "São Benedito",
+          "users": 1013,
+          "distance": 24.357200000000002
+        }
+      ],
+      "longitude": -40.75,
+      "latitude": -4.04
+    },
+    {
+      "id": 63,
+      "code": "2304707",
+      "name": "Granja",
+      "demand": 3258,
+      "fixed_units": 1,
+      "fixed_local": 3258,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.82,
+      "latitude": -3.11
+    },
+    {
+      "id": 64,
+      "code": "2304806",
+      "name": "Granjeiro",
+      "demand": 346,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 346,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.21,
+      "latitude": -6.88
+    },
+    {
+      "id": 65,
+      "code": "2304905",
+      "name": "Groaíras",
+      "demand": 841,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 841,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.38,
+      "latitude": -3.91
+    },
+    {
+      "id": 66,
+      "code": "2304954",
+      "name": "Guaiúba",
+      "demand": 1622,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1622,
+      "mobile": 0,
+      "travellers": 1622,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 12.216790012330456,
+      "max_travel_km": 20.5993,
+      "mean_all_km": 12.216790012330456,
+      "contribution": 19815.6334,
+      "destinations": [
+        {
+          "host": 85,
+          "name": "Itaitinga",
+          "users": 379,
+          "distance": 20.5993
+        },
+        {
+          "host": 127,
+          "name": "Pacatuba",
+          "users": 1243,
+          "distance": 9.6609
+        }
+      ],
+      "longitude": -38.63,
+      "latitude": -4.03
+    },
+    {
+      "id": 67,
+      "code": "2305001",
+      "name": "Guaraciaba do Norte",
+      "demand": 2813,
+      "fixed_units": 1,
+      "fixed_local": 2813,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.74,
+      "latitude": -4.16
+    },
+    {
+      "id": 68,
+      "code": "2305100",
+      "name": "Guaramiranga",
+      "demand": 395,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 395,
+      "mobile": 0,
+      "travellers": 395,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 16.5261,
+      "max_travel_km": 16.5261,
+      "mean_all_km": 16.5261,
+      "contribution": 6527.809499999999,
+      "destinations": [
+        {
+          "host": 26,
+          "name": "Baturité",
+          "users": 395,
+          "distance": 16.5261
+        }
+      ],
+      "longitude": -38.93,
+      "latitude": -4.26
+    },
+    {
+      "id": 69,
+      "code": "2305209",
+      "name": "Hidrolândia",
+      "demand": 1312,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1312,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.43,
+      "latitude": -4.4
+    },
+    {
+      "id": 70,
+      "code": "2305233",
+      "name": "Horizonte",
+      "demand": 4715,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 4715,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.49,
+      "latitude": -4.09
+    },
+    {
+      "id": 71,
+      "code": "2305266",
+      "name": "Ibaretama",
+      "demand": 832,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 832,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.75,
+      "latitude": -4.8
+    },
+    {
+      "id": 72,
+      "code": "2305308",
+      "name": "Ibiapina",
+      "demand": 1662,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1662,
+      "mobile": 0,
+      "travellers": 1662,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 15.071,
+      "max_travel_km": 15.071,
+      "mean_all_km": 15.071,
+      "contribution": 25048.002,
+      "destinations": [
+        {
+          "host": 160,
+          "name": "São Benedito",
+          "users": 1662,
+          "distance": 15.071
+        }
+      ],
+      "longitude": -40.88,
+      "latitude": -3.92
+    },
+    {
+      "id": 73,
+      "code": "2305332",
+      "name": "Ibicuitinga",
+      "demand": 822,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 85,
+      "mobile": 737,
+      "travellers": 85,
+      "travellers_pct": 10.340632603406325,
+      "mean_travel_km": 35.99,
+      "max_travel_km": 35.99,
+      "mean_all_km": 3.7215936739659368,
+      "contribution": 3059.15,
+      "destinations": [
+        {
+          "host": 116,
+          "name": "Morada Nova",
+          "users": 85,
+          "distance": 35.99
+        }
+      ],
+      "longitude": -38.63,
+      "latitude": -4.97
+    },
+    {
+      "id": 74,
+      "code": "2305357",
+      "name": "Icapuí",
+      "demand": 1551,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1551,
+      "mobile": 0,
+      "travellers": 1551,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 54.8976,
+      "max_travel_km": 54.8976,
+      "mean_all_km": 54.8976,
+      "contribution": 85146.1776,
+      "destinations": [
+        {
+          "host": 12,
+          "name": "Aracati",
+          "users": 1551,
+          "distance": 54.8976
+        }
+      ],
+      "longitude": -37.35,
+      "latitude": -4.71
+    },
+    {
+      "id": 75,
+      "code": "2305407",
+      "name": "Icó",
+      "demand": 4901,
+      "fixed_units": 2,
+      "fixed_local": 4901,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.86,
+      "latitude": -6.4
+    },
+    {
+      "id": 76,
+      "code": "2305506",
+      "name": "Iguatu",
+      "demand": 7749,
+      "fixed_units": 3,
+      "fixed_local": 7749,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.29,
+      "latitude": -6.35
+    },
+    {
+      "id": 77,
+      "code": "2305605",
+      "name": "Independência",
+      "demand": 1941,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1941,
+      "mobile": 0,
+      "travellers": 1941,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 49.9684,
+      "max_travel_km": 49.9684,
+      "mean_all_km": 49.9684,
+      "contribution": 96988.66440000001,
+      "destinations": [
+        {
+          "host": 49,
+          "name": "Crateús",
+          "users": 1941,
+          "distance": 49.9684
+        }
+      ],
+      "longitude": -40.3,
+      "latitude": -5.39
+    },
+    {
+      "id": 78,
+      "code": "2305654",
+      "name": "Ipaporanga",
+      "demand": 943,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 943,
+      "mobile": 0,
+      "travellers": 943,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 34.985699999999994,
+      "max_travel_km": 34.985699999999994,
+      "mean_all_km": 34.985699999999994,
+      "contribution": 32991.5151,
+      "destinations": [
+        {
+          "host": 49,
+          "name": "Crateús",
+          "users": 943,
+          "distance": 34.985699999999994
+        }
+      ],
+      "longitude": -40.75,
+      "latitude": -4.9
+    },
+    {
+      "id": 79,
+      "code": "2305704",
+      "name": "Ipaumirim",
+      "demand": 873,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 873,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.71,
+      "latitude": -6.78
+    },
+    {
+      "id": 80,
+      "code": "2305803",
+      "name": "Ipu",
+      "demand": 2909,
+      "fixed_units": 1,
+      "fixed_local": 2909,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.71,
+      "latitude": -4.32
+    },
+    {
+      "id": 81,
+      "code": "2305902",
+      "name": "Ipueiras",
+      "demand": 2809,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 2809,
+      "mobile": 0,
+      "travellers": 2809,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 27.1512,
+      "max_travel_km": 27.1512,
+      "mean_all_km": 27.1512,
+      "contribution": 76267.7208,
+      "destinations": [
+        {
+          "host": 80,
+          "name": "Ipu",
+          "users": 2809,
+          "distance": 27.1512
+        }
+      ],
+      "longitude": -40.71,
+      "latitude": -4.54
+    },
+    {
+      "id": 82,
+      "code": "2306009",
+      "name": "Iracema",
+      "demand": 1093,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1093,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.3,
+      "latitude": -5.81
+    },
+    {
+      "id": 83,
+      "code": "2306108",
+      "name": "Irauçuba",
+      "demand": 1471,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1471,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.78,
+      "latitude": -3.74
+    },
+    {
+      "id": 84,
+      "code": "2306207",
+      "name": "Itaiçaba",
+      "demand": 622,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 622,
+      "mobile": 0,
+      "travellers": 622,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 22.177799999999998,
+      "max_travel_km": 22.177799999999998,
+      "mean_all_km": 22.177799999999998,
+      "contribution": 13794.591599999998,
+      "destinations": [
+        {
+          "host": 12,
+          "name": "Aracati",
+          "users": 622,
+          "distance": 22.177799999999998
+        }
+      ],
+      "longitude": -37.82,
+      "latitude": -4.67
+    },
+    {
+      "id": 85,
+      "code": "2306256",
+      "name": "Itaitinga",
+      "demand": 3370,
+      "fixed_units": 1,
+      "fixed_local": 3370,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.52,
+      "latitude": -3.96
+    },
+    {
+      "id": 86,
+      "code": "2306306",
+      "name": "Itapajé",
+      "demand": 3147,
+      "fixed_units": 1,
+      "fixed_local": 3147,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.58,
+      "latitude": -3.68
+    },
+    {
+      "id": 87,
+      "code": "2306405",
+      "name": "Itapipoca",
+      "demand": 8047,
+      "fixed_units": 1,
+      "fixed_local": 6420,
+      "fixed_external": 0,
+      "mobile": 1627,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.57,
+      "latitude": -3.49
+    },
+    {
+      "id": 88,
+      "code": "2306504",
+      "name": "Itapiúna",
+      "demand": 1232,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1232,
+      "mobile": 0,
+      "travellers": 1232,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 34.879599999999996,
+      "max_travel_km": 34.879599999999996,
+      "mean_all_km": 34.879599999999996,
+      "contribution": 42971.667199999996,
+      "destinations": [
+        {
+          "host": 26,
+          "name": "Baturité",
+          "users": 1232,
+          "distance": 34.879599999999996
+        }
+      ],
+      "longitude": -38.92,
+      "latitude": -4.56
+    },
+    {
+      "id": 89,
+      "code": "2306553",
+      "name": "Itarema",
+      "demand": 2386,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 2386,
+      "mobile": 0,
+      "travellers": 2386,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 24.281,
+      "max_travel_km": 24.281,
+      "mean_all_km": 24.281,
+      "contribution": 57934.466,
+      "destinations": [
+        {
+          "host": 2,
+          "name": "Acaraú",
+          "users": 2386,
+          "distance": 24.281
+        }
+      ],
+      "longitude": -39.91,
+      "latitude": -2.92
+    },
+    {
+      "id": 90,
+      "code": "2306603",
+      "name": "Itatira",
+      "demand": 1339,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1339,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.62,
+      "latitude": -4.52
+    },
+    {
+      "id": 91,
+      "code": "2306702",
+      "name": "Jaguaretama",
+      "demand": 1348,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1348,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.76,
+      "latitude": -5.61
+    },
+    {
+      "id": 92,
+      "code": "2306801",
+      "name": "Jaguaribara",
+      "demand": 747,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 747,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.61,
+      "latitude": -5.65
+    },
+    {
+      "id": 93,
+      "code": "2306900",
+      "name": "Jaguaribe",
+      "demand": 2711,
+      "fixed_units": 1,
+      "fixed_local": 2711,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.62,
+      "latitude": -5.89
+    },
+    {
+      "id": 94,
+      "code": "2307007",
+      "name": "Jaguaruana",
+      "demand": 2428,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 2428,
+      "mobile": 0,
+      "travellers": 2428,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 45.7043,
+      "max_travel_km": 45.7043,
+      "mean_all_km": 45.7043,
+      "contribution": 110970.04040000001,
+      "destinations": [
+        {
+          "host": 154,
+          "name": "Russas",
+          "users": 2428,
+          "distance": 45.7043
+        }
+      ],
+      "longitude": -37.78,
+      "latitude": -4.83
+    },
+    {
+      "id": 95,
+      "code": "2307106",
+      "name": "Jardim",
+      "demand": 1831,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1831,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.29,
+      "latitude": -7.58
+    },
+    {
+      "id": 96,
+      "code": "2307205",
+      "name": "Jati",
+      "demand": 570,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 570,
+      "mobile": 0,
+      "travellers": 570,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 27.1958,
+      "max_travel_km": 27.1958,
+      "mean_all_km": 27.1958,
+      "contribution": 15501.606,
+      "destinations": [
+        {
+          "host": 30,
+          "name": "Brejo Santo",
+          "users": 570,
+          "distance": 27.1958
+        }
+      ],
+      "longitude": -39.01,
+      "latitude": -7.68
+    },
+    {
+      "id": 97,
+      "code": "2307254",
+      "name": "Jijoca de Jericoacoara",
+      "demand": 1407,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1407,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.51,
+      "latitude": -2.79
+    },
+    {
+      "id": 98,
+      "code": "2307304",
+      "name": "Juazeiro do Norte",
+      "demand": 19634,
+      "fixed_units": 6,
+      "fixed_local": 19634,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.31,
+      "latitude": -7.21
+    },
+    {
+      "id": 99,
+      "code": "2307403",
+      "name": "Jucás",
+      "demand": 1804,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1804,
+      "mobile": 0,
+      "travellers": 1804,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 33.6481,
+      "max_travel_km": 33.6481,
+      "mean_all_km": 33.6481,
+      "contribution": 60701.172399999996,
+      "destinations": [
+        {
+          "host": 76,
+          "name": "Iguatu",
+          "users": 1804,
+          "distance": 33.6481
+        }
+      ],
+      "longitude": -39.52,
+      "latitude": -6.52
+    },
+    {
+      "id": 100,
+      "code": "2307502",
+      "name": "Lavras da Mangabeira",
+      "demand": 2348,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 2348,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.97,
+      "latitude": -6.75
+    },
+    {
+      "id": 101,
+      "code": "2307601",
+      "name": "Limoeiro do Norte",
+      "demand": 4852,
+      "fixed_units": 2,
+      "fixed_local": 4852,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.09,
+      "latitude": -5.14
+    },
+    {
+      "id": 102,
+      "code": "2307635",
+      "name": "Madalena",
+      "demand": 1177,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1177,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.57,
+      "latitude": -4.85
+    },
+    {
+      "id": 103,
+      "code": "2307650",
+      "name": "Maracanaú",
+      "demand": 17159,
+      "fixed_units": 7,
+      "fixed_local": 17159,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.62,
+      "latitude": -3.87
+    },
+    {
+      "id": 104,
+      "code": "2307700",
+      "name": "Maranguape",
+      "demand": 7736,
+      "fixed_units": 1,
+      "fixed_local": 6758,
+      "fixed_external": 0,
+      "mobile": 978,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.68,
+      "latitude": -3.89
+    },
+    {
+      "id": 105,
+      "code": "2307809",
+      "name": "Marco",
+      "demand": 1508,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1290,
+      "mobile": 218,
+      "travellers": 1290,
+      "travellers_pct": 85.54376657824933,
+      "mean_travel_km": 10.1729,
+      "max_travel_km": 10.1729,
+      "mean_all_km": 8.702281830238727,
+      "contribution": 13123.041000000001,
+      "destinations": [
+        {
+          "host": 28,
+          "name": "Bela Cruz",
+          "users": 1290,
+          "distance": 10.1729
+        }
+      ],
+      "longitude": -40.14,
+      "latitude": -3.12
+    },
+    {
+      "id": 106,
+      "code": "2307908",
+      "name": "Martinópole",
+      "demand": 671,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 671,
+      "mobile": 0,
+      "travellers": 671,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 20.6105,
+      "max_travel_km": 20.6105,
+      "mean_all_km": 20.6105,
+      "contribution": 13829.645499999999,
+      "destinations": [
+        {
+          "host": 63,
+          "name": "Granja",
+          "users": 671,
+          "distance": 20.6105
+        }
+      ],
+      "longitude": -40.69,
+      "latitude": -3.22
+    },
+    {
+      "id": 107,
+      "code": "2308005",
+      "name": "Massapê",
+      "demand": 2428,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 2428,
+      "mobile": 0,
+      "travellers": 2428,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 20.282700000000002,
+      "max_travel_km": 20.282700000000002,
+      "mean_all_km": 20.282700000000002,
+      "contribution": 49246.3956,
+      "destinations": [
+        {
+          "host": 166,
+          "name": "Sobral",
+          "users": 2428,
+          "distance": 20.282700000000002
+        }
+      ],
+      "longitude": -40.34,
+      "latitude": -3.52
+    },
+    {
+      "id": 108,
+      "code": "2308104",
+      "name": "Mauriti",
+      "demand": 3124,
+      "fixed_units": 1,
+      "fixed_local": 3124,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.77,
+      "latitude": -7.38
+    },
+    {
+      "id": 109,
+      "code": "2308203",
+      "name": "Meruoca",
+      "demand": 996,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 996,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.45,
+      "latitude": -3.54
+    },
+    {
+      "id": 110,
+      "code": "2308302",
+      "name": "Milagres",
+      "demand": 1986,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1986,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.94,
+      "latitude": -7.31
+    },
+    {
+      "id": 111,
+      "code": "2308351",
+      "name": "Milhã",
+      "demand": 1093,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1093,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.19,
+      "latitude": -5.67
+    },
+    {
+      "id": 112,
+      "code": "2308377",
+      "name": "Miraíma",
+      "demand": 854,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 854,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.97,
+      "latitude": -3.56
+    },
+    {
+      "id": 113,
+      "code": "2308401",
+      "name": "Missão Velha",
+      "demand": 2405,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 2405,
+      "mobile": 0,
+      "travellers": 2405,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 22.933,
+      "max_travel_km": 22.933,
+      "mean_all_km": 22.933,
+      "contribution": 55153.865,
+      "destinations": [
+        {
+          "host": 22,
+          "name": "Barbalha",
+          "users": 2405,
+          "distance": 22.933
+        }
+      ],
+      "longitude": -39.14,
+      "latitude": -7.25
+    },
+    {
+      "id": 114,
+      "code": "2308500",
+      "name": "Mombaça",
+      "demand": 2840,
+      "fixed_units": 1,
+      "fixed_local": 2840,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.62,
+      "latitude": -5.74
+    },
+    {
+      "id": 115,
+      "code": "2308609",
+      "name": "Monsenhor Tabosa",
+      "demand": 1254,
+      "fixed_units": 1,
+      "fixed_local": 1254,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.06,
+      "latitude": -4.78
+    },
+    {
+      "id": 116,
+      "code": "2308708",
+      "name": "Morada Nova",
+      "demand": 4830,
+      "fixed_units": 1,
+      "fixed_local": 4830,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.37,
+      "latitude": -5.1
+    },
+    {
+      "id": 117,
+      "code": "2308807",
+      "name": "Moraújo",
+      "demand": 519,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 519,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.68,
+      "latitude": -3.46
+    },
+    {
+      "id": 118,
+      "code": "2308906",
+      "name": "Morrinhos",
+      "demand": 1337,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1337,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.12,
+      "latitude": -3.22
+    },
+    {
+      "id": 119,
+      "code": "2309003",
+      "name": "Mucambo",
+      "demand": 1101,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1101,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.74,
+      "latitude": -3.9
+    },
+    {
+      "id": 120,
+      "code": "2309102",
+      "name": "Mulungu",
+      "demand": 711,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 711,
+      "mobile": 0,
+      "travellers": 711,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 20.6597,
+      "max_travel_km": 20.6597,
+      "mean_all_km": 20.6597,
+      "contribution": 14689.0467,
+      "destinations": [
+        {
+          "host": 26,
+          "name": "Baturité",
+          "users": 711,
+          "distance": 20.6597
+        }
+      ],
+      "longitude": -38.99,
+      "latitude": -4.3
+    },
+    {
+      "id": 121,
+      "code": "2309201",
+      "name": "Nova Olinda",
+      "demand": 985,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 985,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.68,
+      "latitude": -7.09
+    },
+    {
+      "id": 122,
+      "code": "2309300",
+      "name": "Nova Russas",
+      "demand": 2394,
+      "fixed_units": 1,
+      "fixed_local": 2394,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.56,
+      "latitude": -4.7
+    },
+    {
+      "id": 123,
+      "code": "2309409",
+      "name": "Novo Oriente",
+      "demand": 2184,
+      "fixed_units": 1,
+      "fixed_local": 2184,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.77,
+      "latitude": -5.53
+    },
+    {
+      "id": 124,
+      "code": "2309458",
+      "name": "Ocara",
+      "demand": 1847,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1847,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.59,
+      "latitude": -4.49
+    },
+    {
+      "id": 125,
+      "code": "2309508",
+      "name": "Orós",
+      "demand": 1724,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1724,
+      "mobile": 0,
+      "travellers": 1724,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 33.4835,
+      "max_travel_km": 33.4835,
+      "mean_all_km": 33.4835,
+      "contribution": 57725.554,
+      "destinations": [
+        {
+          "host": 75,
+          "name": "Icó",
+          "users": 1724,
+          "distance": 33.4835
+        }
+      ],
+      "longitude": -38.91,
+      "latitude": -6.24
+    },
+    {
+      "id": 126,
+      "code": "2309607",
+      "name": "Pacajus",
+      "demand": 4847,
+      "fixed_units": 1,
+      "fixed_local": 4847,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.46,
+      "latitude": -4.17
+    },
+    {
+      "id": 127,
+      "code": "2309706",
+      "name": "Pacatuba",
+      "demand": 5515,
+      "fixed_units": 1,
+      "fixed_local": 5515,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.61,
+      "latitude": -3.98
+    },
+    {
+      "id": 128,
+      "code": "2309805",
+      "name": "Pacoti",
+      "demand": 811,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 811,
+      "mobile": 0,
+      "travellers": 811,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 23.709,
+      "max_travel_km": 23.709,
+      "mean_all_km": 23.709,
+      "contribution": 19227.999,
+      "destinations": [
+        {
+          "host": 26,
+          "name": "Baturité",
+          "users": 811,
+          "distance": 23.709
+        }
+      ],
+      "longitude": -38.92,
+      "latitude": -4.22
+    },
+    {
+      "id": 129,
+      "code": "2309904",
+      "name": "Pacujá",
+      "demand": 500,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 500,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.69,
+      "latitude": -3.98
+    },
+    {
+      "id": 130,
+      "code": "2310001",
+      "name": "Palhano",
+      "demand": 736,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 736,
+      "mobile": 0,
+      "travellers": 736,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 34.6441,
+      "max_travel_km": 34.6441,
+      "mean_all_km": 34.6441,
+      "contribution": 25498.0576,
+      "destinations": [
+        {
+          "host": 154,
+          "name": "Russas",
+          "users": 736,
+          "distance": 34.6441
+        }
+      ],
+      "longitude": -37.95,
+      "latitude": -4.74
+    },
+    {
+      "id": 131,
+      "code": "2310100",
+      "name": "Palmácia",
+      "demand": 724,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 724,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.84,
+      "latitude": -4.15
+    },
+    {
+      "id": 132,
+      "code": "2310209",
+      "name": "Paracuru",
+      "demand": 2768,
+      "fixed_units": 1,
+      "fixed_local": 2768,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.03,
+      "latitude": -3.41
+    },
+    {
+      "id": 133,
+      "code": "2310258",
+      "name": "Paraipaba",
+      "demand": 2198,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 2198,
+      "mobile": 0,
+      "travellers": 2198,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 15.759899999999998,
+      "max_travel_km": 15.7599,
+      "mean_all_km": 15.759899999999998,
+      "contribution": 34640.2602,
+      "destinations": [
+        {
+          "host": 132,
+          "name": "Paracuru",
+          "users": 2198,
+          "distance": 15.7599
+        }
+      ],
+      "longitude": -39.14,
+      "latitude": -3.43
+    },
+    {
+      "id": 134,
+      "code": "2310308",
+      "name": "Parambu",
+      "demand": 2461,
+      "fixed_units": 2,
+      "fixed_local": 2461,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.69,
+      "latitude": -6.21
+    },
+    {
+      "id": 135,
+      "code": "2310407",
+      "name": "Paramoti",
+      "demand": 748,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 748,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.23,
+      "latitude": -4.09
+    },
+    {
+      "id": 136,
+      "code": "2310506",
+      "name": "Pedra Branca",
+      "demand": 2987,
+      "fixed_units": 1,
+      "fixed_local": 2987,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.71,
+      "latitude": -5.45
+    },
+    {
+      "id": 137,
+      "code": "2310605",
+      "name": "Penaforte",
+      "demand": 612,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 612,
+      "mobile": 0,
+      "travellers": 612,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 45.957300000000004,
+      "max_travel_km": 45.957300000000004,
+      "mean_all_km": 45.957300000000004,
+      "contribution": 28125.8676,
+      "destinations": [
+        {
+          "host": 30,
+          "name": "Brejo Santo",
+          "users": 612,
+          "distance": 45.957300000000004
+        }
+      ],
+      "longitude": -39.07,
+      "latitude": -7.82
+    },
+    {
+      "id": 138,
+      "code": "2310704",
+      "name": "Pentecoste",
+      "demand": 2667,
+      "fixed_units": 1,
+      "fixed_local": 2667,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.27,
+      "latitude": -3.79
+    },
+    {
+      "id": 139,
+      "code": "2310803",
+      "name": "Pereiro",
+      "demand": 1142,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1142,
+      "mobile": 0,
+      "travellers": 1142,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 38.273199999999996,
+      "max_travel_km": 38.273199999999996,
+      "mean_all_km": 38.273199999999996,
+      "contribution": 43707.994399999996,
+      "destinations": [
+        {
+          "host": 93,
+          "name": "Jaguaribe",
+          "users": 1142,
+          "distance": 38.273199999999996
+        }
+      ],
+      "longitude": -38.46,
+      "latitude": -6.04
+    },
+    {
+      "id": 140,
+      "code": "2310852",
+      "name": "Pindoretama",
+      "demand": 1696,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1696,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.3,
+      "latitude": -4.02
+    },
+    {
+      "id": 141,
+      "code": "2310902",
+      "name": "Piquet Carneiro",
+      "demand": 1274,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 484,
+      "mobile": 790,
+      "travellers": 484,
+      "travellers_pct": 37.990580847723706,
+      "mean_travel_km": 38.0865,
+      "max_travel_km": 38.0865,
+      "mean_all_km": 14.46928257456829,
+      "contribution": 18433.866,
+      "destinations": [
+        {
+          "host": 114,
+          "name": "Mombaça",
+          "users": 484,
+          "distance": 38.0865
+        }
+      ],
+      "longitude": -39.41,
+      "latitude": -5.8
+    },
+    {
+      "id": 142,
+      "code": "2310951",
+      "name": "Pires Ferreira",
+      "demand": 746,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 746,
+      "mobile": 0,
+      "travellers": 746,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 17.6575,
+      "max_travel_km": 17.6575,
+      "mean_all_km": 17.6575,
+      "contribution": 13172.494999999999,
+      "destinations": [
+        {
+          "host": 80,
+          "name": "Ipu",
+          "users": 746,
+          "distance": 17.6575
+        }
+      ],
+      "longitude": -40.64,
+      "latitude": -4.24
+    },
+    {
+      "id": 143,
+      "code": "2311009",
+      "name": "Poranga",
+      "demand": 860,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 860,
+      "mobile": 0,
+      "travellers": 860,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 45.229699999999994,
+      "max_travel_km": 45.229699999999994,
+      "mean_all_km": 45.229699999999994,
+      "contribution": 38897.541999999994,
+      "destinations": [
+        {
+          "host": 122,
+          "name": "Nova Russas",
+          "users": 860,
+          "distance": 45.229699999999994
+        }
+      ],
+      "longitude": -40.92,
+      "latitude": -4.74
+    },
+    {
+      "id": 144,
+      "code": "2311108",
+      "name": "Porteiras",
+      "demand": 1129,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1129,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.11,
+      "latitude": -7.53
+    },
+    {
+      "id": 145,
+      "code": "2311207",
+      "name": "Potengi",
+      "demand": 656,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 656,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.02,
+      "latitude": -7.09
+    },
+    {
+      "id": 146,
+      "code": "2311231",
+      "name": "Potiretama",
+      "demand": 438,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 438,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.25,
+      "latitude": -5.66
+    },
+    {
+      "id": 147,
+      "code": "2311264",
+      "name": "Quiterianópolis",
+      "demand": 1566,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1566,
+      "mobile": 0,
+      "travellers": 1566,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 44.3054,
+      "max_travel_km": 44.3054,
+      "mean_all_km": 44.3054,
+      "contribution": 69382.2564,
+      "destinations": [
+        {
+          "host": 123,
+          "name": "Novo Oriente",
+          "users": 1566,
+          "distance": 44.3054
+        }
+      ],
+      "longitude": -40.7,
+      "latitude": -5.84
+    },
+    {
+      "id": 148,
+      "code": "2311306",
+      "name": "Quixadá",
+      "demand": 5873,
+      "fixed_units": 2,
+      "fixed_local": 5873,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.01,
+      "latitude": -4.97
+    },
+    {
+      "id": 149,
+      "code": "2311355",
+      "name": "Quixelô",
+      "demand": 1299,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1299,
+      "mobile": 0,
+      "travellers": 1299,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 23.107200000000002,
+      "max_travel_km": 23.107200000000002,
+      "mean_all_km": 23.107200000000002,
+      "contribution": 30016.252800000002,
+      "destinations": [
+        {
+          "host": 76,
+          "name": "Iguatu",
+          "users": 1299,
+          "distance": 23.107200000000002
+        }
+      ],
+      "longitude": -39.2,
+      "latitude": -6.25
+    },
+    {
+      "id": 150,
+      "code": "2311405",
+      "name": "Quixeramobim",
+      "demand": 5830,
+      "fixed_units": 1,
+      "fixed_local": 5830,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.29,
+      "latitude": -5.19
+    },
+    {
+      "id": 151,
+      "code": "2311504",
+      "name": "Quixeré",
+      "demand": 1515,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1515,
+      "mobile": 0,
+      "travellers": 1515,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 16.860599999999998,
+      "max_travel_km": 16.860599999999998,
+      "mean_all_km": 16.860599999999998,
+      "contribution": 25543.808999999997,
+      "destinations": [
+        {
+          "host": 101,
+          "name": "Limoeiro do Norte",
+          "users": 1515,
+          "distance": 16.860599999999998
+        }
+      ],
+      "longitude": -37.98,
+      "latitude": -5.07
+    },
+    {
+      "id": 152,
+      "code": "2311603",
+      "name": "Redenção",
+      "demand": 2004,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 2004,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.73,
+      "latitude": -4.22
+    },
+    {
+      "id": 153,
+      "code": "2311702",
+      "name": "Reriutaba",
+      "demand": 1319,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1319,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.58,
+      "latitude": -4.14
+    },
+    {
+      "id": 154,
+      "code": "2311801",
+      "name": "Russas",
+      "demand": 5546,
+      "fixed_units": 2,
+      "fixed_local": 5546,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -37.97,
+      "latitude": -4.94
+    },
+    {
+      "id": 155,
+      "code": "2311900",
+      "name": "Saboeiro",
+      "demand": 1074,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1074,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.9,
+      "latitude": -6.54
+    },
+    {
+      "id": 156,
+      "code": "2311959",
+      "name": "Salitre",
+      "demand": 1004,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1004,
+      "mobile": 0,
+      "travellers": 1004,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 28.7589,
+      "max_travel_km": 28.7589,
+      "mean_all_km": 28.7589,
+      "contribution": 28873.9356,
+      "destinations": [
+        {
+          "host": 32,
+          "name": "Campos Sales",
+          "users": 1004,
+          "distance": 28.7589
+        }
+      ],
+      "longitude": -40.45,
+      "latitude": -7.28
+    },
+    {
+      "id": 157,
+      "code": "2312007",
+      "name": "Santana do Acaraú",
+      "demand": 1886,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1886,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.21,
+      "latitude": -3.46
+    },
+    {
+      "id": 158,
+      "code": "2312106",
+      "name": "Santana do Cariri",
+      "demand": 1142,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1142,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.73,
+      "latitude": -7.18
+    },
+    {
+      "id": 159,
+      "code": "2312205",
+      "name": "Santa Quitéria",
+      "demand": 2983,
+      "fixed_units": 1,
+      "fixed_local": 2983,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.15,
+      "latitude": -4.33
+    },
+    {
+      "id": 160,
+      "code": "2312304",
+      "name": "São Benedito",
+      "demand": 3128,
+      "fixed_units": 1,
+      "fixed_local": 3128,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.86,
+      "latitude": -4.04
+    },
+    {
+      "id": 161,
+      "code": "2312403",
+      "name": "São Gonçalo do Amarante",
+      "demand": 3467,
+      "fixed_units": 1,
+      "fixed_local": 3467,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.96,
+      "latitude": -3.6
+    },
+    {
+      "id": 162,
+      "code": "2312502",
+      "name": "São João do Jaguaribe",
+      "demand": 582,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 582,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.27,
+      "latitude": -5.27
+    },
+    {
+      "id": 163,
+      "code": "2312601",
+      "name": "São Luís do Curu",
+      "demand": 825,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 825,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.24,
+      "latitude": -3.67
+    },
+    {
+      "id": 164,
+      "code": "2312700",
+      "name": "Senador Pompeu",
+      "demand": 1960,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1960,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.37,
+      "latitude": -5.58
+    },
+    {
+      "id": 165,
+      "code": "2312809",
+      "name": "Senador Sá",
+      "demand": 450,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 450,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.46,
+      "latitude": -3.35
+    },
+    {
+      "id": 166,
+      "code": "2312908",
+      "name": "Sobral",
+      "demand": 13935,
+      "fixed_units": 8,
+      "fixed_local": 13935,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.23,
+      "latitude": -3.67
+    },
+    {
+      "id": 167,
+      "code": "2313005",
+      "name": "Solonópole",
+      "demand": 1501,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1501,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.0,
+      "latitude": -5.73
+    },
+    {
+      "id": 168,
+      "code": "2313104",
+      "name": "Tabuleiro do Norte",
+      "demand": 2635,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 2635,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.13,
+      "latitude": -5.24
+    },
+    {
+      "id": 169,
+      "code": "2313203",
+      "name": "Tamboril",
+      "demand": 1905,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1905,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.32,
+      "latitude": -4.83
+    },
+    {
+      "id": 170,
+      "code": "2313252",
+      "name": "Tarrafas",
+      "demand": 595,
+      "fixed_units": 1,
+      "fixed_local": 595,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.76,
+      "latitude": -6.68
+    },
+    {
+      "id": 171,
+      "code": "2313302",
+      "name": "Tauá",
+      "demand": 4665,
+      "fixed_units": 4,
+      "fixed_local": 4665,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.29,
+      "latitude": -6.0
+    },
+    {
+      "id": 172,
+      "code": "2313351",
+      "name": "Tejuçuoca",
+      "demand": 1035,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1035,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.58,
+      "latitude": -3.98
+    },
+    {
+      "id": 173,
+      "code": "2313401",
+      "name": "Tianguá",
+      "demand": 4895,
+      "fixed_units": 3,
+      "fixed_local": 4895,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.99,
+      "latitude": -3.73
+    },
+    {
+      "id": 174,
+      "code": "2313500",
+      "name": "Trairi",
+      "demand": 3666,
+      "fixed_units": 1,
+      "fixed_local": 3666,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.26,
+      "latitude": -3.27
+    },
+    {
+      "id": 175,
+      "code": "2313559",
+      "name": "Tururu",
+      "demand": 1027,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1027,
+      "mobile": 0,
+      "travellers": 1027,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 26.0025,
+      "max_travel_km": 26.0025,
+      "mean_all_km": 26.0025,
+      "contribution": 26704.5675,
+      "destinations": [
+        {
+          "host": 86,
+          "name": "Itapajé",
+          "users": 1027,
+          "distance": 26.0025
+        }
+      ],
+      "longitude": -39.43,
+      "latitude": -3.58
+    },
+    {
+      "id": 176,
+      "code": "2313609",
+      "name": "Ubajara",
+      "demand": 2150,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 2150,
+      "mobile": 0,
+      "travellers": 2150,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 16.833,
+      "max_travel_km": 16.833,
+      "mean_all_km": 16.833,
+      "contribution": 36190.95,
+      "destinations": [
+        {
+          "host": 173,
+          "name": "Tianguá",
+          "users": 2150,
+          "distance": 16.833
+        }
+      ],
+      "longitude": -40.92,
+      "latitude": -3.85
+    },
+    {
+      "id": 177,
+      "code": "2313708",
+      "name": "Umari",
+      "demand": 545,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 545,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -38.7,
+      "latitude": -6.64
+    },
+    {
+      "id": 178,
+      "code": "2313757",
+      "name": "Umirim",
+      "demand": 1091,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1090,
+      "mobile": 1,
+      "travellers": 1090,
+      "travellers_pct": 99.9083409715857,
+      "mean_travel_km": 22.5781,
+      "max_travel_km": 22.5781,
+      "mean_all_km": 22.557405132905593,
+      "contribution": 24610.129,
+      "destinations": [
+        {
+          "host": 138,
+          "name": "Pentecoste",
+          "users": 1090,
+          "distance": 22.5781
+        }
+      ],
+      "longitude": -39.34,
+      "latitude": -3.67
+    },
+    {
+      "id": 179,
+      "code": "2313807",
+      "name": "Uruburetama",
+      "demand": 1257,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1257,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.5,
+      "latitude": -3.62
+    },
+    {
+      "id": 180,
+      "code": "2313906",
+      "name": "Uruoca",
+      "demand": 848,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 848,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.55,
+      "latitude": -3.31
+    },
+    {
+      "id": 181,
+      "code": "2313955",
+      "name": "Varjota",
+      "demand": 1225,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1225,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -40.47,
+      "latitude": -4.19
+    },
+    {
+      "id": 182,
+      "code": "2314003",
+      "name": "Várzea Alegre",
+      "demand": 3015,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 3015,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -39.29,
+      "latitude": -6.78
+    },
+    {
+      "id": 183,
+      "code": "2314102",
+      "name": "Viçosa do Ceará",
+      "demand": 3620,
+      "fixed_units": 1,
+      "fixed_local": 3620,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -41.09,
+      "latitude": -3.56
+    }
+  ],
+  "total_demand": 657212,
+  "existing": 92,
+  "additional": 55,
+  "fixed_units": 130,
+  "mobile_units": 17,
+  "travellers": 63347,
+  "local_users": 492181,
+  "mobile_users": 101684,
+  "travelling_municipalities": 54,
+  "average_travel_km": 29.422402664688143,
+  "max_travel_km": 58.667199999999994,
+  "fixed_capacity": 878540,
+  "fixed_served": 555528,
+  "fixed_loads": [
+    0,
+    0,
+    6758,
+    5082,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5857,
+    9074,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7349,
+    0,
+    0,
+    0,
+    6547,
+    3965,
+    3450,
+    3695,
+    5470,
+    6110,
+    4329,
+    5370,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5448,
+    0,
+    0,
+    25303,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8947,
+    9717,
+    0,
+    0,
+    0,
+    0,
+    4500,
+    0,
+    0,
+    207907,
+    0,
+    0,
+    0,
+    0,
+    3929,
+    0,
+    0,
+    0,
+    4368,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6625,
+    10852,
+    0,
+    0,
+    0,
+    6464,
+    0,
+    0,
+    0,
+    0,
+    3749,
+    4174,
+    6420,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4350,
+    0,
+    0,
+    0,
+    0,
+    19634,
+    0,
+    0,
+    6367,
+    0,
+    17159,
+    6758,
+    0,
+    0,
+    0,
+    3124,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3324,
+    1254,
+    4915,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4085,
+    3750,
+    0,
+    0,
+    6282,
+    6758,
+    0,
+    0,
+    0,
+    0,
+    4966,
+    0,
+    2461,
+    0,
+    2987,
+    0,
+    3757,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7862,
+    0,
+    5830,
+    0,
+    0,
+    0,
+    8710,
+    0,
+    0,
+    0,
+    0,
+    2983,
+    6758,
+    3467,
+    0,
+    0,
+    0,
+    0,
+    16363,
+    0,
+    0,
+    0,
+    595,
+    5239,
+    0,
+    7045,
+    3666,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3620
+  ],
+  "front": [
+    {
+      "f1": 0.0,
+      "f2": 10741.091999999995
+    },
+    {
+      "f1": 12342.592499999999,
+      "f2": 10606.666899999991
+    },
+    {
+      "f1": 46530.6233,
+      "f2": 10254.603399999995
+    },
+    {
+      "f1": 93699.9969,
+      "f2": 10073.82559999999
+    },
+    {
+      "f1": 106095.63680000001,
+      "f2": 9975.940399999998
+    },
+    {
+      "f1": 130621.9208,
+      "f2": 9885.395199999992
+    },
+    {
+      "f1": 140052.60369999998,
+      "f2": 9448.855899999993
+    },
+    {
+      "f1": 146885.5336,
+      "f2": 9434.365099999995
+    },
+    {
+      "f1": 174047.50919999997,
+      "f2": 9233.51899999999
+    },
+    {
+      "f1": 227886.8139,
+      "f2": 9050.249899999993
+    },
+    {
+      "f1": 277381.3707,
+      "f2": 9044.036599999994
+    },
+    {
+      "f1": 322336.59289999993,
+      "f2": 8978.413199999994
+    },
+    {
+      "f1": 335714.9512,
+      "f2": 8880.494199999994
+    },
+    {
+      "f1": 388262.65799999994,
+      "f2": 8876.627400000001
+    },
+    {
+      "f1": 389448.05240000004,
+      "f2": 8739.430499999997
+    },
+    {
+      "f1": 436334.81719999993,
+      "f2": 8717.165499999994
+    },
+    {
+      "f1": 464359.4344000001,
+      "f2": 8705.752999999993
+    },
+    {
+      "f1": 488746.8836,
+      "f2": 8656.111999999994
+    },
+    {
+      "f1": 511094.8779999999,
+      "f2": 8558.344799999993
+    },
+    {
+      "f1": 527808.2792,
+      "f2": 8508.095499999996
+    },
+    {
+      "f1": 538393.0057000001,
+      "f2": 8430.402499999997
+    },
+    {
+      "f1": 553718.7341,
+      "f2": 8428.055499999995
+    },
+    {
+      "f1": 599171.5327000001,
+      "f2": 8342.788299999997
+    },
+    {
+      "f1": 603405.7081,
+      "f2": 8299.210099999998
+    },
+    {
+      "f1": 613387.244,
+      "f2": 8095.1735999999955
+    },
+    {
+      "f1": 733922.3697,
+      "f2": 8064.826799999998
+    },
+    {
+      "f1": 748456.6163999999,
+      "f2": 8010.437099999996
+    },
+    {
+      "f1": 775189.8962,
+      "f2": 7966.686099999996
+    },
+    {
+      "f1": 778642.6412000002,
+      "f2": 7884.291799999999
+    },
+    {
+      "f1": 787094.5476,
+      "f2": 7672.965599999997
+    },
+    {
+      "f1": 844813.0182999999,
+      "f2": 7580.131199999994
+    },
+    {
+      "f1": 881960.5223,
+      "f2": 7544.9955999999975
+    },
+    {
+      "f1": 895569.1759000003,
+      "f2": 7511.572099999998
+    },
+    {
+      "f1": 908892.3672,
+      "f2": 7488.906599999997
+    },
+    {
+      "f1": 930611.7420999999,
+      "f2": 7408.916399999994
+    },
+    {
+      "f1": 933512.8358,
+      "f2": 7175.906699999997
+    },
+    {
+      "f1": 935511.7643999998,
+      "f2": 7109.126299999998
+    },
+    {
+      "f1": 952841.0585,
+      "f2": 7076.683899999997
+    },
+    {
+      "f1": 1001317.8947,
+      "f2": 7075.0787999999975
+    },
+    {
+      "f1": 1051686.2904000003,
+      "f2": 6823.577599999999
+    },
+    {
+      "f1": 1090130.0478,
+      "f2": 6820.981599999998
+    },
+    {
+      "f1": 1132688.5700000005,
+      "f2": 6567.7964999999995
+    },
+    {
+      "f1": 1243658.6104000006,
+      "f2": 6567.6483
+    },
+    {
+      "f1": 1269744.1327,
+      "f2": 6475.377299999997
+    },
+    {
+      "f1": 1270217.9166,
+      "f2": 6410.545599999998
+    },
+    {
+      "f1": 1286597.9911999996,
+      "f2": 6400.315599999998
+    },
+    {
+      "f1": 1320426.7813,
+      "f2": 6329.767299999997
+    },
+    {
+      "f1": 1349268.7117999997,
+      "f2": 6208.560499999999
+    },
+    {
+      "f1": 1370702.4681999995,
+      "f2": 5892.176899999998
+    },
+    {
+      "f1": 1464426.4377,
+      "f2": 5839.121900000001
+    },
+    {
+      "f1": 1481672.5085999996,
+      "f2": 5838.630699999998
+    },
+    {
+      "f1": 1499066.6978999998,
+      "f2": 5717.942
+    },
+    {
+      "f1": 1562596.2296,
+      "f2": 5554.979899999998
+    },
+    {
+      "f1": 1604911.4006999994,
+      "f2": 5554.698200000001
+    },
+    {
+      "f1": 1617041.1148999997,
+      "f2": 5472.1588
+    },
+    {
+      "f1": 1646808.4725999997,
+      "f2": 5414.973399999997
+    },
+    {
+      "f1": 1659920.1926999998,
+      "f2": 5405.5679999999975
+    },
+    {
+      "f1": 1701622.5672,
+      "f2": 5283.931399999999
+    },
+    {
+      "f1": 1702022.2206,
+      "f2": 5223.332299999997
+    },
+    {
+      "f1": 1715257.4454000003,
+      "f2": 5180.0792999999985
+    },
+    {
+      "f1": 1772939.1667000002,
+      "f2": 5123.757699999998
+    },
+    {
+      "f1": 1795854.3375999993,
+      "f2": 5089.725099999997
+    },
+    {
+      "f1": 1863820.9415999998,
+      "f2": 4997.283099999999
+    },
+    {
+      "f1": 1885776.1424000002,
+      "f2": 4905.852299999999
+    },
+    {
+      "f1": 1914498.5118999998,
+      "f2": 4850.3963
+    },
+    {
+      "f1": 1932330.0291000004,
+      "f2": 4829.552999999997
+    },
+    {
+      "f1": 1941903.3040000005,
+      "f2": 4728.977499999997
+    },
+    {
+      "f1": 1971626.3041000003,
+      "f2": 4727.880499999998
+    },
+    {
+      "f1": 1989810.8860999995,
+      "f2": 4702.6178
+    },
+    {
+      "f1": 1994715.3091,
+      "f2": 4650.4371
+    },
+    {
+      "f1": 2009407.2240000004,
+      "f2": 4481.404999999998
+    },
+    {
+      "f1": 2037901.3240000003,
+      "f2": 4377.1089999999995
+    },
+    {
+      "f1": 2112312.4998,
+      "f2": 4172.046599999999
+    },
+    {
+      "f1": 2186818.1494,
+      "f2": 4124.6044
+    },
+    {
+      "f1": 2191795.4050999996,
+      "f2": 4004.8959999999984
+    },
+    {
+      "f1": 2196135.1009,
+      "f2": 3908.0204999999996
+    },
+    {
+      "f1": 2238505.7431000015,
+      "f2": 3893.9942
+    },
+    {
+      "f1": 2245305.9553999994,
+      "f2": 3768.0414000000005
+    },
+    {
+      "f1": 2273146.0033000014,
+      "f2": 3695.3428
+    },
+    {
+      "f1": 2373942.8438999993,
+      "f2": 3410.1593999999996
+    },
+    {
+      "f1": 2468506.380999998,
+      "f2": 3218.9898999999987
+    },
+    {
+      "f1": 2579195.6535999994,
+      "f2": 3176.756099999999
+    },
+    {
+      "f1": 2583871.230599999,
+      "f2": 3022.285599999999
+    },
+    {
+      "f1": 2626460.4609,
+      "f2": 2976.7634000000003
+    },
+    {
+      "f1": 2668958.2555999984,
+      "f2": 2821.2765999999992
+    },
+    {
+      "f1": 2747214.8992999983,
+      "f2": 2609.8056999999994
+    },
+    {
+      "f1": 2828508.913699998,
+      "f2": 2593.2444999999993
+    },
+    {
+      "f1": 2849599.356999998,
+      "f2": 2517.3147000000004
+    },
+    {
+      "f1": 2858908.5333999963,
+      "f2": 2492.7541
+    },
+    {
+      "f1": 2866047.8232999975,
+      "f2": 2431.1525999999994
+    },
+    {
+      "f1": 2879459.7803999986,
+      "f2": 2312.5258999999996
+    },
+    {
+      "f1": 2897221.0139999986,
+      "f2": 2293.2492
+    },
+    {
+      "f1": 2929463.0064999983,
+      "f2": 2226.3873000000003
+    },
+    {
+      "f1": 2963919.1541,
+      "f2": 2131.0026
+    },
+    {
+      "f1": 2990255.138799997,
+      "f2": 2110.8732
+    },
+    {
+      "f1": 3032577.150499998,
+      "f2": 2060.9882999999995
+    },
+    {
+      "f1": 3039212.8205999965,
+      "f2": 1936.295
+    },
+    {
+      "f1": 3065434.8871999965,
+      "f2": 1911.5720000000001
+    },
+    {
+      "f1": 3067436.779899998,
+      "f2": 1826.1005999999998
+    },
+    {
+      "f1": 3086871.28,
+      "f2": 1725.4958000000001
+    },
+    {
+      "f1": 3105992.3653999977,
+      "f2": 1677.6551000000002
+    },
+    {
+      "f1": 3166555.2019999977,
+      "f2": 1509.7547999999997
+    },
+    {
+      "f1": 3191664.3932999973,
+      "f2": 1378.0048999999997
+    },
+    {
+      "f1": 3257977.2344999975,
+      "f2": 1366.4411000000002
+    },
+    {
+      "f1": 3297958.1113999984,
+      "f2": 1324.0156999999997
+    },
+    {
+      "f1": 3327515.4600999975,
+      "f2": 1313.6970000000001
+    },
+    {
+      "f1": 3347325.0643999977,
+      "f2": 1242.3746999999998
+    },
+    {
+      "f1": 3353291.797399998,
+      "f2": 1129.9307
+    },
+    {
+      "f1": 3357231.6922999998,
+      "f2": 1088.068
+    },
+    {
+      "f1": 3389192.2090999964,
+      "f2": 951.7506
+    },
+    {
+      "f1": 3461892.283899995,
+      "f2": 829.7329
+    },
+    {
+      "f1": 3513837.870099996,
+      "f2": 651.2564
+    },
+    {
+      "f1": 3560158.6753999945,
+      "f2": 586.2650999999998
+    },
+    {
+      "f1": 3560513.2027999973,
+      "f2": 550.8155999999999
+    },
+    {
+      "f1": 3602745.441299997,
+      "f2": 497.69710000000003
+    },
+    {
+      "f1": 3639704.7053999943,
+      "f2": 408.3832
+    },
+    {
+      "f1": 3650012.3012999957,
+      "f2": 300.4942
+    },
+    {
+      "f1": 3677901.195599993,
+      "f2": 280.3679
+    },
+    {
+      "f1": 3728998.721299996,
+      "f2": 168.29860000000002
+    },
+    {
+      "f1": 3771693.110599997,
+      "f2": 163.1875
+    },
+    {
+      "f1": 3774657.9622999956,
+      "f2": 0.0
+    }
+  ],
+  "geometry_source": "IBGE CE Municípios 2024",
+  "choropleth_semantics": "Cor atribuída ao município de residência das usuárias"
+}

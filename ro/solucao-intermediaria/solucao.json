@@ -1,0 +1,1986 @@
+{
+  "selection": {
+    "source": "RO/stable_on/semente_1026",
+    "seed": 1026,
+    "index": 33,
+    "selection": "Ponto da união não dominada das 30 execuções mais próximo do centro dos objetivos normalizados pelos extremos dessa união"
+  },
+  "solution": {
+    "fixed_counts": [
+      0,
+      3,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      1,
+      2,
+      8,
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "allocations": [
+      {
+        "host": 1,
+        "origin": 1,
+        "quantity": 6613
+      },
+      {
+        "host": 1,
+        "origin": 18,
+        "quantity": 255
+      },
+      {
+        "host": 1,
+        "origin": 26,
+        "quantity": 1101
+      },
+      {
+        "host": 3,
+        "origin": 3,
+        "quantity": 6506
+      },
+      {
+        "host": 4,
+        "origin": 4,
+        "quantity": 1194
+      },
+      {
+        "host": 4,
+        "origin": 6,
+        "quantity": 572
+      },
+      {
+        "host": 4,
+        "origin": 42,
+        "quantity": 152
+      },
+      {
+        "host": 5,
+        "origin": 2,
+        "quantity": 458
+      },
+      {
+        "host": 5,
+        "origin": 5,
+        "quantity": 1292
+      },
+      {
+        "host": 7,
+        "origin": 7,
+        "quantity": 750
+      },
+      {
+        "host": 9,
+        "origin": 9,
+        "quantity": 2476
+      },
+      {
+        "host": 9,
+        "origin": 23,
+        "quantity": 1509
+      },
+      {
+        "host": 10,
+        "origin": 10,
+        "quantity": 3572
+      },
+      {
+        "host": 10,
+        "origin": 48,
+        "quantity": 657
+      },
+      {
+        "host": 11,
+        "origin": 11,
+        "quantity": 9038
+      },
+      {
+        "host": 11,
+        "origin": 17,
+        "quantity": 738
+      },
+      {
+        "host": 11,
+        "origin": 49,
+        "quantity": 812
+      },
+      {
+        "host": 14,
+        "origin": 14,
+        "quantity": 2835
+      },
+      {
+        "host": 14,
+        "origin": 40,
+        "quantity": 476
+      },
+      {
+        "host": 14,
+        "origin": 47,
+        "quantity": 347
+      },
+      {
+        "host": 14,
+        "origin": 51,
+        "quantity": 533
+      },
+      {
+        "host": 15,
+        "origin": 15,
+        "quantity": 2586
+      },
+      {
+        "host": 15,
+        "origin": 43,
+        "quantity": 253
+      },
+      {
+        "host": 16,
+        "origin": 16,
+        "quantity": 31492
+      },
+      {
+        "host": 16,
+        "origin": 31,
+        "quantity": 1400
+      },
+      {
+        "host": 19,
+        "origin": 19,
+        "quantity": 4127
+      },
+      {
+        "host": 19,
+        "origin": 28,
+        "quantity": 624
+      },
+      {
+        "host": 19,
+        "origin": 32,
+        "quantity": 261
+      },
+      {
+        "host": 21,
+        "origin": 21,
+        "quantity": 6646
+      },
+      {
+        "host": 30,
+        "origin": 30,
+        "quantity": 605
+      },
+      {
+        "host": 30,
+        "origin": 39,
+        "quantity": 297
+      },
+      {
+        "host": 45,
+        "origin": 45,
+        "quantity": 1022
+      },
+      {
+        "host": 10,
+        "origin": 35,
+        "quantity": 600
+      }
+    ],
+    "routes": [
+      {
+        "base": 3,
+        "stops": [
+          8,
+          33,
+          41,
+          25,
+          0,
+          20,
+          44
+        ],
+        "quantities": {
+          "8": 2057,
+          "33": 546,
+          "41": 281,
+          "25": 813,
+          "0": 1602,
+          "20": 637,
+          "44": 454
+        },
+        "distance": 553.5393684925727,
+        "time": 97033.53936849257,
+        "users": 6390,
+        "utilization": 95.71648059549851
+      },
+      {
+        "base": 16,
+        "stops": [
+          27,
+          39,
+          29,
+          50,
+          12,
+          34,
+          36
+        ],
+        "quantities": {
+          "27": 1823,
+          "39": 549,
+          "29": 297,
+          "50": 580,
+          "12": 2014,
+          "34": 848,
+          "36": 545
+        },
+        "distance": 905.624764641328,
+        "time": 101375.62476464132,
+        "users": 6656,
+        "utilization": 99.99962985779801
+      },
+      {
+        "base": 3,
+        "stops": [
+          19,
+          13,
+          22,
+          46,
+          38,
+          24,
+          17,
+          37
+        ],
+        "quantities": {
+          "19": 1,
+          "13": 1176,
+          "22": 1451,
+          "46": 777,
+          "38": 727,
+          "24": 1087,
+          "17": 939,
+          "37": 515
+        },
+        "distance": 550.0305157094976,
+        "time": 101365.0305157095,
+        "users": 6673,
+        "utilization": 99.98917940706824
+      }
+    ],
+    "f1": 454761.6140438129,
+    "f2": 2009.1946488433985
+  },
+  "audit": {
+    "valid": true,
+    "errors": [],
+    "f1": 454761.6140438129,
+    "f2": 2009.1946488433985,
+    "total_covered": 111518,
+    "fixed_equipment": 28,
+    "mobile_equipment": 3,
+    "mobile_times": [
+      97033.53936849257,
+      101375.62476464132,
+      101365.0305157095
+    ]
+  },
+  "parameters": {
+    "cap": 6758,
+    "access": 60,
+    "max_leg": 180.0,
+    "annual_time": 101376.0,
+    "exam_time": 15.0,
+    "setup_time": 90.0,
+    "speed": 1.0
+  },
+  "municipalities": [
+    {
+      "id": 0,
+      "code": "1100015",
+      "name": "Alta Floresta D'Oeste",
+      "demand": 1602,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1602,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.99,
+      "latitude": -11.92
+    },
+    {
+      "id": 1,
+      "code": "1100023",
+      "name": "Ariquemes",
+      "demand": 6613,
+      "fixed_units": 3,
+      "fixed_local": 6613,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -63.04,
+      "latitude": -9.91
+    },
+    {
+      "id": 2,
+      "code": "1100031",
+      "name": "Cabixi",
+      "demand": 458,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 458,
+      "mobile": 0,
+      "travellers": 458,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 46.8485,
+      "max_travel_km": 46.8485,
+      "mean_all_km": 46.8485,
+      "contribution": 21456.613,
+      "destinations": [
+        {
+          "host": 5,
+          "name": "Colorado do Oeste",
+          "users": 458,
+          "distance": 46.8485
+        }
+      ],
+      "longitude": -60.54,
+      "latitude": -13.49
+    },
+    {
+      "id": 3,
+      "code": "1100049",
+      "name": "Cacoal",
+      "demand": 6506,
+      "fixed_units": 1,
+      "fixed_local": 6506,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.44,
+      "latitude": -11.43
+    },
+    {
+      "id": 4,
+      "code": "1100056",
+      "name": "Cerejeiras",
+      "demand": 1194,
+      "fixed_units": 1,
+      "fixed_local": 1194,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -60.81,
+      "latitude": -13.18
+    },
+    {
+      "id": 5,
+      "code": "1100064",
+      "name": "Colorado do Oeste",
+      "demand": 1292,
+      "fixed_units": 1,
+      "fixed_local": 1292,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -60.54,
+      "latitude": -13.11
+    },
+    {
+      "id": 6,
+      "code": "1100072",
+      "name": "Corumbiara",
+      "demand": 572,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 572,
+      "mobile": 0,
+      "travellers": 572,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 36.5631,
+      "max_travel_km": 36.5631,
+      "mean_all_km": 36.5631,
+      "contribution": 20914.0932,
+      "destinations": [
+        {
+          "host": 4,
+          "name": "Cerejeiras",
+          "users": 572,
+          "distance": 36.5631
+        }
+      ],
+      "longitude": -60.88,
+      "latitude": -12.96
+    },
+    {
+      "id": 7,
+      "code": "1100080",
+      "name": "Costa Marques",
+      "demand": 750,
+      "fixed_units": 1,
+      "fixed_local": 750,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -64.22,
+      "latitude": -12.44
+    },
+    {
+      "id": 8,
+      "code": "1100098",
+      "name": "Espigão D'Oeste",
+      "demand": 2057,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 2057,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.01,
+      "latitude": -11.52
+    },
+    {
+      "id": 9,
+      "code": "1100106",
+      "name": "Guajará-Mirim",
+      "demand": 2476,
+      "fixed_units": 1,
+      "fixed_local": 2476,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -65.33,
+      "latitude": -10.78
+    },
+    {
+      "id": 10,
+      "code": "1100114",
+      "name": "Jaru",
+      "demand": 3572,
+      "fixed_units": 1,
+      "fixed_local": 3572,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -62.46,
+      "latitude": -10.43
+    },
+    {
+      "id": 11,
+      "code": "1100122",
+      "name": "Ji-Paraná",
+      "demand": 9038,
+      "fixed_units": 2,
+      "fixed_local": 9038,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.94,
+      "latitude": -10.88
+    },
+    {
+      "id": 12,
+      "code": "1100130",
+      "name": "Machadinho D'Oeste",
+      "demand": 2014,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 2014,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.98,
+      "latitude": -9.44
+    },
+    {
+      "id": 13,
+      "code": "1100148",
+      "name": "Nova Brasilândia D'Oeste",
+      "demand": 1176,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1176,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -62.33,
+      "latitude": -11.72
+    },
+    {
+      "id": 14,
+      "code": "1100155",
+      "name": "Ouro Preto do Oeste",
+      "demand": 2835,
+      "fixed_units": 1,
+      "fixed_local": 2835,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -62.24,
+      "latitude": -10.71
+    },
+    {
+      "id": 15,
+      "code": "1100189",
+      "name": "Pimenta Bueno",
+      "demand": 2586,
+      "fixed_units": 2,
+      "fixed_local": 2586,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.19,
+      "latitude": -11.67
+    },
+    {
+      "id": 16,
+      "code": "1100205",
+      "name": "Porto Velho",
+      "demand": 31492,
+      "fixed_units": 8,
+      "fixed_local": 31492,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -63.9,
+      "latitude": -8.76
+    },
+    {
+      "id": 17,
+      "code": "1100254",
+      "name": "Presidente Médici",
+      "demand": 1677,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 738,
+      "mobile": 939,
+      "travellers": 738,
+      "travellers_pct": 44.00715563506261,
+      "mean_travel_km": 35.0871,
+      "max_travel_km": 35.0871,
+      "mean_all_km": 15.440834704830054,
+      "contribution": 25894.2798,
+      "destinations": [
+        {
+          "host": 11,
+          "name": "Ji-Paraná",
+          "users": 738,
+          "distance": 35.0871
+        }
+      ],
+      "longitude": -61.9,
+      "latitude": -11.17
+    },
+    {
+      "id": 18,
+      "code": "1100262",
+      "name": "Rio Crespo",
+      "demand": 255,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 255,
+      "mobile": 0,
+      "travellers": 255,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 52.5761,
+      "max_travel_km": 52.5761,
+      "mean_all_km": 52.5761,
+      "contribution": 13406.905499999999,
+      "destinations": [
+        {
+          "host": 1,
+          "name": "Ariquemes",
+          "users": 255,
+          "distance": 52.5761
+        }
+      ],
+      "longitude": -62.9,
+      "latitude": -9.7
+    },
+    {
+      "id": 19,
+      "code": "1100288",
+      "name": "Rolim de Moura",
+      "demand": 4128,
+      "fixed_units": 1,
+      "fixed_local": 4127,
+      "fixed_external": 0,
+      "mobile": 1,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.77,
+      "latitude": -11.73
+    },
+    {
+      "id": 20,
+      "code": "1100296",
+      "name": "Santa Luzia D'Oeste",
+      "demand": 637,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 637,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.77,
+      "latitude": -11.9
+    },
+    {
+      "id": 21,
+      "code": "1100304",
+      "name": "Vilhena",
+      "demand": 6646,
+      "fixed_units": 3,
+      "fixed_local": 6646,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -60.14,
+      "latitude": -12.74
+    },
+    {
+      "id": 22,
+      "code": "1100320",
+      "name": "São Miguel do Guaporé",
+      "demand": 1451,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1451,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -62.68,
+      "latitude": -11.68
+    },
+    {
+      "id": 23,
+      "code": "1100338",
+      "name": "Nova Mamoré",
+      "demand": 1509,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1509,
+      "mobile": 0,
+      "travellers": 1509,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 48.66250000000001,
+      "max_travel_km": 48.6625,
+      "mean_all_km": 48.66250000000001,
+      "contribution": 73431.71250000001,
+      "destinations": [
+        {
+          "host": 9,
+          "name": "Guajará-Mirim",
+          "users": 1509,
+          "distance": 48.6625
+        }
+      ],
+      "longitude": -65.33,
+      "latitude": -10.41
+    },
+    {
+      "id": 24,
+      "code": "1100346",
+      "name": "Alvorada D'Oeste",
+      "demand": 1087,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1087,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -62.38,
+      "latitude": -11.4
+    },
+    {
+      "id": 25,
+      "code": "1100379",
+      "name": "Alto Alegre dos Parecis",
+      "demand": 813,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 813,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.85,
+      "latitude": -12.12
+    },
+    {
+      "id": 26,
+      "code": "1100403",
+      "name": "Alto Paraíso",
+      "demand": 1101,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1101,
+      "mobile": 0,
+      "travellers": 1101,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 59.5028,
+      "max_travel_km": 59.5028,
+      "mean_all_km": 59.5028,
+      "contribution": 65512.582800000004,
+      "destinations": [
+        {
+          "host": 1,
+          "name": "Ariquemes",
+          "users": 1101,
+          "distance": 59.5028
+        }
+      ],
+      "longitude": -63.32,
+      "latitude": -9.71
+    },
+    {
+      "id": 27,
+      "code": "1100452",
+      "name": "Buritis",
+      "demand": 1823,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1823,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -63.82,
+      "latitude": -10.21
+    },
+    {
+      "id": 28,
+      "code": "1100502",
+      "name": "Novo Horizonte do Oeste",
+      "demand": 624,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 624,
+      "mobile": 0,
+      "travellers": 624,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 28.234800000000003,
+      "max_travel_km": 28.2348,
+      "mean_all_km": 28.234800000000003,
+      "contribution": 17618.5152,
+      "destinations": [
+        {
+          "host": 19,
+          "name": "Rolim de Moura",
+          "users": 624,
+          "distance": 28.2348
+        }
+      ],
+      "longitude": -62.0,
+      "latitude": -11.71
+    },
+    {
+      "id": 29,
+      "code": "1100601",
+      "name": "Cacaulândia",
+      "demand": 297,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 297,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -62.89,
+      "latitude": -10.34
+    },
+    {
+      "id": 30,
+      "code": "1100700",
+      "name": "Campo Novo de Rondônia",
+      "demand": 605,
+      "fixed_units": 1,
+      "fixed_local": 605,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -63.62,
+      "latitude": -10.57
+    },
+    {
+      "id": 31,
+      "code": "1100809",
+      "name": "Candeias do Jamari",
+      "demand": 1400,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 1400,
+      "mobile": 0,
+      "travellers": 1400,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 26.420600000000004,
+      "max_travel_km": 26.4206,
+      "mean_all_km": 26.420600000000004,
+      "contribution": 36988.840000000004,
+      "destinations": [
+        {
+          "host": 16,
+          "name": "Porto Velho",
+          "users": 1400,
+          "distance": 26.4206
+        }
+      ],
+      "longitude": -63.7,
+      "latitude": -8.79
+    },
+    {
+      "id": 32,
+      "code": "1100908",
+      "name": "Castanheiras",
+      "demand": 261,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 261,
+      "mobile": 0,
+      "travellers": 261,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 59.2458,
+      "max_travel_km": 59.2458,
+      "mean_all_km": 59.2458,
+      "contribution": 15463.1538,
+      "destinations": [
+        {
+          "host": 19,
+          "name": "Rolim de Moura",
+          "users": 261,
+          "distance": 59.2458
+        }
+      ],
+      "longitude": -61.95,
+      "latitude": -11.42
+    },
+    {
+      "id": 33,
+      "code": "1100924",
+      "name": "Chupinguaia",
+      "demand": 546,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 546,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -60.9,
+      "latitude": -12.55
+    },
+    {
+      "id": 34,
+      "code": "1100940",
+      "name": "Cujubim",
+      "demand": 848,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 848,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -62.58,
+      "latitude": -9.36
+    },
+    {
+      "id": 35,
+      "code": "1101005",
+      "name": "Governador Jorge Teixeira",
+      "demand": 600,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 600,
+      "mobile": 0,
+      "travellers": 600,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 25.6341,
+      "max_travel_km": 25.6341,
+      "mean_all_km": 25.6341,
+      "contribution": 15380.460000000001,
+      "destinations": [
+        {
+          "host": 10,
+          "name": "Jaru",
+          "users": 600,
+          "distance": 25.6341
+        }
+      ],
+      "longitude": -62.73,
+      "latitude": -10.6
+    },
+    {
+      "id": 36,
+      "code": "1101104",
+      "name": "Itapuã do Oeste",
+      "demand": 545,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 545,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -63.18,
+      "latitude": -9.2
+    },
+    {
+      "id": 37,
+      "code": "1101203",
+      "name": "Ministro Andreazza",
+      "demand": 515,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 515,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.51,
+      "latitude": -11.19
+    },
+    {
+      "id": 38,
+      "code": "1101302",
+      "name": "Mirante da Serra",
+      "demand": 727,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 727,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -62.67,
+      "latitude": -11.02
+    },
+    {
+      "id": 39,
+      "code": "1101401",
+      "name": "Monte Negro",
+      "demand": 846,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 297,
+      "mobile": 549,
+      "travellers": 297,
+      "travellers_pct": 35.1063829787234,
+      "mean_travel_km": 51.624,
+      "max_travel_km": 51.624,
+      "mean_all_km": 18.123319148936172,
+      "contribution": 15332.328000000001,
+      "destinations": [
+        {
+          "host": 30,
+          "name": "Campo Novo de Rondônia",
+          "users": 297,
+          "distance": 51.624
+        }
+      ],
+      "longitude": -63.29,
+      "latitude": -10.24
+    },
+    {
+      "id": 40,
+      "code": "1101435",
+      "name": "Nova União",
+      "demand": 476,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 476,
+      "mobile": 0,
+      "travellers": 476,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 45.5355,
+      "max_travel_km": 45.5355,
+      "mean_all_km": 45.5355,
+      "contribution": 21674.898,
+      "destinations": [
+        {
+          "host": 14,
+          "name": "Ouro Preto do Oeste",
+          "users": 476,
+          "distance": 45.5355
+        }
+      ],
+      "longitude": -62.56,
+      "latitude": -10.9
+    },
+    {
+      "id": 41,
+      "code": "1101450",
+      "name": "Parecis",
+      "demand": 281,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 281,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.6,
+      "latitude": -12.17
+    },
+    {
+      "id": 42,
+      "code": "1101468",
+      "name": "Pimenteiras do Oeste",
+      "demand": 152,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 152,
+      "mobile": 0,
+      "travellers": 152,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 53.1963,
+      "max_travel_km": 53.1963,
+      "mean_all_km": 53.1963,
+      "contribution": 8085.8376,
+      "destinations": [
+        {
+          "host": 4,
+          "name": "Cerejeiras",
+          "users": 152,
+          "distance": 53.1963
+        }
+      ],
+      "longitude": -61.04,
+      "latitude": -13.48
+    },
+    {
+      "id": 43,
+      "code": "1101476",
+      "name": "Primavera de Rondônia",
+      "demand": 253,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 253,
+      "mobile": 0,
+      "travellers": 253,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 28.147,
+      "max_travel_km": 28.147,
+      "mean_all_km": 28.147,
+      "contribution": 7121.191,
+      "destinations": [
+        {
+          "host": 15,
+          "name": "Pimenta Bueno",
+          "users": 253,
+          "distance": 28.147
+        }
+      ],
+      "longitude": -61.32,
+      "latitude": -11.82
+    },
+    {
+      "id": 44,
+      "code": "1101484",
+      "name": "São Felipe D'Oeste",
+      "demand": 454,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 454,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.5,
+      "latitude": -11.9
+    },
+    {
+      "id": 45,
+      "code": "1101492",
+      "name": "São Francisco do Guaporé",
+      "demand": 1022,
+      "fixed_units": 1,
+      "fixed_local": 1022,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -63.56,
+      "latitude": -12.06
+    },
+    {
+      "id": 46,
+      "code": "1101500",
+      "name": "Seringueiras",
+      "demand": 777,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 777,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -63.03,
+      "latitude": -11.79
+    },
+    {
+      "id": 47,
+      "code": "1101559",
+      "name": "Teixeirópolis",
+      "demand": 347,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 347,
+      "mobile": 0,
+      "travellers": 347,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 30.7192,
+      "max_travel_km": 30.7192,
+      "mean_all_km": 30.7192,
+      "contribution": 10659.5624,
+      "destinations": [
+        {
+          "host": 14,
+          "name": "Ouro Preto do Oeste",
+          "users": 347,
+          "distance": 30.7192
+        }
+      ],
+      "longitude": -62.24,
+      "latitude": -10.91
+    },
+    {
+      "id": 48,
+      "code": "1101609",
+      "name": "Theobroma",
+      "demand": 657,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 657,
+      "mobile": 0,
+      "travellers": 657,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 32.9319,
+      "max_travel_km": 32.9319,
+      "mean_all_km": 32.9319,
+      "contribution": 21636.258299999998,
+      "destinations": [
+        {
+          "host": 10,
+          "name": "Jaru",
+          "users": 657,
+          "distance": 32.9319
+        }
+      ],
+      "longitude": -62.35,
+      "latitude": -10.24
+    },
+    {
+      "id": 49,
+      "code": "1101708",
+      "name": "Urupá",
+      "demand": 812,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 812,
+      "mobile": 0,
+      "travellers": 812,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 55.2905325662721,
+      "max_travel_km": 55.2905325662721,
+      "mean_all_km": 55.2905325662721,
+      "contribution": 44895.912443812944,
+      "destinations": [
+        {
+          "host": 11,
+          "name": "Ji-Paraná",
+          "users": 812,
+          "distance": 55.2905325662721
+        }
+      ],
+      "longitude": -62.37,
+      "latitude": -11.12
+    },
+    {
+      "id": 50,
+      "code": "1101757",
+      "name": "Vale do Anari",
+      "demand": 580,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 580,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -62.18,
+      "latitude": -9.86
+    },
+    {
+      "id": 51,
+      "code": "1101807",
+      "name": "Vale do Paraíso",
+      "demand": 533,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 533,
+      "mobile": 0,
+      "travellers": 533,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 36.1885,
+      "max_travel_km": 36.1885,
+      "mean_all_km": 36.1885,
+      "contribution": 19288.4705,
+      "destinations": [
+        {
+          "host": 14,
+          "name": "Ouro Preto do Oeste",
+          "users": 533,
+          "distance": 36.1885
+        }
+      ],
+      "longitude": -62.13,
+      "latitude": -10.44
+    }
+  ],
+  "total_demand": 111518,
+  "existing": 22,
+  "additional": 9,
+  "fixed_units": 28,
+  "mobile_units": 3,
+  "travellers": 11045,
+  "local_users": 80754,
+  "mobile_users": 19719,
+  "travelling_municipalities": 18,
+  "average_travel_km": 41.173527754079934,
+  "max_travel_km": 59.5028,
+  "fixed_capacity": 189224,
+  "fixed_served": 91799,
+  "fixed_loads": [
+    0,
+    7969,
+    0,
+    6506,
+    1918,
+    1750,
+    0,
+    750,
+    0,
+    3985,
+    4829,
+    10588,
+    0,
+    0,
+    4191,
+    2839,
+    32892,
+    0,
+    0,
+    5012,
+    0,
+    6646,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    902,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1022,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "front": [
+    {
+      "f1": 0.0,
+      "f2": 3268.8703159380743
+    },
+    {
+      "f1": 230.7069,
+      "f2": 3223.909194185684
+    },
+    {
+      "f1": 7351.8979,
+      "f2": 3199.462191727163
+    },
+    {
+      "f1": 17780.7534,
+      "f2": 3197.478034045336
+    },
+    {
+      "f1": 20528.0965,
+      "f2": 3192.6770917271638
+    },
+    {
+      "f1": 21139.189599999998,
+      "f2": 3182.7361917271633
+    },
+    {
+      "f1": 33373.2498,
+      "f2": 3180.474391727164
+    },
+    {
+      "f1": 34315.388199999994,
+      "f2": 3175.9510917271637
+    },
+    {
+      "f1": 36288.9427,
+      "f2": 3168.071291727163
+    },
+    {
+      "f1": 42814.0876,
+      "f2": 3163.7483917271634
+    },
+    {
+      "f1": 49506.254199999996,
+      "f2": 3147.3057917271635
+    },
+    {
+      "f1": 57393.91709999999,
+      "f2": 3137.97029554411
+    },
+    {
+      "f1": 61592.26149999999,
+      "f2": 3135.9500917271635
+    },
+    {
+      "f1": 68079.33138981175,
+      "f2": 3105.577501145184
+    },
+    {
+      "f1": 75200.52238981174,
+      "f2": 3081.1304986866635
+    },
+    {
+      "f1": 85901.54849999999,
+      "f2": 3073.63878580416
+    },
+    {
+      "f1": 88987.81408981174,
+      "f2": 3064.404498686664
+    },
+    {
+      "f1": 94531.96889999999,
+      "f2": 3054.65098580416
+    },
+    {
+      "f1": 98604.56619999999,
+      "f2": 3039.992420325786
+    },
+    {
+      "f1": 105725.7572,
+      "f2": 3015.5454178672653
+    },
+    {
+      "f1": 111649.04379999998,
+      "f2": 3014.5305706648714
+    },
+    {
+      "f1": 114067.72,
+      "f2": 3013.900120325786
+    },
+    {
+      "f1": 117558.3256,
+      "f2": 2978.7562756467605
+    },
+    {
+      "f1": 120790.41949999999,
+      "f2": 2926.1945605672786
+    },
+    {
+      "f1": 124295.96929999998,
+      "f2": 2890.3671611820655
+    },
+    {
+      "f1": 124513.10029999999,
+      "f2": 2875.632662533431
+    },
+    {
+      "f1": 124735.7006,
+      "f2": 2875.3499625334316
+    },
+    {
+      "f1": 124950.55359999998,
+      "f2": 2792.0971611820655
+    },
+    {
+      "f1": 127500.6586,
+      "f2": 2776.4414682863917
+    },
+    {
+      "f1": 130049.94079999998,
+      "f2": 2742.0558625334315
+    },
+    {
+      "f1": 132600.0458,
+      "f2": 2726.4001696377563
+    },
+    {
+      "f1": 136803.18209999998,
+      "f2": 2717.6088600749104
+    },
+    {
+      "f1": 138227.51179999998,
+      "f2": 2707.486701145184
+    },
+    {
+      "f1": 139721.23679999996,
+      "f2": 2683.039698686663
+    },
+    {
+      "f1": 149461.08179999999,
+      "f2": 2666.313698686663
+    },
+    {
+      "f1": 161396.13479999994,
+      "f2": 2664.0518986866628
+    },
+    {
+      "f1": 171135.97979999997,
+      "f2": 2647.3258986866626
+    },
+    {
+      "f1": 180959.70999999996,
+      "f2": 2620.7495696377564
+    },
+    {
+      "f1": 181808.22269999998,
+      "f2": 2619.2765049964296
+    },
+    {
+      "f1": 183325.01779999997,
+      "f2": 2604.504204996429
+    },
+    {
+      "f1": 184657.15689999997,
+      "f2": 2601.060661182066
+    },
+    {
+      "f1": 184841.47209999998,
+      "f2": 2586.3261625334317
+    },
+    {
+      "f1": 188080.90099999995,
+      "f2": 2577.389098686663
+    },
+    {
+      "f1": 188240.0898,
+      "f2": 2569.197404996429
+    },
+    {
+      "f1": 189756.54409999997,
+      "f2": 2551.0193625334314
+    },
+    {
+      "f1": 192306.64909999998,
+      "f2": 2535.3636696377566
+    },
+    {
+      "f1": 195361.28079999998,
+      "f2": 2525.836934045336
+    },
+    {
+      "f1": 197934.1151,
+      "f2": 2516.450201145184
+    },
+    {
+      "f1": 199427.84009999997,
+      "f2": 2492.0031986866634
+    },
+    {
+      "f1": 209167.68509999997,
+      "f2": 2475.2771986866633
+    },
+    {
+      "f1": 221102.7381,
+      "f2": 2473.0153986866635
+    },
+    {
+      "f1": 230842.58309999996,
+      "f2": 2456.289398686663
+    },
+    {
+      "f1": 253071.77549999996,
+      "f2": 2449.988444925961
+    },
+    {
+      "f1": 260192.96649999995,
+      "f2": 2425.541442467441
+    },
+    {
+      "f1": 273980.2581999999,
+      "f2": 2422.479142467441
+    },
+    {
+      "f1": 281867.8644999999,
+      "f2": 2406.5536424674406
+    },
+    {
+      "f1": 292752.5841694408,
+      "f2": 2380.7898744250338
+    },
+    {
+      "f1": 295971.35136944085,
+      "f2": 2374.204674425034
+    },
+    {
+      "f1": 296930.891756387,
+      "f2": 2340.07162506241
+    },
+    {
+      "f1": 297111.594556387,
+      "f2": 2333.6466565698374
+    },
+    {
+      "f1": 304347.52185638703,
+      "f2": 2314.7149674311727
+    },
+    {
+      "f1": 304772.119456387,
+      "f2": 2307.5543565698376
+    },
+    {
+      "f1": 310644.95785638696,
+      "f2": 2286.4334579212027
+    },
+    {
+      "f1": 338444.79839999997,
+      "f2": 2247.9817730736686
+    },
+    {
+      "f1": 338655.32099999994,
+      "f2": 2233.247274425034
+    },
+    {
+      "f1": 339620.90409999987,
+      "f2": 2205.226497335298
+    },
+    {
+      "f1": 344720.29130000004,
+      "f2": 2155.1851986866636
+    },
+    {
+      "f1": 353167.09479999996,
+      "f2": 2114.4614301940906
+    },
+    {
+      "f1": 364648.13155638706,
+      "f2": 2101.9821579212025
+    },
+    {
+      "f1": 370351.561156387,
+      "f2": 2095.3969579212026
+    },
+    {
+      "f1": 391022.50259999995,
+      "f2": 2062.991539237572
+    },
+    {
+      "f1": 412697.40059999994,
+      "f2": 2044.003739237572
+    },
+    {
+      "f1": 426356.9303898117,
+      "f2": 2014.9629334937626
+    },
+    {
+      "f1": 438566.9493999999,
+      "f2": 2009.436248843398
+    },
+    {
+      "f1": 452354.2410999999,
+      "f2": 2009.240048843398
+    },
+    {
+      "f1": 454761.6140438129,
+      "f2": 2009.1946488433985
+    },
+    {
+      "f1": 461017.70339999994,
+      "f2": 1990.5151706108757
+    },
+    {
+      "f1": 474804.99509999994,
+      "f2": 1982.3089834685154
+    },
+    {
+      "f1": 480278.5989898118,
+      "f2": 1975.367843088817
+    },
+    {
+      "f1": 499218.8258898117,
+      "f2": 1951.222643088817
+    },
+    {
+      "f1": 525830.2764999999,
+      "f2": 1937.8565706108757
+    },
+    {
+      "f1": 539617.5681999999,
+      "f2": 1929.6503834685154
+    },
+    {
+      "f1": 544639.9081563869,
+      "f2": 1914.8286327277356
+    },
+    {
+      "f1": 567996.9660001999,
+      "f2": 1907.863590956519
+    },
+    {
+      "f1": 570629.0048563869,
+      "f2": 1888.5348008556844
+    },
+    {
+      "f1": 570987.2322563869,
+      "f2": 1888.2369008556843
+    },
+    {
+      "f1": 571385.2409002,
+      "f2": 1828.6645999999996
+    },
+    {
+      "f1": 586193.281156387,
+      "f2": 1827.0350144597296
+    },
+    {
+      "f1": 592388.5798563869,
+      "f2": 1823.9325587155367
+    },
+    {
+      "f1": 593848.085056387,
+      "f2": 1807.7049680864075
+    },
+    {
+      "f1": 597914.644356387,
+      "f2": 1773.8712327277353
+    },
+    {
+      "f1": 600279.9521563869,
+      "f2": 1757.6258680864075
+    },
+    {
+      "f1": 604346.5114563868,
+      "f2": 1723.7921327277354
+    },
+    {
+      "f1": 630398.8885453471,
+      "f2": 1702.8504309614104
+    },
+    {
+      "f1": 631243.6714165153,
+      "f2": 1696.9231198700954
+    },
+    {
+      "f1": 665009.1982165152,
+      "f2": 1695.2275198700954
+    },
+    {
+      "f1": 666635.7810563869,
+      "f2": 1682.9721417712167
+    },
+    {
+      "f1": 674164.9151900117,
+      "f2": 1643.1190999999997
+    },
+    {
+      "f1": 687105.3492900117,
+      "f2": 1627.6775684925726
+    },
+    {
+      "f1": 687886.9578900117,
+      "f2": 1623.0332999999996
+    },
+    {
+      "f1": 707199.5514336246,
+      "f2": 1601.432914951506
+    },
+    {
+      "f1": 711046.2156336245,
+      "f2": 1562.0558752579918
+    },
+    {
+      "f1": 858072.4057563869,
+      "f2": 1543.3089920206473
+    },
+    {
+      "f1": 875395.8114999997,
+      "f2": 1534.0019726933062
+    },
+    {
+      "f1": 877360.8621563868,
+      "f2": 1502.5852235280743
+    },
+    {
+      "f1": 889374.7835461986,
+      "f2": 1488.1928555978463
+    },
+    {
+      "f1": 903304.9152900117,
+      "f2": 1487.4705759833673
+    },
+    {
+      "f1": 907633.3176438127,
+      "f2": 1470.38977899946
+    },
+    {
+      "f1": 919784.6209461988,
+      "f2": 1453.4489646413276
+    },
+    {
+      "f1": 923981.3660900118,
+      "f2": 1441.5274684925726
+    },
+    {
+      "f1": 931936.5398900117,
+      "f2": 1407.2789684925726
+    },
+    {
+      "f1": 959398.9438900116,
+      "f2": 1405.8125684925728
+    },
+    {
+      "f1": 1026740.4232900117,
+      "f2": 1405.4505684925728
+    },
+    {
+      "f1": 1117582.936456387,
+      "f2": 1390.139217792976
+    },
+    {
+      "f1": 1127314.1920563867,
+      "f2": 1367.9729203855209
+    },
+    {
+      "f1": 1127523.6760563867,
+      "f2": 1342.5792203855208
+    }
+  ],
+  "geometry_source": "IBGE RO Municípios 2024",
+  "choropleth_semantics": "Cor atribuída ao município de residência das usuárias"
+}

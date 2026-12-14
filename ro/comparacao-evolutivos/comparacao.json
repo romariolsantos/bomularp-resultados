@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-11",
+  "snapshot_utc": "2026-12-11T22:01:16.207277+00:00",
+  "scenario": "RO Base: 52 municípios, 111518 usuárias, 22 existentes + 9 adicionais",
+  "reference": [
+    1267652.1390020258,
+    4451.432623000001
+  ],
+  "stats": {
+    "antigo": {
+      "runs": 30,
+      "union_points": 8,
+      "hv_union": 0.27642088129312326,
+      "hv_median": 0.2014846675205316,
+      "median_seconds": 599.0435,
+      "min_seconds": 410.292,
+      "max_seconds": 921.774,
+      "total_solver_seconds": 18955.846,
+      "f2_at_zero_f1": 4046.75693,
+      "min_f2": 3024.100716
+    },
+    "novo": {
+      "runs": 30,
+      "union_points": 116,
+      "hv_union": 0.568969025084153,
+      "hv_median": 0.5435849171353282,
+      "median_seconds": 402.4388392445,
+      "min_seconds": 319.089574838,
+      "max_seconds": 452.832141594,
+      "total_solver_seconds": 12110.293478564,
+      "f2_at_zero_f1": 3268.8703159380743,
+      "min_f2": 1342.5792203855208
+    }
+  },
+  "exact_known_points": 38,
+  "strict_distinct": 2,
+  "accepted_distinct": 6,
+  "exact_front_complete": false,
+  "hv_exact_known": 0.5726399014175954,
+  "coverage_new_over_old": 1.0,
+  "coverage_old_over_new": 0.0,
+  "coverage_exact_over_new": 0.2413793103448276,
+  "coverage_new_over_exact": 0.47368421052631576,
+  "certificate_comparisons": [
+    {
+      "exact_f1": 1152411.035456387,
+      "exact_f2": 1155.874121385521,
+      "certificate": "estrito",
+      "new_f1": 1127523.6760563867,
+      "new_f2": 1342.5792203855208,
+      "excess_f2_km": 186.7050989999998,
+      "excess_percent": 16.152719015475533
+    },
+    {
+      "exact_f1": 1091627.2037011983,
+      "exact_f2": 1295.0204112638376,
+      "certificate": "estrito",
+      "new_f1": 1026740.4232900117,
+      "new_f2": 1405.4505684925728,
+      "excess_f2_km": 110.4301572287352,
+      "excess_percent": 8.527290864934251
+    },
+    {
+      "exact_f1": 353167.09479999996,
+      "exact_f2": 2114.461430194091,
+      "certificate": "aceito a 0,001%",
+      "new_f1": 353167.09479999996,
+      "new_f2": 2114.4614301940906,
+      "excess_f2_km": 0.0,
+      "excess_percent": 0.0
+    },
+    {
+      "exact_f1": 852406.2045999999,
+      "exact_f2": 1498.092880350826,
+      "certificate": "aceito a 0,001%",
+      "new_f1": 711046.2156336245,
+      "new_f2": 1562.0558752579918,
+      "excess_f2_km": 63.96299490716592,
+      "excess_percent": 4.2696281216013094
+    },
+    {
+      "exact_f1": 341324.20879999996,
+      "exact_f2": 2138.459198686664,
+      "certificate": "aceito a 0,001%",
+      "new_f1": 339620.90409999987,
+      "new_f2": 2205.226497335298,
+      "excess_f2_km": 66.7672986486341,
+      "excess_percent": 3.1222152234486997
+    },
+    {
+      "exact_f1": 199427.8401,
+      "exact_f2": 2492.003198686664,
+      "certificate": "aceito a 0,001%",
+      "new_f1": 199427.84009999997,
+      "new_f2": 2492.0031986866634,
+      "excess_f2_km": 0.0,
+      "excess_percent": 0.0
+    },
+    {
+      "exact_f1": 999704.468456387,
+      "exact_f2": 1327.3312920206474,
+      "certificate": "aceito a 0,001%",
+      "new_f1": 959398.9438900116,
+      "new_f2": 1405.8125684925728,
+      "excess_f2_km": 78.48127647192541,
+      "excess_percent": 5.9127119916272255
+    },
+    {
+      "exact_f1": 149461.08179999999,
+      "exact_f2": 2666.313698686664,
+      "certificate": "aceito a 0,001%",
+      "new_f1": 149461.08179999999,
+      "new_f2": 2666.313698686663,
+      "excess_f2_km": 0.0,
+      "excess_percent": 0.0
+    }
+  ],
+  "audited_new_runs": 30,
+  "audited_new_solutions": 1710,
+  "selected": {
+    "seed": 1026,
+    "index": 33,
+    "point": [
+      454761.6140438129,
+      2009.1946488433985
+    ]
+  },
+  "historical_source": "Experimento - BOMULARP/resultados/RO_A_1",
+  "historical_physical_audit": false,
+  "notes": [
+    "A união do método exato é uma amostra incompleta da fronteira; soluções sem prova não são chamadas ótimas.",
+    "A diferença em f2 usa soluções evolutivas com f1 menor ou igual ao valor do ponto exato; não é gap MIP nem distância global à fronteira.",
+    "Tempos de busca em ambientes e implementações diferentes; preparação inicial não incluída nos novos tempos.",
+    "As sementes novas são 1000–1029. A associação individual Exec1–Exec30/semente não foi inferida."
+  ]
+}

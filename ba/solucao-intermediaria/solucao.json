@@ -1,9 +1,9 @@
 {
   "selection": {
-    "source": "BA_evolutivo_vs_artigo_20261210/dados/1003/stable_on/solutions.json",
-    "index": 56,
+    "source": "BA/stable_on/semente_1003",
     "seed": 1003,
-    "selection": "Ponto não dominado da união das 16 execuções ajustadas, mais próximo do centro (0.5,0.5) dos objetivos normalizados pelos extremos dessa união"
+    "index": 56,
+    "selection": "Ponto da união não dominada das 30 execuções ajustadas (1000–1029), mais próximo do centro dos objetivos normalizados pelos extremos dessa união"
   },
   "solution": {
     "fixed_counts": [
@@ -1851,8 +1851,8 @@
           "2": 1
         },
         "distance": 563.6941,
-        "users": 6672,
         "time": 101363.6941,
+        "users": 6672,
         "utilization": 99.98786113083965
       },
       {
@@ -1868,8 +1868,8 @@
           "85": 756
         },
         "distance": 213.6521,
-        "users": 3595,
         "time": 54408.6521,
+        "users": 3595,
         "utilization": 53.67015082465278
       },
       {
@@ -1893,8 +1893,8 @@
           "16": 954
         },
         "distance": 807.9501,
-        "users": 6116,
         "time": 93177.9501,
+        "users": 6116,
         "utilization": 91.91322413589015
       },
       {
@@ -1914,8 +1914,8 @@
           "407": 1
         },
         "distance": 320.89730000000003,
-        "users": 4694,
         "time": 71180.8973,
+        "users": 4694,
         "utilization": 70.21474244397095
       },
       {
@@ -1949,8 +1949,8 @@
           "46": 1234
         },
         "distance": 882.0871,
-        "users": 6627,
         "time": 101367.0871,
+        "users": 6627,
         "utilization": 99.99120807686238
       },
       {
@@ -1976,8 +1976,8 @@
           "149": 1099
         },
         "distance": 485.3128,
-        "users": 6678,
         "time": 101375.3128,
+        "users": 6678,
         "utilization": 99.99932212752525
       },
       {
@@ -1997,8 +1997,8 @@
           "390": 940
         },
         "distance": 444.0919,
-        "users": 6134,
         "time": 92904.0919,
+        "users": 6134,
         "utilization": 91.64308307686237
       },
       {
@@ -2020,8 +2020,8 @@
           "45": 979
         },
         "distance": 416.5806,
-        "users": 5205,
         "time": 79031.5806,
+        "users": 5205,
         "utilization": 77.95886659564394
       },
       {
@@ -2033,8 +2033,8 @@
           "358": 2937
         },
         "distance": 39.9998,
-        "users": 2937,
         "time": 44184.9998,
+        "users": 2937,
         "utilization": 43.58526653251262
       },
       {
@@ -2054,8 +2054,8 @@
           "39": 968
         },
         "distance": 710.5543,
-        "users": 6648,
         "time": 100880.5543,
+        "users": 6648,
         "utilization": 99.51127909958964
       },
       {
@@ -2081,8 +2081,8 @@
           "241": 638
         },
         "distance": 535.4508000000001,
-        "users": 5964,
         "time": 90715.4508,
+        "users": 5964,
         "utilization": 89.48414891098484
       },
       {
@@ -2102,8 +2102,8 @@
           "71": 2039
         },
         "distance": 350.34659999999997,
-        "users": 6705,
         "time": 101375.3466,
+        "users": 6705,
         "utilization": 99.99935546875
       },
       {
@@ -2127,8 +2127,8 @@
           "386": 1024
         },
         "distance": 605.3896,
-        "users": 6676,
         "time": 101375.3896,
+        "users": 6676,
         "utilization": 99.999397885101
       },
       {
@@ -2150,8 +2150,8 @@
           "345": 685
         },
         "distance": 270.1628,
-        "users": 6704,
         "time": 101370.1628,
+        "users": 6704,
         "utilization": 99.99424202967172
       },
       {
@@ -2167,8 +2167,8 @@
           "124": 2826
         },
         "distance": 265.1131,
-        "users": 3959,
         "time": 59920.1131,
+        "users": 3959,
         "utilization": 59.10680348405935
       },
       {
@@ -2188,8 +2188,8 @@
           "174": 1812
         },
         "distance": 520.9182,
-        "users": 6693,
         "time": 101365.9182,
+        "users": 6693,
         "utilization": 99.99005504261363
       },
       {
@@ -2213,8 +2213,8 @@
           "141": 390
         },
         "distance": 550.2502999999999,
-        "users": 6679,
         "time": 101365.2503,
+        "users": 6679,
         "utilization": 99.98939620817549
       },
       {
@@ -2232,8 +2232,8 @@
           "63": 733
         },
         "distance": 448.07640000000004,
-        "users": 6322,
         "time": 95638.0764,
+        "users": 6322,
         "utilization": 94.33995857007577
       },
       {
@@ -2255,8 +2255,8 @@
           "371": 281
         },
         "distance": 918.0889999999999,
-        "users": 6661,
         "time": 101373.089,
+        "users": 6661,
         "utilization": 99.99712851167929
       },
       {
@@ -2274,8 +2274,8 @@
           "246": 853
         },
         "distance": 720.1512,
-        "users": 5208,
         "time": 79200.1512,
+        "users": 5208,
         "utilization": 78.12514914772727
       },
       {
@@ -2293,8 +2293,8 @@
           "11": 1
         },
         "distance": 231.082,
-        "users": 6718,
         "time": 101361.082,
+        "users": 6718,
         "utilization": 99.9852844854798
       },
       {
@@ -2316,8 +2316,8 @@
           "3": 1032
         },
         "distance": 590.9524,
-        "users": 6683,
         "time": 101375.9524,
+        "users": 6683,
         "utilization": 99.99995304608586
       },
       {
@@ -2335,8 +2335,8 @@
           "123": 1318
         },
         "distance": 327.81530000000004,
-        "users": 5284,
         "time": 79947.8153,
+        "users": 5284,
         "utilization": 78.86266502919824
       },
       {
@@ -2362,8 +2362,8 @@
           "60": 1095
         },
         "distance": 461.6062,
-        "users": 6679,
         "time": 101366.6062,
+        "users": 6679,
         "utilization": 99.9907337042298
       },
       {
@@ -2381,8 +2381,8 @@
           "382": 1576
         },
         "distance": 701.4208,
+        "time": 96506.4208,
         "users": 6363,
-        "time": 96506.42079999999,
         "utilization": 95.19651672979798
       },
       {
@@ -2408,8 +2408,8 @@
           "403": 1
         },
         "distance": 779.4074,
-        "users": 6658,
         "time": 101369.4074,
+        "users": 6658,
         "utilization": 99.99349688289142
       },
       {
@@ -2427,8 +2427,8 @@
           "57": 1225
         },
         "distance": 314.69669999999996,
-        "users": 5972,
         "time": 90254.6967,
+        "users": 5972,
         "utilization": 89.02964873342803
       },
       {
@@ -2444,8 +2444,8 @@
           "100": 1573
         },
         "distance": 303.3481,
-        "users": 4973,
         "time": 75168.3481,
+        "users": 4973,
         "utilization": 74.1480706478851
       },
       {
@@ -2457,8 +2457,8 @@
           "35": 2448
         },
         "distance": 61.5832,
-        "users": 2448,
         "time": 36871.5832,
+        "users": 2448,
         "utilization": 36.37111663510101
       },
       {
@@ -2476,8 +2476,8 @@
           "275": 682
         },
         "distance": 290.40160000000003,
-        "users": 2640,
         "time": 40250.4016,
+        "users": 2640,
         "utilization": 39.704073547979796
       }
     ],
@@ -2573,9 +2573,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.114473,
       "latitude": -8.721785
@@ -2618,9 +2618,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.116968,
       "latitude": -10.537348
@@ -2715,9 +2715,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.424449,
       "latitude": -12.137681
@@ -2760,9 +2760,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.637153,
       "latitude": -14.701825
@@ -2779,9 +2779,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.603021,
       "latitude": -13.032143
@@ -2850,9 +2850,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.135657,
       "latitude": -14.611354
@@ -2895,9 +2895,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.833511,
       "latitude": -10.345592
@@ -2914,9 +2914,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -44.694006,
       "latitude": -12.006643
@@ -2959,9 +2959,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.329637,
       "latitude": -10.411306
@@ -3062,9 +3062,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.744016,
       "latitude": -13.855191
@@ -3133,9 +3133,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.963011,
       "latitude": -11.337231
@@ -3256,9 +3256,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -44.537289,
       "latitude": -12.306277
@@ -3275,9 +3275,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.167811,
       "latitude": -11.960236
@@ -3294,9 +3294,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.613005,
       "latitude": -10.580468
@@ -3313,9 +3313,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.144953,
       "latitude": -11.091944
@@ -3332,9 +3332,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.327956,
       "latitude": -13.627158
@@ -3351,9 +3351,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.578775,
       "latitude": -14.861909
@@ -3370,9 +3370,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.05975,
       "latitude": -11.80595
@@ -3389,9 +3389,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.599133,
       "latitude": -14.209131
@@ -3408,9 +3408,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -44.994514,
       "latitude": -12.146651
@@ -3427,9 +3427,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.908582,
       "latitude": -11.761186
@@ -3498,9 +3498,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.881638,
       "latitude": -15.860618
@@ -3517,9 +3517,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.258658,
       "latitude": -15.039119
@@ -3562,9 +3562,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.207062,
       "latitude": -14.362824
@@ -3581,9 +3581,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.607351,
       "latitude": -12.659517
@@ -3600,9 +3600,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.420178,
       "latitude": -13.25543
@@ -3619,9 +3619,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.504336,
       "latitude": -14.375167
@@ -3638,9 +3638,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.827297,
       "latitude": -12.709261
@@ -3735,9 +3735,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.794501,
       "latitude": -13.101788
@@ -3780,9 +3780,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.629264,
       "latitude": -12.001061
@@ -3799,9 +3799,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.669881,
       "latitude": -14.203975
@@ -3818,9 +3818,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.301308,
       "latitude": -14.958183
@@ -3837,9 +3837,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.633615,
       "latitude": -10.714278
@@ -3882,9 +3882,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.19076,
       "latitude": -12.535762
@@ -3927,9 +3927,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.220317,
       "latitude": -14.507472
@@ -3946,9 +3946,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.435681,
       "latitude": -11.091756
@@ -3965,9 +3965,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.907961,
       "latitude": -14.339072
@@ -3984,9 +3984,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.471875,
       "latitude": -14.053993
@@ -4003,9 +4003,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.468277,
       "latitude": -11.694646
@@ -4074,9 +4074,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.494578,
       "latitude": -15.421817
@@ -4093,9 +4093,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.320175,
       "latitude": -12.705847
@@ -4112,9 +4112,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.103862,
       "latitude": -13.942604
@@ -4131,9 +4131,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.010539,
       "latitude": -9.516533
@@ -4150,9 +4150,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.320758,
       "latitude": -10.508653
@@ -4169,9 +4169,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -44.202007,
       "latitude": -13.074035
@@ -4188,9 +4188,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.765492,
       "latitude": -11.687583
@@ -4207,9 +4207,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.944528,
       "latitude": -15.680967
@@ -4226,9 +4226,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.118043,
       "latitude": -11.808183
@@ -4245,9 +4245,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.537497,
       "latitude": -12.645894
@@ -4290,9 +4290,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.238044,
       "latitude": -15.505452
@@ -4309,9 +4309,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.504906,
       "latitude": -10.666628
@@ -4328,9 +4328,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.024071,
       "latitude": -9.890673
@@ -4347,9 +4347,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.838209,
       "latitude": -11.668523
@@ -4366,9 +4366,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.006878,
       "latitude": -11.378975
@@ -4385,9 +4385,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.260073,
       "latitude": -14.722759
@@ -4430,9 +4430,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -37.948318,
       "latitude": -11.939954
@@ -4449,9 +4449,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.768094,
       "latitude": -14.306047
@@ -4468,9 +4468,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.974093,
       "latitude": -9.1755
@@ -4487,9 +4487,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.425693,
       "latitude": -12.765138
@@ -4532,9 +4532,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.375835,
       "latitude": -12.354948
@@ -4577,9 +4577,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.109867,
       "latitude": -11.134247
@@ -4648,9 +4648,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.515029,
       "latitude": -11.09782
@@ -4719,9 +4719,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.000739,
       "latitude": -12.502857
@@ -4764,9 +4764,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.281415,
       "latitude": -11.57138
@@ -4783,9 +4783,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.762819,
       "latitude": -12.327764
@@ -4828,9 +4828,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.967651,
       "latitude": -14.897526
@@ -4873,9 +4873,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.74805,
       "latitude": -12.247267
@@ -4892,9 +4892,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.934159,
       "latitude": -15.039108
@@ -4911,9 +4911,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -44.454984,
       "latitude": -13.828812
@@ -4956,9 +4956,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -44.623451,
       "latitude": -13.34341
@@ -5001,9 +5001,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.814487,
       "latitude": -13.358946
@@ -5020,9 +5020,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.151716,
       "latitude": -11.51779
@@ -5065,9 +5065,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.107361,
       "latitude": -12.677106
@@ -5084,9 +5084,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.909169,
       "latitude": -8.995025
@@ -5103,9 +5103,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.902466,
       "latitude": -14.435047
@@ -5200,9 +5200,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.520961,
       "latitude": -12.944285
@@ -5219,9 +5219,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.907586,
       "latitude": -15.533546
@@ -5238,9 +5238,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.086544,
       "latitude": -11.946083
@@ -5257,9 +5257,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -37.9451,
       "latitude": -11.800483
@@ -5276,9 +5276,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.009997,
       "latitude": -10.502147
@@ -5295,9 +5295,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.584172,
       "latitude": -16.375167
@@ -5314,9 +5314,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.210838,
       "latitude": -10.593573
@@ -5359,9 +5359,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.965161,
       "latitude": -12.255594
@@ -5404,9 +5404,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.924929,
       "latitude": -14.986974
@@ -5449,9 +5449,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -45.192827,
       "latitude": -11.049266
@@ -5468,9 +5468,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.489164,
       "latitude": -13.745072
@@ -5487,9 +5487,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.782322,
       "latitude": -11.474565
@@ -5506,9 +5506,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.504961,
       "latitude": -11.428222
@@ -5635,9 +5635,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.781731,
       "latitude": -14.219694
@@ -5654,9 +5654,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.781284,
       "latitude": -16.581216
@@ -5673,9 +5673,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.281403,
       "latitude": -10.675194
@@ -5744,9 +5744,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.594247,
       "latitude": -14.867942
@@ -5789,9 +5789,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.988007,
       "latitude": -14.840699
@@ -5808,9 +5808,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.012592,
       "latitude": -11.638869
@@ -5853,9 +5853,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.934011,
       "latitude": -12.651278
@@ -5950,9 +5950,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.217511,
       "latitude": -12.652344
@@ -5995,9 +5995,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.221656,
       "latitude": -12.186
@@ -6066,9 +6066,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.14206,
       "latitude": -13.818812
@@ -6085,9 +6085,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.090317,
       "latitude": -14.755222
@@ -6104,9 +6104,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.033961,
       "latitude": -14.797844
@@ -6123,9 +6123,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.353228,
       "latitude": -11.785457
@@ -6168,9 +6168,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.736739,
       "latitude": -14.135961
@@ -6187,9 +6187,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.740708,
       "latitude": -12.160287
@@ -6206,9 +6206,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.612611,
       "latitude": -11.822033
@@ -6251,9 +6251,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.958413,
       "latitude": -13.29299
@@ -6270,9 +6270,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.618439,
       "latitude": -12.243867
@@ -6289,9 +6289,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.767067,
       "latitude": -12.039869
@@ -6308,9 +6308,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.857885,
       "latitude": -11.302954
@@ -6327,9 +6327,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.558319,
       "latitude": -16.572939
@@ -6346,9 +6346,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.305387,
       "latitude": -12.531811
@@ -6365,9 +6365,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.276742,
       "latitude": -14.805258
@@ -6384,9 +6384,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.995475,
       "latitude": -14.278358
@@ -6403,9 +6403,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.962903,
       "latitude": -12.989306
@@ -6422,9 +6422,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.005962,
       "latitude": -14.161171
@@ -6441,9 +6441,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.843844,
       "latitude": -14.282839
@@ -6512,9 +6512,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.725986,
       "latitude": -15.141158
@@ -6531,9 +6531,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.376475,
       "latitude": -14.674883
@@ -6550,9 +6550,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.538588,
       "latitude": -17.04345
@@ -6595,9 +6595,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.622458,
       "latitude": -15.240571
@@ -6698,9 +6698,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.427831,
       "latitude": -14.897392
@@ -6743,9 +6743,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.248303,
       "latitude": -15.245075
@@ -6762,9 +6762,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.220222,
       "latitude": -11.310761
@@ -6833,9 +6833,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.059943,
       "latitude": -15.655035
@@ -6852,9 +6852,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.697723,
       "latitude": -12.707572
@@ -6897,9 +6897,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.852517,
       "latitude": -10.694053
@@ -6916,9 +6916,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.069869,
       "latitude": -15.120067
@@ -7039,9 +7039,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.433476,
       "latitude": -14.850015
@@ -7058,9 +7058,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.509717,
       "latitude": -11.183361
@@ -7077,9 +7077,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.969245,
       "latitude": -13.52698
@@ -7096,9 +7096,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.194814,
       "latitude": -10.257703
@@ -7141,9 +7141,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -37.783103,
       "latitude": -11.56385
@@ -7160,9 +7160,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.073017,
       "latitude": -13.872539
@@ -7179,9 +7179,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.349747,
       "latitude": -10.071594
@@ -7224,9 +7224,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.890807,
       "latitude": -14.019187
@@ -7243,9 +7243,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.659989,
       "latitude": -11.346405
@@ -7262,9 +7262,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.505118,
       "latitude": -9.411176
@@ -7281,9 +7281,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.158547,
       "latitude": -16.843303
@@ -7300,9 +7300,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.967416,
       "latitude": -11.045417
@@ -7423,9 +7423,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.423297,
       "latitude": -13.18185
@@ -7520,9 +7520,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.882608,
       "latitude": -11.793642
@@ -7565,9 +7565,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.32468,
       "latitude": -12.896542
@@ -7584,9 +7584,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.391992,
       "latitude": -12.563672
@@ -7603,9 +7603,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.506258,
       "latitude": -14.683614
@@ -7622,9 +7622,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.841531,
       "latitude": -13.651017
@@ -7641,9 +7641,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -45.796565,
       "latitude": -12.090503
@@ -7660,9 +7660,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.360125,
       "latitude": -12.137078
@@ -7679,9 +7679,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.423823,
       "latitude": -15.56492
@@ -7698,9 +7698,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.695025,
       "latitude": -13.018156
@@ -7717,9 +7717,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.059115,
       "latitude": -9.167838
@@ -7762,9 +7762,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.491557,
       "latitude": -14.663013
@@ -7781,9 +7781,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.264798,
       "latitude": -15.618359
@@ -7800,9 +7800,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.148461,
       "latitude": -11.712003
@@ -7871,9 +7871,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.243809,
       "latitude": -14.145323
@@ -7890,9 +7890,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -44.034996,
       "latitude": -10.717472
@@ -7909,9 +7909,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.432812,
       "latitude": -13.440562
@@ -7954,9 +7954,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.020364,
       "latitude": -14.102889
@@ -7973,9 +7973,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.53453,
       "latitude": -13.00351
@@ -8018,9 +8018,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.297584,
       "latitude": -12.53096
@@ -8063,9 +8063,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.22044,
       "latitude": -17.373748
@@ -8082,9 +8082,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.595081,
       "latitude": -11.427692
@@ -8101,9 +8101,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.853242,
       "latitude": -12.858898
@@ -8120,9 +8120,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.574764,
       "latitude": -10.956219
@@ -8139,9 +8139,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.765869,
       "latitude": -14.241963
@@ -8158,9 +8158,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.33166,
       "latitude": -10.44039
@@ -8177,9 +8177,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.277239,
       "latitude": -11.562322
@@ -8196,9 +8196,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.157609,
       "latitude": -11.551194
@@ -8215,9 +8215,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.367692,
       "latitude": -15.023831
@@ -8234,9 +8234,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.369456,
       "latitude": -13.005569
@@ -8253,9 +8253,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.551612,
       "latitude": -18.086867
@@ -8272,9 +8272,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.637472,
       "latitude": -11.967313
@@ -8343,9 +8343,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.548872,
       "latitude": -12.066211
@@ -8362,9 +8362,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.991297,
       "latitude": -12.624836
@@ -8407,9 +8407,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.009247,
       "latitude": -13.033421
@@ -8504,9 +8504,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.631516,
       "latitude": -11.606838
@@ -8523,9 +8523,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.625044,
       "latitude": -13.811103
@@ -8542,9 +8542,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.06925,
       "latitude": -13.03305
@@ -8561,9 +8561,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.073028,
       "latitude": -12.821803
@@ -8606,9 +8606,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.385855,
       "latitude": -17.910362
@@ -8625,9 +8625,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.168517,
       "latitude": -12.810311
@@ -8644,9 +8644,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.420229,
       "latitude": -10.334732
@@ -8689,9 +8689,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.8959,
       "latitude": -12.316328
@@ -8708,9 +8708,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.628514,
       "latitude": -12.011131
@@ -8727,9 +8727,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.081611,
       "latitude": -10.969419
@@ -8746,9 +8746,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.163464,
       "latitude": -14.266578
@@ -8765,9 +8765,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.574231,
       "latitude": -12.515042
@@ -8784,9 +8784,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.238461,
       "latitude": -13.440869
@@ -8803,9 +8803,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.185555,
       "latitude": -12.693343
@@ -8822,9 +8822,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -37.864772,
       "latitude": -10.681658
@@ -8841,9 +8841,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.652042,
       "latitude": -15.464808
@@ -8860,9 +8860,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.226915,
       "latitude": -9.399316
@@ -8957,9 +8957,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.768667,
       "latitude": -13.152497
@@ -8976,9 +8976,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.482575,
       "latitude": -10.000381
@@ -9021,9 +9021,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.3622,
       "latitude": -10.743683
@@ -9144,9 +9144,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.369598,
       "latitude": -13.258324
@@ -9189,9 +9189,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.364892,
       "latitude": -14.526593
@@ -9208,9 +9208,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.330159,
       "latitude": -12.432002
@@ -9227,9 +9227,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.134256,
       "latitude": -10.864922
@@ -9246,9 +9246,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.06726,
       "latitude": -16.450409
@@ -9265,9 +9265,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.878004,
       "latitude": -15.594705
@@ -9284,9 +9284,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.230183,
       "latitude": -17.335667
@@ -9355,9 +9355,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.42415,
       "latitude": -13.454533
@@ -9400,9 +9400,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.208344,
       "latitude": -10.753444
@@ -9419,9 +9419,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.128,
       "latitude": -11.410972
@@ -9464,9 +9464,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.080806,
       "latitude": -9.625442
@@ -9535,9 +9535,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.38556,
       "latitude": -11.808189
@@ -9554,9 +9554,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.941931,
       "latitude": -13.609994
@@ -9599,9 +9599,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.541935,
       "latitude": -10.845366
@@ -9618,9 +9618,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.740765,
       "latitude": -15.459402
@@ -9715,9 +9715,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -37.926306,
       "latitude": -11.488056
@@ -9734,9 +9734,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.768245,
       "latitude": -8.848508
@@ -9753,9 +9753,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.494905,
       "latitude": -12.286977
@@ -9798,9 +9798,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.512378,
       "latitude": -12.974185
@@ -9817,9 +9817,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.972753,
       "latitude": -11.959761
@@ -9888,9 +9888,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.808902,
       "latitude": -14.96171
@@ -9907,9 +9907,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.817932,
       "latitude": -13.292163
@@ -9926,9 +9926,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.374781,
       "latitude": -11.254272
@@ -9945,9 +9945,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.333483,
       "latitude": -15.429358
@@ -9964,9 +9964,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -44.190975,
       "latitude": -13.384689
@@ -9983,9 +9983,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -44.048928,
       "latitude": -12.984182
@@ -10002,9 +10002,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.866572,
       "latitude": -12.025489
@@ -10021,9 +10021,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -44.520333,
       "latitude": -11.008509
@@ -10092,9 +10092,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.265697,
       "latitude": -12.966436
@@ -10111,9 +10111,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.251539,
       "latitude": -12.429517
@@ -10182,9 +10182,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.969541,
       "latitude": -12.606573
@@ -10227,9 +10227,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.084015,
       "latitude": -12.845078
@@ -10246,9 +10246,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.677705,
       "latitude": -12.631335
@@ -10291,9 +10291,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.949381,
       "latitude": -12.433986
@@ -10362,9 +10362,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.455859,
       "latitude": -13.047916
@@ -10381,9 +10381,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.49398,
       "latitude": -12.514821
@@ -10426,9 +10426,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.580407,
       "latitude": -11.602517
@@ -10445,9 +10445,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.767583,
       "latitude": -12.738611
@@ -10490,9 +10490,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.768017,
       "latitude": -12.418814
@@ -10535,9 +10535,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.191272,
       "latitude": -10.461956
@@ -10554,9 +10554,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.575365,
       "latitude": -13.543803
@@ -10573,9 +10573,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.883,
       "latitude": -9.739497
@@ -10592,9 +10592,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.956259,
       "latitude": -12.761503
@@ -10637,9 +10637,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.009225,
       "latitude": -11.660164
@@ -10656,9 +10656,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.301617,
       "latitude": -11.415903
@@ -10675,9 +10675,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.398875,
       "latitude": -12.787739
@@ -10720,9 +10720,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.201914,
       "latitude": -10.364461
@@ -10739,9 +10739,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.805345,
       "latitude": -9.47194
@@ -10758,9 +10758,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.648489,
       "latitude": -12.089647
@@ -10803,9 +10803,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.244891,
       "latitude": -14.022314
@@ -10848,9 +10848,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.104982,
       "latitude": -11.976101
@@ -10867,9 +10867,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.099981,
       "latitude": -13.537417
@@ -10886,9 +10886,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.790099,
       "latitude": -11.848378
@@ -10905,9 +10905,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.73894,
       "latitude": -17.538509
@@ -10976,9 +10976,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.48975,
       "latitude": -13.605328
@@ -10995,9 +10995,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.623258,
       "latitude": -12.408889
@@ -11014,9 +11014,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.409369,
       "latitude": -14.975915
@@ -11033,9 +11033,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.788424,
       "latitude": -10.968899
@@ -11052,9 +11052,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.488064,
       "latitude": -9.832654
@@ -11071,9 +11071,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.662541,
       "latitude": -13.269727
@@ -11090,9 +11090,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.323614,
       "latitude": -14.307761
@@ -11109,9 +11109,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.520764,
       "latitude": -14.215275
@@ -11154,9 +11154,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.324536,
       "latitude": -10.731667
@@ -11173,9 +11173,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.074294,
       "latitude": -15.293744
@@ -11192,9 +11192,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.65454,
       "latitude": -14.768652
@@ -11237,9 +11237,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -41.094183,
       "latitude": -12.083147
@@ -11256,9 +11256,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.071448,
       "latitude": -13.370823
@@ -11275,9 +11275,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -39.463943,
       "latitude": -11.410183
@@ -11320,9 +11320,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.321697,
       "latitude": -11.525056
@@ -11391,9 +11391,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -38.608126,
       "latitude": -12.963435
@@ -11436,9 +11436,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -40.837046,
       "latitude": -14.849737
@@ -11481,9 +11481,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -43.893301,
       "latitude": -12.124409
@@ -11526,9 +11526,9 @@
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
-      "max_travel_km": 0.0,
+      "max_travel_km": 0,
       "mean_all_km": 0.0,
-      "contribution": 0.0,
+      "contribution": 0,
       "destinations": [],
       "longitude": -42.732014,
       "latitude": -10.823358
@@ -11984,28 +11984,32 @@
       "f2": 27785.58999999997
     },
     {
-      "f1": 364145.3173,
-      "f2": 27575.04779999997
+      "f1": 241756.7724,
+      "f2": 27199.597000000005
     },
     {
-      "f1": 385891.9748,
-      "f2": 27227.787099999983
+      "f1": 265265.2357999999,
+      "f2": 26883.737099999984
     },
     {
-      "f1": 389277.8805999999,
-      "f2": 26184.93199999998
+      "f1": 303168.2785999999,
+      "f2": 26881.563199999982
     },
     {
-      "f1": 457595.2906,
-      "f2": 26121.521599999993
+      "f1": 344559.1371,
+      "f2": 26659.30639999998
+    },
+    {
+      "f1": 368420.5558999998,
+      "f2": 26111.100499999975
     },
     {
       "f1": 502222.6673,
       "f2": 25630.763599999995
     },
     {
-      "f1": 642580.1736999999,
-      "f2": 25410.071699999997
+      "f1": 574051.2227,
+      "f2": 24731.059400000002
     },
     {
       "f1": 658394.7233999998,
@@ -12020,12 +12024,24 @@
       "f2": 24024.430599999996
     },
     {
+      "f1": 1108293.0479,
+      "f2": 23987.778100000003
+    },
+    {
       "f1": 1139626.0040999998,
       "f2": 23637.459799999993
     },
     {
       "f1": 1173401.3416000002,
       "f2": 23521.48909999999
+    },
+    {
+      "f1": 1320804.5517000002,
+      "f2": 23490.665599999993
+    },
+    {
+      "f1": 1353652.2510000002,
+      "f2": 23478.040899999993
     },
     {
       "f1": 1357398.5154,
@@ -12052,8 +12068,16 @@
       "f2": 21804.970299999997
     },
     {
+      "f1": 2028698.2599999998,
+      "f2": 21773.467900000014
+    },
+    {
       "f1": 2094521.4841999998,
       "f2": 21517.126599999996
+    },
+    {
+      "f1": 2097110.6241999997,
+      "f2": 21264.767000000003
     },
     {
       "f1": 2153419.3931000005,
@@ -12068,24 +12092,24 @@
       "f2": 20083.874600000006
     },
     {
-      "f1": 2644918.0473000007,
-      "f2": 20005.28009999999
+      "f1": 2592038.881099999,
+      "f2": 19414.68599999999
     },
     {
-      "f1": 2713882.4865,
-      "f2": 19977.343299999993
-    },
-    {
-      "f1": 2795855.5765,
-      "f2": 19747.06080000001
+      "f1": 2653353.3256999995,
+      "f2": 19326.83559999999
     },
     {
       "f1": 2814708.6478000004,
       "f2": 19181.063199999997
     },
     {
-      "f1": 3036404.1622999995,
-      "f2": 19178.904099999996
+      "f1": 2971136.3611000003,
+      "f2": 19073.029399999992
+    },
+    {
+      "f1": 3004764.6245999997,
+      "f2": 19050.759799999993
     },
     {
       "f1": 3059089.712100001,
@@ -12104,6 +12128,18 @@
       "f2": 18024.57029999998
     },
     {
+      "f1": 3376631.079099999,
+      "f2": 17514.895999999993
+    },
+    {
+      "f1": 3453675.9269999997,
+      "f2": 17502.38019999999
+    },
+    {
+      "f1": 3454713.746899999,
+      "f2": 17093.506799999996
+    },
+    {
       "f1": 3481573.056599999,
       "f2": 16652.3667
     },
@@ -12116,12 +12152,24 @@
       "f2": 16406.3973
     },
     {
+      "f1": 3772636.753199999,
+      "f2": 16372.4986
+    },
+    {
+      "f1": 3776289.6023999993,
+      "f2": 16365.3456
+    },
+    {
       "f1": 3829577.7955000014,
       "f2": 16123.961200000002
     },
     {
       "f1": 3841948.9043,
       "f2": 15989.363899999998
+    },
+    {
+      "f1": 3905900.623699998,
+      "f2": 15713.6375
     },
     {
       "f1": 3927254.2353999997,
@@ -12148,56 +12196,80 @@
       "f2": 14056.975399999998
     },
     {
-      "f1": 4441495.717299999,
-      "f2": 13920.790899999996
+      "f1": 4409089.5705,
+      "f2": 13938.858199999997
     },
     {
-      "f1": 4562895.7082,
-      "f2": 13814.7238
+      "f1": 4420338.052600001,
+      "f2": 13886.003899999994
     },
     {
-      "f1": 4641402.695599998,
-      "f2": 13734.820899999997
+      "f1": 4496621.7466,
+      "f2": 13406.448399999994
     },
     {
-      "f1": 4647813.8493,
-      "f2": 13710.908399999991
+      "f1": 4619620.949100001,
+      "f2": 13343.334199999994
     },
     {
-      "f1": 4685016.3069,
-      "f2": 13599.208199999992
+      "f1": 4633761.8214,
+      "f2": 13310.992999999997
     },
     {
-      "f1": 4712150.497400002,
-      "f2": 12921.952400000004
+      "f1": 4642905.652599998,
+      "f2": 12993.1054
+    },
+    {
+      "f1": 4646955.701199998,
+      "f2": 12900.916099999999
+    },
+    {
+      "f1": 4701673.226699999,
+      "f2": 12738.955699999995
     },
     {
       "f1": 4728589.927500001,
       "f2": 12467.727900000007
     },
     {
-      "f1": 5066167.717399999,
-      "f2": 12277.088299999998
+      "f1": 4850177.5233999975,
+      "f2": 12142.270199999997
     },
     {
-      "f1": 5074597.652299999,
-      "f2": 11595.095699999996
+      "f1": 4902159.071199998,
+      "f2": 11364.272999999992
     },
     {
-      "f1": 5146218.226999999,
-      "f2": 11546.149499999996
+      "f1": 4946320.208499999,
+      "f2": 11073.982699999995
     },
     {
-      "f1": 5262113.849999999,
-      "f2": 11095.081499999998
+      "f1": 5231780.909099998,
+      "f2": 11041.279499999995
     },
     {
-      "f1": 5394986.4474,
-      "f2": 10893.712499999992
+      "f1": 5308163.772299999,
+      "f2": 11021.612899999995
+    },
+    {
+      "f1": 5323039.8979,
+      "f2": 10848.903699999995
     },
     {
       "f1": 5466192.4191999985,
       "f2": 10813.666499999996
+    },
+    {
+      "f1": 5504769.8493,
+      "f2": 10727.4013
+    },
+    {
+      "f1": 5520250.086299997,
+      "f2": 10616.489699999998
+    },
+    {
+      "f1": 5522732.2655,
+      "f2": 10517.814600000005
     },
     {
       "f1": 5523494.710599999,
@@ -12208,6 +12280,10 @@
       "f2": 10111.729599999995
     },
     {
+      "f1": 5583054.594100001,
+      "f2": 9882.491299999998
+    },
+    {
       "f1": 5595158.107100001,
       "f2": 9835.609499999995
     },
@@ -12216,16 +12292,24 @@
       "f2": 9470.7008
     },
     {
-      "f1": 5793342.6197999995,
-      "f2": 8902.822900000001
+      "f1": 5734007.525099998,
+      "f2": 9067.782799999994
     },
     {
-      "f1": 5834824.6746,
-      "f2": 8854.470000000003
+      "f1": 5734943.102400001,
+      "f2": 8901.400600000003
     },
     {
-      "f1": 6027386.005800001,
-      "f2": 8767.447800000004
+      "f1": 5746416.626400001,
+      "f2": 8766.376000000002
+    },
+    {
+      "f1": 5971085.935299997,
+      "f2": 8331.980999999998
+    },
+    {
+      "f1": 6022716.175200001,
+      "f2": 8207.556299999998
     },
     {
       "f1": 6069643.385999998,
@@ -12238,6 +12322,10 @@
     {
       "f1": 6197001.354599997,
       "f2": 7793.159399999999
+    },
+    {
+      "f1": 6306570.328999999,
+      "f2": 7777.774599999998
     },
     {
       "f1": 6313771.485599999,
@@ -12256,6 +12344,18 @@
       "f2": 7158.833499999997
     },
     {
+      "f1": 6456715.577600003,
+      "f2": 7144.616300000001
+    },
+    {
+      "f1": 6472734.2388999965,
+      "f2": 6714.916999999996
+    },
+    {
+      "f1": 6512307.491899997,
+      "f2": 6501.465999999998
+    },
+    {
       "f1": 6554777.920700001,
       "f2": 6172.197899999997
     },
@@ -12272,8 +12372,8 @@
       "f2": 5465.8265999999985
     },
     {
-      "f1": 6876082.920799998,
-      "f2": 5368.617900000001
+      "f1": 6865494.338300005,
+      "f2": 5267.212
     },
     {
       "f1": 6935317.361499997,
@@ -12288,8 +12388,8 @@
       "f2": 4938.991899999999
     },
     {
-      "f1": 7144698.175499998,
-      "f2": 4907.2853
+      "f1": 7039989.8686999995,
+      "f2": 4669.604900000001
     },
     {
       "f1": 7170689.547099999,
@@ -12312,8 +12412,16 @@
       "f2": 2893.5553
     },
     {
-      "f1": 7508357.573999999,
-      "f2": 2856.4862000000003
+      "f1": 7481981.5462000035,
+      "f2": 2881.287599999999
+    },
+    {
+      "f1": 7487499.3219,
+      "f2": 2875.3544
+    },
+    {
+      "f1": 7499025.9387,
+      "f2": 2722.2586
     },
     {
       "f1": 7571814.0452999985,
@@ -12332,38 +12440,34 @@
       "f2": 1796.091
     },
     {
-      "f1": 7953310.485599997,
-      "f2": 1618.5901
+      "f1": 7863162.226900003,
+      "f2": 1487.7719999999997
     },
     {
-      "f1": 7975131.613699996,
-      "f2": 1498.2296
+      "f1": 7886013.492299995,
+      "f2": 1315.4321999999997
     },
     {
       "f1": 7995228.158799998,
       "f2": 1308.5452999999998
     },
     {
-      "f1": 8047911.051599999,
-      "f2": 1230.1017
-    },
-    {
-      "f1": 8065129.565199998,
+      "f1": 8019261.430099995,
       "f2": 877.6172999999999
     },
     {
-      "f1": 8172306.573099996,
+      "f1": 8156610.600599996,
       "f2": 770.8999
     },
     {
-      "f1": 8375484.432699998,
-      "f2": 441.5339
+      "f1": 8291448.1734,
+      "f2": 351.7673
     },
     {
-      "f1": 8498432.567699995,
+      "f1": 8431082.476299996,
       "f2": 0.0
     }
   ],
-  "geometry_source": "BA_Municipios_2024.shp",
-  "choropleth_semantics": "Cor atribuída ao município de residência, nunca ao destino do atendimento. Média principal calculada apenas entre as usuárias que se deslocam; distância de ida, sem somar retorno."
+  "geometry_source": "IBGE BA Municípios 2024",
+  "choropleth_semantics": "Cor atribuída ao município de residência das usuárias"
 }
