@@ -1,0 +1,73 @@
+{
+  "recovery": {
+    "artigo": {
+      "zero_runs": 27,
+      "zero_optimum_runs": 0,
+      "strict_recovered": 0
+    },
+    "anterior": {
+      "zero_runs": 30,
+      "zero_optimum_runs": 3,
+      "strict_recovered": 1
+    },
+    "propria": {
+      "zero_runs": 30,
+      "zero_optimum_runs": 3,
+      "strict_recovered": 1
+    }
+  },
+  "better_than_exact_incumbents": [
+    {
+      "epsilon": 36397.262,
+      "ids": [
+        "ES_foco_auto_20261209_07"
+      ],
+      "exact_upper": 3018.6385999999998,
+      "exact_lower": 2507.4251785344486,
+      "new": {
+        "seed": 1019,
+        "f1": 33085.863,
+        "f2": 2908.925599999999
+      }
+    },
+    {
+      "epsilon": 100000,
+      "ids": [
+        "ES_div_20261208_05"
+      ],
+      "exact_upper": 2673.7376999999997,
+      "exact_lower": 2283.494693748468,
+      "new": {
+        "seed": 1002,
+        "f1": 96655.2548,
+        "f2": 2605.7738999999983
+      }
+    },
+    {
+      "epsilon": 250000,
+      "ids": [
+        "ES_div_20261208_01"
+      ],
+      "exact_upper": 2165.3937,
+      "exact_lower": 1814.930670822175,
+      "new": {
+        "seed": 1021,
+        "f1": 246023.3744,
+        "f2": 2124.9536
+      }
+    },
+    {
+      "epsilon": 281225.907,
+      "ids": [
+        "ES_foco_auto_20261209_10"
+      ],
+      "exact_upper": 2057.5923,
+      "exact_lower": 1688.0940824704267,
+      "new": {
+        "seed": 1006,
+        "f1": 274087.7387,
+        "f2": 1966.7774000000004
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "estudo": "ES — inicialização própria, artigo e exato parcial",
+  "data": "2026-12-17",
+  "relatorio": "es/inicializacao-propria/index.html",
+  "arquivos": {
+    "es/inicializacao-propria/proximidade_exato_ES.png": "5c45ded09a3addfd9658176f85160c57ff5ed7af1294d024e196812b7cc05d31",
+    "es/inicializacao-propria/pareto_ES_detalhe.svg": "02cfcd32e86ee766f8b4e2869cde8a61fa631d75e6cae5a3ef2440e76e97bccb",
+    "es/inicializacao-propria/pareto_ES_detalhe.png": "c21fb64de22dee2a6d027298bdb0673aa083672d40fce8d7607cc82de78de612",
+    "es/inicializacao-propria/boxplots_ES.svg": "d8c20f95d18d73261a58ebc323187f0acdadd65b40fe7ed6e83b6722e451adfe",
+    "es/inicializacao-propria/snapshot.json": "8f5550fdac90fff3c539607824d91f388e28f8f5f48379791e1ab66816e4d530",
+    "es/inicializacao-propria/fronteiras.json": "94d6d51fd69dbc013f2a814d6e7bcd208194c2ef069a334231e63dfc5e2b8176",
+    "es/inicializacao-propria/pareto_ES_detalhe.pdf": "65d92f161779187c5b2e4d82c3acb858c4cc962ed32bf72f02587374bc29737b",
+    "es/inicializacao-propria/index.html": "a3221700f63eb68549e3df743e56621ef4f12d48533fe6463a629e08061ae97a",
+    "es/inicializacao-propria/recuperacao_e_candidatos.json": "827531499dc4cb9f60c7b93abd944118e68f49e97366b01b45cdcf8a3d2f2256",
+    "es/inicializacao-propria/pareto_ES.pdf": "f8656531bdd3dc6a91dd0a2ec236ebb01e75c734574937a45c5600a467a963ce",
+    "es/inicializacao-propria/relatorio_ES.zip": "d246ec3b195e01979e2ab2579e72dfede043b937117024c26f61d415fa59ffda",
+    "es/inicializacao-propria/pareto_ES.svg": "c1dbf98fa8e64654d7907d064e9439f29b7de869a474e7b2b9e2b6b1f989be97",
+    "es/inicializacao-propria/resultados.json": "846dbbe19e7e1d69bd1c48d6de5fe9ebe8de0fbe0b7930c128f3d333b70347e7",
+    "es/inicializacao-propria/proximidade_exato_ES.pdf": "5b0fb60cc18926b9b497b2c366ea1530928bbbd60574414440d7dc1ebee0a09d",
+    "es/inicializacao-propria/hv_pareado_ES.png": "459192190931e2b441c3ceabdcf0fa32b478e9411c4929e0fea85d5927612505",
+    "es/inicializacao-propria/boxplots_ES.png": "9e051ae917a76fcc8bb5e4a15caba68e1a76b01db0d3b78349a286e4f4155111",
+    "es/inicializacao-propria/proximidade_exato_ES.svg": "eb4c871ebc5abcf779d5540438265224308c46d30f63ad3780ee83f5b0ff846f",
+    "es/inicializacao-propria/boxplots_ES.pdf": "3cc28a79ac8793fab9d04bd90a4dbdd0a7031681edc82716a7dc6fa908e741ae",
+    "es/inicializacao-propria/hv_pareado_ES.svg": "5417ae985389217f91e5b9044887a27bc251ac0e0955cc625fb17bdfbc643325",
+    "es/inicializacao-propria/pareto_ES.png": "e21ca53f4aff64fff7fe577a7c6f6fb069539e61ca92d89660688c401149a21c",
+    "es/inicializacao-propria/hv_pareado_ES.pdf": "aaaa27b1d52130010de31d0bdcc54692caacae3de4e05187512abe26488bc748",
+    "es/inicializacao-propria/manifesto.json": "db17ac13b38d677ce5b096aee8d9b05b0c80a78cb2c77b1fbe1eb60aab1ff79b",
+    "es/inicializacao-propria/estilo.css": "6cb7d1804108d9327224198da0cd8729905269ee38e8f1de483db800fd60ecdb"
+  }
+}

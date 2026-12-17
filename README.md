@@ -55,3 +55,25 @@ Instâncias A, baseline; 30 sementes 1000–1029 por método, orçamento de um m
 - `to/comparacao-evolutivos/index.html` e `to/solucao-intermediaria/index.html`.
 
 Os tempos usam máquinas diferentes e não representam um ensaio controlado de velocidade. A referência exata é parcial; não é uma fronteira ótima completa. Os mapas atribuem a cor ao município de residência das usuárias. Os novos relatórios estão preparados localmente; a publicação no GitHub continua sendo uma etapa separada.
+
+
+## ES — inicialização própria, 17/12/2026
+
+`es/inicializacao-propria/index.html`: 30 execuções por grupo (artigo, explícita anterior e inicialização própria), referência exata parcial, Pareto, boxplots, indicadores e testes estatísticos. Ganho mediano de HV de 13,38% frente ao artigo; frente à explícita anterior, ganho de 0,096% sem significância após Holm. Os dados congelados e a proveniência acompanham o relatório.
+
+## Atualizar pelo Git
+
+Esta pasta é um repositório Git independente, conectado ao histórico de `romariolsantos/bomularp-resultados`, branch `main`. Não execute estes comandos na raiz do projeto Doutorado.
+
+```bash
+cd /home/assis/Documentos/Doutorado/Projeto/Moea/Bomularp2.0/bomularp-resultados
+git pull --ff-only
+git status
+git add .
+git commit -m "Atualiza relatórios de resultados"
+git push origin main
+```
+
+Faça o `pull` antes de começar uma nova edição. Se já houver alterações locais, salve-as em um commit antes de atualizar. O envio usa a autenticação SSH do GitHub. Não coloque tokens ou senhas nos arquivos do portal. O GitHub Pages continua usando `main` e a raiz `/`, como na publicação existente.
+
+Para atualizar apenas o relatório de ES a partir da análise local, execute na raiz de Bomularp2.0 `python3 analises/ES_propria_artigo_exato_20261217/atualizar_portal.py`; depois revise e envie pelo Git.
