@@ -77,3 +77,10 @@ git push origin main
 Faça o `pull` antes de começar uma nova edição. Se já houver alterações locais, salve-as em um commit antes de atualizar. O envio usa a autenticação SSH do GitHub. Não coloque tokens ou senhas nos arquivos do portal. O GitHub Pages continua usando `main` e a raiz `/`, como na publicação existente.
 
 Para atualizar apenas o relatório de ES a partir da análise local, execute na raiz de Bomularp2.0 `python3 analises/ES_propria_artigo_exato_20261217/atualizar_portal.py`; depois revise e envie pelo Git.
+
+
+## CE — inicialização própria, atualização de 17/12/2026
+
+`ce/inicializacao-propria/index.html` reúne a comparação mais recente entre a inicialização própria, a explícita anterior, as 30 execuções do artigo e a referência parcial do método exato. Inclui Pareto, boxplots, indicadores, testes estatísticos e dados congelados. O relatório anterior em `ce/comparacao-evolutivos/` e a solução em `ce/solucao-intermediaria/` foram preservados.
+
+Para atualizar esse estudo a partir da análise local: `python3 analises/CE_propria_artigo_exato_20261217/atualizar_portal.py`, na raiz de Bomularp2.0. Depois revise e envie pelo Git conforme as instruções acima.
