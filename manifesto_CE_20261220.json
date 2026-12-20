@@ -1,0 +1,29 @@
+{
+  "estudo": "CE — inicialização própria, artigo e exato parcial",
+  "data": "2026-12-20",
+  "relatorio": "ce/inicializacao-propria/index.html",
+  "arquivos": {
+    "ce/inicializacao-propria/pareto_CE_detalhe.png": "f4ba4ccbfdacca9f3f8900698d6881dd84959d4f8a968e89784b7eb097cdd648",
+    "ce/inicializacao-propria/pareto_CE.png": "acd505d84f6bdbb27d5820cb4e0c71f07ea6627e9e479ff9abe5bf83dfbe6c50",
+    "ce/inicializacao-propria/hv_pareado_CE.png": "367fc5a3f2ec394557af1ee670e66cc24b81bb29f7255f98257280ff7299bd93",
+    "ce/inicializacao-propria/pareto_CE.pdf": "49369c3b130c53be049048024f2a0f2af2d24f30ec93ce1f4767f7b83b98e0b0",
+    "ce/inicializacao-propria/pareto_CE_detalhe.pdf": "78c401f4aefb2312773df9160cfc8cf3cf9c54ea42bdd6b57c06513ba70f6160",
+    "ce/inicializacao-propria/proximidade_exato_CE.pdf": "48975e618dc73c03ee970bfbe3487e3b7425dd0d291b9ae226fd930bbe896c08",
+    "ce/inicializacao-propria/snapshot.json": "9a84399ba44297041239c698209e1c0a06bf55861f952f31a2d303449725c22a",
+    "ce/inicializacao-propria/fronteiras.json": "ab8cd4c3fdd105c8bb9eec5c6933c932978afee8c5b0947ad4afd1a622b7e42e",
+    "ce/inicializacao-propria/pareto_CE.svg": "cf5666cd5c579d4974a68528e8c3d1f2b26ccb46876b381d8e632f50fc80c17a",
+    "ce/inicializacao-propria/index.html": "174675d1d264ada885bc5d626163ae68b276cf20f3472389db338aebefe0fb4c",
+    "ce/inicializacao-propria/proximidade_exato_CE.svg": "a8c4a17576048beb11898b1ed35b5f22c1a707025413b636e4a814c8b649aef9",
+    "ce/inicializacao-propria/resultados.json": "718a2a9d6691e2b0883db399b573b0d8491412dd1ce239efdcb3c3bb261e8eaf",
+    "ce/inicializacao-propria/hv_pareado_CE.pdf": "41e4f2260a3546add78e808377bca08717d8f073813ac6e0361f074f2a961e68",
+    "ce/inicializacao-propria/proximidade_exato_CE.png": "aad54f12781b7dc41019836f347d158d2bbee069789490cab6307fc848df3e46",
+    "ce/inicializacao-propria/pontos_exato_CE.csv": "f23a116296f5df5bfbe72b0a618e8859a8732c80a1e2210cfbed4d8d48ebc730",
+    "ce/inicializacao-propria/boxplots_CE.png": "5eae8f0c7fc4f75de2336679ea99c4d9e5cb1dd1a996a8b0f138fa5beda98930",
+    "ce/inicializacao-propria/boxplots_CE.pdf": "f50c117053a72fee9706680d505257863e2162c4bf15f7e7ed9c86b2452c1eb3",
+    "ce/inicializacao-propria/boxplots_CE.svg": "8788dc0cdd61a7c366a94772078b04f3da926efbab1b01a6c7fd71379aacbb5a",
+    "ce/inicializacao-propria/relatorio_CE.zip": "afa7bf426d0d508df860cca96cd4783d5cadab8bd538df18922d22b81d0cb440",
+    "ce/inicializacao-propria/hv_pareado_CE.svg": "906fe6d3582196c9d8e908056f9ca5cbce0a2d839dcc48f16a747ce1f9702ef2",
+    "ce/inicializacao-propria/manifesto.json": "97f2fc6903d82c82d2c156ba06ce95f701c048165ba5b0a4b51e8624593a572a",
+    "ce/inicializacao-propria/pareto_CE_detalhe.svg": "5ce369252d0e0851443b4bb1a1000cf7a9f3b3cc5ad7516cc8550ba0b07173d8"
+  }
+}

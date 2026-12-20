@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17T09:20:35.320338",
+  "date": "2026-12-20T06:52:27.824745-03:00",
   "reference_hv": [
     4422800.185209993,
     13231.815739999995
@@ -2333,6 +2333,6 @@
       0.0
     ]
   ],
-  "exact_priority_status": "Em execução",
+  "exact_priority_status": "Rodada encerrada",
   "exact_priority_job": "1311768.cluster.localdomain"
 }
