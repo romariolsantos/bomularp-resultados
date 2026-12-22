@@ -88,3 +88,5 @@ Para atualizar esse estudo a partir da análise local: `python3 analises/CE_prop
 ## Roraima — demonstração do método, 22/12/2026
 
 [Do indivíduo ao Pareto](rr/demonstracao-metodo/index.html) acompanha a construção da população inicial de RR_A (baseline) e mostra cruzamento, mutação, reparo e VND com dois pais reais. Os sorteios foram registrados em uma reaplicação controlada. A semente 1000 encontrou três dos seis pontos certificados pelo modelo integrado na resolução testada de 1 metro em f₂. Os rastros da construção e dos operadores estão na pasta do relatório.
+
+O [tour guiado de Roraima](rr/demonstracao-metodo/index.html?tour=1#populacao) passa por sete etapas e permite comparar seis registros da fronteira da execução original. A página completa também está disponível pelo cartão de Roraima.
