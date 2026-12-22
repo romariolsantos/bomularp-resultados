@@ -1,0 +1,269 @@
+{
+  "steps" : [ {
+    "residual" : [ 534, 855, 0, 601, 0, 1122, 495, 496, 956, 391, 740, 1613, 386, 388, 316 ],
+    "candidate" : {
+      "fixed" : [ 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ],
+      "allocations" : [ {
+        "host" : 2,
+        "origin" : 2,
+        "users" : 22337
+      }, {
+        "host" : 2,
+        "origin" : 4,
+        "users" : 1019
+      } ],
+      "routes" : [ {
+        "base" : 2,
+        "stops" : [ 1, 8, 7, 5, 11, 13, 12, 6 ]
+      }, {
+        "base" : 2,
+        "stops" : [ 0, 10 ]
+      }, {
+        "base" : 2,
+        "stops" : [ 9, 3 ]
+      }, {
+        "base" : 2,
+        "stops" : [ 14 ]
+      } ]
+    },
+    "route_ok" : true,
+    "added" : 0
+  }, {
+    "residual" : [ 534, 855, 0, 601, 0, 0, 495, 0, 956, 391, 740, 1613, 386, 388, 316 ],
+    "candidate" : {
+      "fixed" : [ 0, 0, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ],
+      "allocations" : [ {
+        "host" : 2,
+        "origin" : 2,
+        "users" : 22337
+      }, {
+        "host" : 5,
+        "origin" : 5,
+        "users" : 1122
+      }, {
+        "host" : 2,
+        "origin" : 4,
+        "users" : 1019
+      }, {
+        "host" : 5,
+        "origin" : 7,
+        "users" : 496
+      } ],
+      "routes" : [ {
+        "base" : 2,
+        "stops" : [ 6, 12, 13, 11 ]
+      }, {
+        "base" : 2,
+        "stops" : [ 1, 8, 3, 9 ]
+      }, {
+        "base" : 2,
+        "stops" : [ 0, 10 ]
+      }, {
+        "base" : 2,
+        "stops" : [ 14 ]
+      } ]
+    },
+    "route_ok" : true,
+    "added" : 1
+  }, {
+    "residual" : [ 534, 855, 0, 601, 0, 0, 495, 0, 0, 391, 740, 1613, 386, 388, 316 ],
+    "candidate" : {
+      "fixed" : [ 0, 0, 5, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0 ],
+      "allocations" : [ {
+        "host" : 2,
+        "origin" : 2,
+        "users" : 22337
+      }, {
+        "host" : 5,
+        "origin" : 5,
+        "users" : 1122
+      }, {
+        "host" : 8,
+        "origin" : 8,
+        "users" : 956
+      }, {
+        "host" : 2,
+        "origin" : 4,
+        "users" : 1019
+      }, {
+        "host" : 8,
+        "origin" : 7,
+        "users" : 496
+      } ],
+      "routes" : [ {
+        "base" : 2,
+        "stops" : [ 11 ]
+      }, {
+        "base" : 2,
+        "stops" : [ 10 ]
+      }, {
+        "base" : 2,
+        "stops" : [ 1 ]
+      } ]
+    },
+    "route_ok" : false,
+    "added" : 2
+  }, {
+    "residual" : [ 534, 855, 0, 601, 0, 0, 495, 0, 0, 391, 0, 1613, 386, 388, 316 ],
+    "candidate" : {
+      "fixed" : [ 0, 0, 5, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0 ],
+      "allocations" : [ {
+        "host" : 2,
+        "origin" : 2,
+        "users" : 22337
+      }, {
+        "host" : 5,
+        "origin" : 5,
+        "users" : 1122
+      }, {
+        "host" : 8,
+        "origin" : 8,
+        "users" : 956
+      }, {
+        "host" : 10,
+        "origin" : 10,
+        "users" : 740
+      }, {
+        "host" : 2,
+        "origin" : 4,
+        "users" : 1019
+      }, {
+        "host" : 8,
+        "origin" : 7,
+        "users" : 496
+      } ],
+      "routes" : [ {
+        "base" : 2,
+        "stops" : [ 11 ]
+      }, {
+        "base" : 2,
+        "stops" : [ 1 ]
+      } ]
+    },
+    "route_ok" : false,
+    "added" : 3
+  }, {
+    "residual" : [ 534, 855, 0, 601, 0, 0, 495, 0, 0, 0, 0, 1613, 386, 388, 316 ],
+    "candidate" : {
+      "fixed" : [ 0, 0, 5, 0, 0, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0 ],
+      "allocations" : [ {
+        "host" : 2,
+        "origin" : 2,
+        "users" : 22337
+      }, {
+        "host" : 5,
+        "origin" : 5,
+        "users" : 1122
+      }, {
+        "host" : 8,
+        "origin" : 8,
+        "users" : 956
+      }, {
+        "host" : 9,
+        "origin" : 9,
+        "users" : 391
+      }, {
+        "host" : 10,
+        "origin" : 10,
+        "users" : 740
+      }, {
+        "host" : 2,
+        "origin" : 4,
+        "users" : 1019
+      }, {
+        "host" : 8,
+        "origin" : 7,
+        "users" : 496
+      } ],
+      "routes" : [ {
+        "base" : 2,
+        "stops" : [ 11 ]
+      } ]
+    },
+    "route_ok" : false,
+    "added" : 4
+  }, {
+    "residual" : [ 534, 855, 0, 601, 0, 0, 0, 0, 0, 0, 0, 1613, 0, 0, 316 ],
+    "candidate" : {
+      "fixed" : [ 0, 0, 5, 0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 0 ],
+      "allocations" : [ {
+        "host" : 2,
+        "origin" : 2,
+        "users" : 22337
+      }, {
+        "host" : 5,
+        "origin" : 5,
+        "users" : 1122
+      }, {
+        "host" : 6,
+        "origin" : 6,
+        "users" : 495
+      }, {
+        "host" : 8,
+        "origin" : 8,
+        "users" : 956
+      }, {
+        "host" : 9,
+        "origin" : 9,
+        "users" : 391
+      }, {
+        "host" : 10,
+        "origin" : 10,
+        "users" : 740
+      }, {
+        "host" : 2,
+        "origin" : 4,
+        "users" : 1019
+      }, {
+        "host" : 8,
+        "origin" : 7,
+        "users" : 496
+      }, {
+        "host" : 6,
+        "origin" : 13,
+        "users" : 388
+      }, {
+        "host" : 6,
+        "origin" : 12,
+        "users" : 386
+      } ],
+      "routes" : [ ]
+    },
+    "route_ok" : false,
+    "added" : 5
+  } ],
+  "chosen" : {
+    "fixed" : [ 0, 0, 5, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0 ],
+    "allocations" : [ {
+      "host" : 2,
+      "origin" : 2,
+      "users" : 22337
+    }, {
+      "host" : 5,
+      "origin" : 5,
+      "users" : 1122
+    }, {
+      "host" : 2,
+      "origin" : 4,
+      "users" : 1019
+    }, {
+      "host" : 5,
+      "origin" : 7,
+      "users" : 496
+    } ],
+    "routes" : [ {
+      "base" : 2,
+      "stops" : [ 6, 12, 13, 11 ]
+    }, {
+      "base" : 2,
+      "stops" : [ 3, 9 ]
+    }, {
+      "base" : 2,
+      "stops" : [ 8, 1, 0, 10 ]
+    }, {
+      "base" : 2,
+      "stops" : [ 14 ]
+    } ]
+  },
+  "strategy" : "DIVERSITY"
+}

@@ -84,3 +84,7 @@ Para atualizar apenas o relatório de ES a partir da análise local, execute na 
 `ce/inicializacao-propria/index.html` reúne a comparação mais recente entre a inicialização própria, a explícita anterior, as 30 execuções do artigo e a referência parcial do método exato. Inclui Pareto, boxplots, indicadores, testes estatísticos e dados congelados. O relatório anterior em `ce/comparacao-evolutivos/` e a solução em `ce/solucao-intermediaria/` foram preservados.
 
 Para atualizar esse estudo a partir da análise local: `python3 analises/CE_propria_artigo_exato_20261217/atualizar_portal.py`, na raiz de Bomularp2.0. Depois revise e envie pelo Git conforme as instruções acima.
+
+## Roraima — demonstração do método, 22/12/2026
+
+[Do indivíduo ao Pareto](rr/demonstracao-metodo/index.html) acompanha a construção da população inicial de RR_A (baseline) e mostra cruzamento, mutação, reparo e VND com dois pais reais. Os sorteios foram registrados em uma reaplicação controlada. A semente 1000 encontrou três dos seis pontos certificados pelo modelo integrado na resolução testada de 1 metro em f₂. Os rastros da construção e dos operadores estão na pasta do relatório.
