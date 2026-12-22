@@ -1,9 +1,10 @@
 {
   "selection": {
-    "source": "MT/stable_on/semente_1019",
-    "seed": 1019,
-    "index": 42,
-    "selection": "Ponto da união não dominada das 30 execuções ajustadas (1000–1029), mais próximo do centro dos objetivos normalizados pelos extremos dessa união"
+    "source": "MT/Inicialização orientada por rotas com configuração calibrada pelo irace/semente_1023",
+    "seed": 1023,
+    "index": 67,
+    "selection": "Ponto intermediário da fronteira do NSGA-II mostrada no portal",
+    "source_sha256": "6b03e45f3cfc004d3b708970ea6f11ad3c1c599c94abbed4de8ba266d9e11447"
   },
   "solution": {
     "fixed_counts": [
@@ -27,7 +28,7 @@
       0,
       1,
       2,
-      0,
+      1,
       2,
       1,
       1,
@@ -52,7 +53,7 @@
       0,
       0,
       1,
-      0,
+      1,
       0,
       2,
       0,
@@ -66,7 +67,7 @@
       0,
       1,
       1,
-      0,
+      1,
       0,
       0,
       2,
@@ -87,12 +88,12 @@
       2,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
       1,
+      0,
+      0,
+      0,
+      0,
+      0,
       0,
       0,
       1,
@@ -108,7 +109,7 @@
       1,
       3,
       0,
-      1,
+      0,
       0,
       0,
       0,
@@ -141,7 +142,7 @@
       0,
       0,
       0,
-      3,
+      2,
       0,
       1,
       0,
@@ -154,21 +155,6 @@
         "host": 1,
         "origin": 1,
         "quantity": 1737
-      },
-      {
-        "host": 2,
-        "origin": 2,
-        "quantity": 4110
-      },
-      {
-        "host": 11,
-        "origin": 11,
-        "quantity": 1164
-      },
-      {
-        "host": 11,
-        "origin": 102,
-        "quantity": 164
       },
       {
         "host": 13,
@@ -201,19 +187,14 @@
         "quantity": 6640
       },
       {
-        "host": 21,
-        "origin": 21,
-        "quantity": 2155
+        "host": 20,
+        "origin": 20,
+        "quantity": 646
       },
       {
         "host": 22,
         "origin": 22,
-        "quantity": 2693
-      },
-      {
-        "host": 23,
-        "origin": 23,
-        "quantity": 438
+        "quantity": 2694
       },
       {
         "host": 30,
@@ -241,24 +222,9 @@
         "quantity": 1855
       },
       {
-        "host": 34,
-        "origin": 94,
-        "quantity": 752
-      },
-      {
         "host": 37,
         "origin": 37,
         "quantity": 50040
-      },
-      {
-        "host": 40,
-        "origin": 6,
-        "quantity": 640
-      },
-      {
-        "host": 40,
-        "origin": 40,
-        "quantity": 1458
       },
       {
         "host": 44,
@@ -266,14 +232,9 @@
         "quantity": 443
       },
       {
-        "host": 47,
-        "origin": 47,
-        "quantity": 2118
-      },
-      {
-        "host": 47,
-        "origin": 81,
-        "quantity": 442
+        "host": 50,
+        "origin": 50,
+        "quantity": 402
       },
       {
         "host": 53,
@@ -286,19 +247,9 @@
         "quantity": 2202
       },
       {
-        "host": 54,
-        "origin": 111,
-        "quantity": 313
-      },
-      {
         "host": 57,
         "origin": 57,
         "quantity": 2398
-      },
-      {
-        "host": 57,
-        "origin": 82,
-        "quantity": 305
       },
       {
         "host": 57,
@@ -316,9 +267,19 @@
         "quantity": 3164
       },
       {
+        "host": 59,
+        "origin": 59,
+        "quantity": 636
+      },
+      {
         "host": 62,
         "origin": 62,
-        "quantity": 4104
+        "quantity": 4103
+      },
+      {
+        "host": 65,
+        "origin": 65,
+        "quantity": 736
       },
       {
         "host": 67,
@@ -328,62 +289,27 @@
       {
         "host": 77,
         "origin": 77,
-        "quantity": 1459
+        "quantity": 2612
       },
       {
-        "host": 85,
-        "origin": 85,
-        "quantity": 1494
-      },
-      {
-        "host": 88,
-        "origin": 66,
-        "quantity": 1251
-      },
-      {
-        "host": 88,
-        "origin": 88,
-        "quantity": 2123
-      },
-      {
-        "host": 90,
-        "origin": 90,
-        "quantity": 2227
+        "host": 80,
+        "origin": 80,
+        "quantity": 1788
       },
       {
         "host": 93,
         "origin": 93,
-        "quantity": 3320
-      },
-      {
-        "host": 98,
-        "origin": 98,
-        "quantity": 1817
+        "quantity": 3304
       },
       {
         "host": 99,
         "origin": 99,
-        "quantity": 4769
-      },
-      {
-        "host": 101,
-        "origin": 101,
-        "quantity": 1568
-      },
-      {
-        "host": 113,
-        "origin": 113,
-        "quantity": 17241
+        "quantity": 4685
       },
       {
         "host": 118,
         "origin": 118,
         "quantity": 441
-      },
-      {
-        "host": 122,
-        "origin": 122,
-        "quantity": 1186
       },
       {
         "host": 124,
@@ -401,51 +327,302 @@
         "quantity": 602
       },
       {
-        "host": 127,
-        "origin": 127,
-        "quantity": 7350
-      },
-      {
-        "host": 134,
-        "origin": 134,
-        "quantity": 20274
-      },
-      {
         "host": 136,
         "origin": 136,
         "quantity": 1173
       },
       {
-        "host": 31,
-        "origin": 76,
-        "quantity": 851
+        "host": 21,
+        "origin": 21,
+        "quantity": 2155
+      },
+      {
+        "host": 23,
+        "origin": 23,
+        "quantity": 438
+      },
+      {
+        "host": 62,
+        "origin": 62,
+        "quantity": 1
+      },
+      {
+        "host": 122,
+        "origin": 122,
+        "quantity": 1186
+      },
+      {
+        "host": 88,
+        "origin": 66,
+        "quantity": 1169
+      },
+      {
+        "host": 11,
+        "origin": 102,
+        "quantity": 164
+      },
+      {
+        "host": 2,
+        "origin": 2,
+        "quantity": 4110
+      },
+      {
+        "host": 47,
+        "origin": 81,
+        "quantity": 442
+      },
+      {
+        "host": 40,
+        "origin": 40,
+        "quantity": 1458
+      },
+      {
+        "host": 124,
+        "origin": 106,
+        "quantity": 110
+      },
+      {
+        "host": 88,
+        "origin": 88,
+        "quantity": 2123
+      },
+      {
+        "host": 47,
+        "origin": 47,
+        "quantity": 2118
+      },
+      {
+        "host": 67,
+        "origin": 46,
+        "quantity": 245
+      },
+      {
+        "host": 11,
+        "origin": 11,
+        "quantity": 1164
+      },
+      {
+        "host": 88,
+        "origin": 66,
+        "quantity": 54
+      },
+      {
+        "host": 88,
+        "origin": 66,
+        "quantity": 20
+      },
+      {
+        "host": 88,
+        "origin": 66,
+        "quantity": 5
+      },
+      {
+        "host": 37,
+        "origin": 134,
+        "quantity": 444
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 6758
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 6596
+      },
+      {
+        "host": 37,
+        "origin": 134,
+        "quantity": 37
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 11
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 57
+      },
+      {
+        "host": 37,
+        "origin": 134,
+        "quantity": 14
+      },
+      {
+        "host": 20,
+        "origin": 83,
+        "quantity": 498
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 16
+      },
+      {
+        "host": 54,
+        "origin": 60,
+        "quantity": 1015
+      },
+      {
+        "host": 88,
+        "origin": 66,
+        "quantity": 1
+      },
+      {
+        "host": 90,
+        "origin": 90,
+        "quantity": 2227
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 4
+      },
+      {
+        "host": 45,
+        "origin": 45,
+        "quantity": 360
+      },
+      {
+        "host": 88,
+        "origin": 66,
+        "quantity": 2
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 2
+      },
+      {
+        "host": 57,
+        "origin": 82,
+        "quantity": 305
+      },
+      {
+        "host": 127,
+        "origin": 127,
+        "quantity": 7350
+      },
+      {
+        "host": 34,
+        "origin": 94,
+        "quantity": 752
+      },
+      {
+        "host": 113,
+        "origin": 113,
+        "quantity": 17241
+      },
+      {
+        "host": 98,
+        "origin": 98,
+        "quantity": 1817
+      },
+      {
+        "host": 37,
+        "origin": 134,
+        "quantity": 68
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 16
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 4
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 12
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 33
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 4
+      },
+      {
+        "host": 40,
+        "origin": 6,
+        "quantity": 640
+      },
+      {
+        "host": 16,
+        "origin": 131,
+        "quantity": 393
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 2
+      },
+      {
+        "host": 134,
+        "origin": 134,
+        "quantity": 1
+      },
+      {
+        "host": 11,
+        "origin": 49,
+        "quantity": 151
       }
     ],
     "routes": [
       {
-        "base": 16,
+        "base": 37,
         "stops": [
-          45,
-          83,
+          28,
+          75,
+          89,
+          85,
           119,
-          20,
-          80
+          99,
+          41,
+          111,
+          14,
+          120
         ],
         "quantities": {
-          "45": 360,
-          "83": 498,
+          "28": 1542,
+          "75": 330,
+          "89": 221,
+          "85": 1494,
           "119": 218,
-          "20": 646,
-          "80": 1788
+          "99": 84,
+          "41": 676,
+          "111": 313,
+          "14": 557,
+          "120": 1174
         },
-        "distance": 674.7065,
-        "time": 53774.7065,
-        "users": 3510,
-        "utilization": 53.04480991556187
+        "distance": 1066.6911353677929,
+        "time": 101101.69113536779,
+        "users": 6609,
+        "utilization": 99.72941439331576
       },
       {
         "base": 124,
         "stops": [
+          50,
+          51,
+          128,
+          139,
+          109,
+          77,
+          117,
+          79,
+          42,
+          135,
+          106,
           29,
           132,
           65,
@@ -453,138 +630,147 @@
           52
         ],
         "quantities": {
+          "50": 1,
+          "51": 446,
+          "128": 767,
+          "139": 340,
+          "109": 1015,
+          "77": 63,
+          "117": 153,
+          "79": 602,
+          "42": 557,
+          "135": 813,
+          "106": 200,
           "29": 732,
           "132": 244,
-          "65": 737,
+          "65": 1,
           "74": 279,
           "52": 337
         },
-        "distance": 459.8873324359361,
-        "time": 35844.88733243594,
-        "users": 2329,
-        "utilization": 35.3583563490727
-      },
-      {
-        "base": 37,
-        "stops": [
-          120,
-          14,
-          60,
-          41,
-          22,
-          89,
-          75,
-          28
-        ],
-        "quantities": {
-          "120": 1174,
-          "14": 557,
-          "60": 1015,
-          "41": 676,
-          "22": 1,
-          "89": 221,
-          "75": 330,
-          "28": 1542
-        },
-        "distance": 763.3063353677928,
-        "time": 84223.30633536779,
-        "users": 5516,
-        "utilization": 83.08012383144707
+        "distance": 1481.5503010794025,
+        "time": 101171.5503010794,
+        "users": 6550,
+        "utilization": 99.79832534434128
       },
       {
         "base": 124,
         "stops": [
-          106,
-          135,
-          42,
-          79,
-          117,
-          77,
-          109,
-          139,
-          128,
-          51,
-          50
-        ],
-        "quantities": {
-          "106": 310,
-          "135": 813,
-          "42": 557,
-          "79": 602,
-          "117": 153,
-          "77": 1216,
-          "109": 1015,
-          "139": 340,
-          "128": 767,
-          "51": 446,
-          "50": 403
-        },
-        "distance": 1049.4648686434664,
-        "time": 101369.46486864347,
-        "users": 6622,
-        "utilization": 99.99355357149963
-      },
-      {
-        "base": 124,
-        "stops": [
-          59,
           36,
           71,
           140,
           8,
           84,
           26,
+          76,
           137,
           129
         ],
         "quantities": {
-          "59": 636,
           "36": 690,
           "71": 858,
           "140": 534,
           "8": 538,
           "84": 894,
           "26": 808,
+          "76": 851,
           "137": 351,
           "129": 832
         },
-        "distance": 1270.351787534589,
-        "time": 94195.35178753459,
-        "users": 6141,
-        "utilization": 92.91681639395378
+        "distance": 1235.622231132779,
+        "time": 97385.62223113277,
+        "users": 6356,
+        "utilization": 96.06378455564708
       },
       {
         "base": 113,
         "stops": [
-          87,
-          5,
-          3,
-          7,
-          10,
-          92,
-          104,
-          131,
-          48,
+          108,
           130,
-          108
+          48,
+          104,
+          92,
+          10,
+          7,
+          3,
+          5,
+          87
         ],
         "quantities": {
-          "87": 1329,
-          "5": 834,
-          "3": 1313,
-          "7": 605,
-          "10": 92,
-          "92": 187,
-          "104": 201,
-          "131": 393,
-          "48": 1003,
+          "108": 293,
           "130": 254,
-          "108": 293
+          "48": 1003,
+          "104": 201,
+          "92": 187,
+          "10": 92,
+          "7": 605,
+          "3": 1313,
+          "5": 834,
+          "87": 1329
         },
-        "distance": 903.774045723814,
-        "time": 99453.77404572381,
-        "users": 6504,
-        "utilization": 98.10386486517895
+        "distance": 843.9635,
+        "time": 93408.9635,
+        "users": 6111,
+        "utilization": 92.14110193734217
+      },
+      {
+        "base": 19,
+        "stops": [
+          38,
+          61,
+          105,
+          116,
+          49,
+          43,
+          56,
+          133,
+          35,
+          73,
+          64,
+          93,
+          96,
+          101
+        ],
+        "quantities": {
+          "38": 418,
+          "61": 343,
+          "105": 376,
+          "116": 298,
+          "49": 40,
+          "43": 273,
+          "56": 679,
+          "133": 240,
+          "35": 249,
+          "73": 410,
+          "64": 991,
+          "93": 17,
+          "96": 713,
+          "101": 1568
+        },
+        "distance": 841.8442115538493,
+        "time": 101326.84421155385,
+        "users": 6615,
+        "utilization": 99.95151141449047
+      },
+      {
+        "base": 37,
+        "stops": [
+          0,
+          114,
+          68,
+          55,
+          70
+        ],
+        "quantities": {
+          "0": 403,
+          "114": 1238,
+          "68": 1059,
+          "55": 524,
+          "70": 1066
+        },
+        "distance": 332.90139999999997,
+        "time": 65132.9014,
+        "users": 4290,
+        "utilization": 64.24883739741162
       },
       {
         "base": 124,
@@ -598,29 +784,6 @@
         "time": 4061.8606669753663,
         "users": 166,
         "utilization": 4.00672808847791
-      },
-      {
-        "base": 37,
-        "stops": [
-          134,
-          70,
-          55,
-          68,
-          114,
-          0
-        ],
-        "quantities": {
-          "134": 556,
-          "70": 1066,
-          "55": 524,
-          "68": 1059,
-          "114": 1238,
-          "0": 403
-        },
-        "distance": 333.1436,
-        "time": 73563.1436,
-        "users": 4846,
-        "utilization": 72.5646539614899
       },
       {
         "base": 16,
@@ -687,68 +850,41 @@
         "utilization": 83.6718151238952
       },
       {
-        "base": 19,
+        "base": 37,
         "stops": [
-          38,
-          61,
-          105,
-          116,
-          49,
-          43,
-          56,
-          133,
-          35,
-          73,
-          64,
-          93,
-          96,
-          46
+          134
         ],
         "quantities": {
-          "38": 418,
-          "61": 343,
-          "105": 376,
-          "116": 298,
-          "49": 191,
-          "43": 273,
-          "56": 679,
-          "133": 240,
-          "35": 249,
-          "73": 410,
-          "64": 991,
-          "93": 1,
-          "96": 713,
-          "46": 245
+          "134": 6751
         },
-        "distance": 816.2686115538493,
-        "time": 83481.26861155385,
-        "users": 5427,
-        "utilization": 82.34815795805108
+        "distance": 14.875200000000001,
+        "time": 101369.8752,
+        "users": 6751,
+        "utilization": 99.99395833333332
       }
     ],
-    "f1": 197341.9814011078,
-    "f2": 10207.212002050079
+    "f1": 236904.09137064428,
+    "f2": 9753.75689992445
   },
   "audit": {
     "valid": true,
     "errors": [],
-    "f1": 197341.9814011078,
-    "f2": 10207.212002050082,
+    "f1": 236904.09137064428,
+    "f2": 9753.756899924458,
     "total_covered": 246422,
-    "fixed_equipment": 86,
-    "mobile_equipment": 11,
+    "fixed_equipment": 87,
+    "mobile_equipment": 10,
     "mobile_times": [
-      53774.7065,
-      35844.88733243594,
-      84223.30633536779,
-      101369.46486864347,
-      94195.35178753459,
-      99453.77404572381,
+      101101.69113536779,
+      101171.5503010794,
+      97385.62223113277,
+      93408.9635,
+      101326.84421155385,
+      65132.9014,
       4061.8606669753663,
-      73563.1436,
       97286.30895381527,
       84823.1393,
-      83481.26861155385
+      101369.8752
     ]
   },
   "parameters": {
@@ -1160,10 +1296,10 @@
       "code": "5102603",
       "name": "Campinápolis",
       "demand": 646,
-      "fixed_units": 0,
-      "fixed_local": 0,
+      "fixed_units": 1,
+      "fixed_local": 646,
       "fixed_external": 0,
-      "mobile": 646,
+      "mobile": 0,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -1199,9 +1335,9 @@
       "name": "Campo Verde",
       "demand": 2694,
       "fixed_units": 1,
-      "fixed_local": 2693,
+      "fixed_local": 2694,
       "fixed_external": 0,
-      "mobile": 1,
+      "mobile": 0,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -1642,10 +1778,10 @@
       "code": "5103908",
       "name": "General Carneiro",
       "demand": 360,
-      "fixed_units": 0,
-      "fixed_local": 0,
+      "fixed_units": 1,
+      "fixed_local": 360,
       "fixed_external": 0,
-      "mobile": 360,
+      "mobile": 0,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -1663,15 +1799,22 @@
       "demand": 245,
       "fixed_units": 0,
       "fixed_local": 0,
-      "fixed_external": 0,
-      "mobile": 245,
-      "travellers": 0,
-      "travellers_pct": 0.0,
-      "mean_travel_km": 0,
-      "max_travel_km": 0,
-      "mean_all_km": 0.0,
-      "contribution": 0,
-      "destinations": [],
+      "fixed_external": 245,
+      "mobile": 0,
+      "travellers": 245,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 39.687400000000004,
+      "max_travel_km": 39.687400000000004,
+      "mean_all_km": 39.687400000000004,
+      "contribution": 9723.413,
+      "destinations": [
+        {
+          "host": 67,
+          "name": "Mirassol d'Oeste",
+          "users": 245,
+          "distance": 39.687400000000004
+        }
+      ],
       "longitude": -58.310608,
       "latitude": -15.769489
     },
@@ -1720,15 +1863,22 @@
       "demand": 191,
       "fixed_units": 0,
       "fixed_local": 0,
-      "fixed_external": 0,
-      "mobile": 191,
-      "travellers": 0,
-      "travellers_pct": 0.0,
-      "mean_travel_km": 0,
-      "max_travel_km": 0,
-      "mean_all_km": 0.0,
-      "contribution": 0,
-      "destinations": [],
+      "fixed_external": 151,
+      "mobile": 40,
+      "travellers": 151,
+      "travellers_pct": 79.05759162303664,
+      "mean_travel_km": 31.5309,
+      "max_travel_km": 31.530900000000003,
+      "mean_all_km": 24.92757015706806,
+      "contribution": 4761.1659,
+      "destinations": [
+        {
+          "host": 11,
+          "name": "Araputanga",
+          "users": 151,
+          "distance": 31.530900000000003
+        }
+      ],
       "longitude": -58.577013,
       "latitude": -15.493926
     },
@@ -1738,9 +1888,9 @@
       "name": "Ipiranga do Norte",
       "demand": 403,
       "fixed_units": 1,
-      "fixed_local": 0,
+      "fixed_local": 402,
       "fixed_external": 0,
-      "mobile": 403,
+      "mobile": 1,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -1908,10 +2058,10 @@
       "code": "5105176",
       "name": "Juruena",
       "demand": 636,
-      "fixed_units": 0,
-      "fixed_local": 0,
+      "fixed_units": 1,
+      "fixed_local": 636,
       "fixed_external": 0,
-      "mobile": 636,
+      "mobile": 0,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -1929,15 +2079,22 @@
       "demand": 1015,
       "fixed_units": 0,
       "fixed_local": 0,
-      "fixed_external": 0,
-      "mobile": 1015,
-      "travellers": 0,
-      "travellers_pct": 0.0,
-      "mean_travel_km": 0,
-      "max_travel_km": 0,
-      "mean_all_km": 0.0,
-      "contribution": 0,
-      "destinations": [],
+      "fixed_external": 1015,
+      "mobile": 0,
+      "travellers": 1015,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 17.9393,
+      "max_travel_km": 17.9393,
+      "mean_all_km": 17.9393,
+      "contribution": 18208.3895,
+      "destinations": [
+        {
+          "host": 54,
+          "name": "Jaciara",
+          "users": 1015,
+          "distance": 17.9393
+        }
+      ],
       "longitude": -54.890739,
       "latitude": -16.053997
     },
@@ -2023,9 +2180,9 @@
       "name": "Marcelândia",
       "demand": 737,
       "fixed_units": 1,
-      "fixed_local": 0,
+      "fixed_local": 736,
       "fixed_external": 0,
-      "mobile": 737,
+      "mobile": 1,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -2050,12 +2207,42 @@
       "mean_travel_km": 6.0771999999999995,
       "max_travel_km": 6.0771999999999995,
       "mean_all_km": 6.0771999999999995,
-      "contribution": 7602.5772,
+      "contribution": 7602.577199999999,
       "destinations": [
         {
           "host": 88,
           "name": "Peixoto de Azevedo",
-          "users": 1251,
+          "users": 1169,
+          "distance": 6.0771999999999995
+        },
+        {
+          "host": 88,
+          "name": "Peixoto de Azevedo",
+          "users": 54,
+          "distance": 6.0771999999999995
+        },
+        {
+          "host": 88,
+          "name": "Peixoto de Azevedo",
+          "users": 20,
+          "distance": 6.0771999999999995
+        },
+        {
+          "host": 88,
+          "name": "Peixoto de Azevedo",
+          "users": 5,
+          "distance": 6.0771999999999995
+        },
+        {
+          "host": 88,
+          "name": "Peixoto de Azevedo",
+          "users": 1,
+          "distance": 6.0771999999999995
+        },
+        {
+          "host": 88,
+          "name": "Peixoto de Azevedo",
+          "users": 2,
           "distance": 6.0771999999999995
         }
       ],
@@ -2240,22 +2427,15 @@
       "demand": 851,
       "fixed_units": 0,
       "fixed_local": 0,
-      "fixed_external": 851,
-      "mobile": 0,
-      "travellers": 851,
-      "travellers_pct": 100.0,
-      "mean_travel_km": 51.8039,
-      "max_travel_km": 51.8039,
-      "mean_all_km": 51.8039,
-      "contribution": 44085.1189,
-      "destinations": [
-        {
-          "host": 31,
-          "name": "Colíder",
-          "users": 851,
-          "distance": 51.8039
-        }
-      ],
+      "fixed_external": 0,
+      "mobile": 851,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
       "longitude": -55.708856,
       "latitude": -10.636953
     },
@@ -2265,9 +2445,9 @@
       "name": "Nova Mutum",
       "demand": 2675,
       "fixed_units": 2,
-      "fixed_local": 1459,
+      "fixed_local": 2612,
       "fixed_external": 0,
-      "mobile": 1216,
+      "mobile": 63,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -2321,10 +2501,10 @@
       "code": "5106257",
       "name": "Nova Xavantina",
       "demand": 1788,
-      "fixed_units": 0,
-      "fixed_local": 0,
+      "fixed_units": 1,
+      "fixed_local": 1788,
       "fixed_external": 0,
-      "mobile": 1788,
+      "mobile": 0,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -2394,15 +2574,22 @@
       "demand": 498,
       "fixed_units": 0,
       "fixed_local": 0,
-      "fixed_external": 0,
-      "mobile": 498,
-      "travellers": 0,
-      "travellers_pct": 0.0,
-      "mean_travel_km": 0,
-      "max_travel_km": 0,
-      "mean_all_km": 0.0,
-      "contribution": 0,
-      "destinations": [],
+      "fixed_external": 498,
+      "mobile": 0,
+      "travellers": 498,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 45.4532836737681,
+      "max_travel_km": 45.4532836737681,
+      "mean_all_km": 45.4532836737681,
+      "contribution": 22635.73526953651,
+      "destinations": [
+        {
+          "host": 20,
+          "name": "Campinápolis",
+          "users": 498,
+          "distance": 45.4532836737681
+        }
+      ],
       "longitude": -53.023575,
       "latitude": -14.914308
     },
@@ -2430,10 +2617,10 @@
       "code": "5106307",
       "name": "Paranatinga",
       "demand": 1494,
-      "fixed_units": 1,
-      "fixed_local": 1494,
+      "fixed_units": 0,
+      "fixed_local": 0,
       "fixed_external": 0,
-      "mobile": 0,
+      "mobile": 1494,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -2590,9 +2777,9 @@
       "name": "Pontes e Lacerda",
       "demand": 3321,
       "fixed_units": 5,
-      "fixed_local": 3320,
+      "fixed_local": 3304,
       "fixed_external": 0,
-      "mobile": 1,
+      "mobile": 17,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -2718,9 +2905,9 @@
       "name": "Primavera do Leste",
       "demand": 4769,
       "fixed_units": 3,
-      "fixed_local": 4769,
+      "fixed_local": 4685,
       "fixed_external": 0,
-      "mobile": 0,
+      "mobile": 84,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -2755,10 +2942,10 @@
       "code": "5107107",
       "name": "São José dos Quatro Marcos",
       "demand": 1568,
-      "fixed_units": 1,
-      "fixed_local": 1568,
+      "fixed_units": 0,
+      "fixed_local": 0,
       "fixed_external": 0,
-      "mobile": 0,
+      "mobile": 1568,
       "travellers": 0,
       "travellers_pct": 0.0,
       "mean_travel_km": 0,
@@ -2859,15 +3046,22 @@
       "demand": 310,
       "fixed_units": 0,
       "fixed_local": 0,
-      "fixed_external": 0,
-      "mobile": 310,
-      "travellers": 0,
-      "travellers_pct": 0.0,
-      "mean_travel_km": 0,
-      "max_travel_km": 0,
-      "mean_all_km": 0.0,
-      "contribution": 0,
-      "destinations": [],
+      "fixed_external": 110,
+      "mobile": 200,
+      "travellers": 110,
+      "travellers_pct": 35.483870967741936,
+      "mean_travel_km": 42.82569999999999,
+      "max_travel_km": 42.8257,
+      "mean_all_km": 15.196216129032257,
+      "contribution": 4710.826999999999,
+      "destinations": [
+        {
+          "host": 124,
+          "name": "Sinop",
+          "users": 110,
+          "distance": 42.8257
+        }
+      ],
       "longitude": -55.277117,
       "latitude": -11.974928
     },
@@ -2954,22 +3148,15 @@
       "demand": 313,
       "fixed_units": 0,
       "fixed_local": 0,
-      "fixed_external": 313,
-      "mobile": 0,
-      "travellers": 313,
-      "travellers_pct": 100.0,
-      "mean_travel_km": 10.61,
-      "max_travel_km": 10.61,
-      "mean_all_km": 10.61,
-      "contribution": 3320.93,
-      "destinations": [
-        {
-          "host": 54,
-          "name": "Jaciara",
-          "users": 313,
-          "distance": 10.61
-        }
-      ],
+      "fixed_external": 0,
+      "mobile": 313,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
       "longitude": -54.918056,
       "latitude": -16.00145
     },
@@ -3341,15 +3528,22 @@
       "demand": 393,
       "fixed_units": 0,
       "fixed_local": 0,
-      "fixed_external": 0,
-      "mobile": 393,
-      "travellers": 0,
-      "travellers_pct": 0.0,
-      "mean_travel_km": 0,
-      "max_travel_km": 0,
-      "mean_all_km": 0.0,
-      "contribution": 0,
-      "destinations": [],
+      "fixed_external": 393,
+      "mobile": 0,
+      "travellers": 393,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 57.8658,
+      "max_travel_km": 57.8658,
+      "mean_all_km": 57.8658,
+      "contribution": 22741.2594,
+      "destinations": [
+        {
+          "host": 16,
+          "name": "Barra do Garças",
+          "users": 393,
+          "distance": 57.8658
+        }
+      ],
       "longitude": -52.554989,
       "latitude": -16.200328
     },
@@ -3396,17 +3590,42 @@
       "code": "5108402",
       "name": "Várzea Grande",
       "demand": 20830,
-      "fixed_units": 3,
-      "fixed_local": 20274,
-      "fixed_external": 0,
-      "mobile": 556,
-      "travellers": 0,
-      "travellers_pct": 0.0,
-      "mean_travel_km": 0,
-      "max_travel_km": 0,
-      "mean_all_km": 0.0,
-      "contribution": 0,
-      "destinations": [],
+      "fixed_units": 2,
+      "fixed_local": 13516,
+      "fixed_external": 563,
+      "mobile": 6751,
+      "travellers": 563,
+      "travellers_pct": 2.702832453192511,
+      "mean_travel_km": 7.437600000000001,
+      "max_travel_km": 7.437600000000001,
+      "mean_all_km": 0.20102586653864618,
+      "contribution": 4187.3688,
+      "destinations": [
+        {
+          "host": 37,
+          "name": "Cuiabá",
+          "users": 444,
+          "distance": 7.437600000000001
+        },
+        {
+          "host": 37,
+          "name": "Cuiabá",
+          "users": 37,
+          "distance": 7.437600000000001
+        },
+        {
+          "host": 37,
+          "name": "Cuiabá",
+          "users": 14,
+          "distance": 7.437600000000001
+        },
+        {
+          "host": 37,
+          "name": "Cuiabá",
+          "users": 68,
+          "distance": 7.437600000000001
+        }
+      ],
       "longitude": -56.14248,
       "latitude": -15.66312
     },
@@ -3528,16 +3747,16 @@
   "total_demand": 246422,
   "existing": 70,
   "additional": 27,
-  "fixed_units": 86,
-  "mobile_units": 11,
-  "travellers": 6548,
-  "local_users": 186962,
-  "mobile_users": 52912,
-  "travelling_municipalities": 12,
-  "average_travel_km": 30.137749144946213,
-  "max_travel_km": 53.5215,
-  "fixed_capacity": 581188,
-  "fixed_served": 193510,
+  "fixed_units": 87,
+  "mobile_units": 10,
+  "travellers": 8359,
+  "local_users": 182764,
+  "mobile_users": 55299,
+  "travelling_municipalities": 17,
+  "average_travel_km": 28.34120006826705,
+  "max_travel_km": 57.8658,
+  "fixed_capacity": 587946,
+  "fixed_served": 191123,
   "fixed_loads": [
     0,
     1737,
@@ -3550,18 +3769,18 @@
     0,
     0,
     0,
-    1328,
+    1479,
     0,
     1255,
     0,
     0,
-    6112,
+    6505,
     0,
     997,
     6640,
-    0,
+    1144,
     2155,
-    2693,
+    2694,
     438,
     0,
     0,
@@ -3570,13 +3789,13 @@
     0,
     0,
     455,
-    3265,
+    2414,
     1459,
     1141,
     2607,
     0,
     0,
-    50040,
+    50603,
     0,
     0,
     2098,
@@ -3584,39 +3803,29 @@
     0,
     0,
     443,
-    0,
+    360,
     0,
     2560,
     0,
     0,
-    0,
+    402,
     0,
     0,
     830,
-    2515,
+    3217,
     0,
     0,
     3098,
     3749,
-    0,
+    636,
     0,
     0,
     4104,
     0,
     0,
+    736,
     0,
-    0,
-    2062,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1459,
+    2307,
     0,
     0,
     0,
@@ -3624,7 +3833,17 @@
     0,
     0,
     0,
-    1494,
+    0,
+    0,
+    2612,
+    0,
+    0,
+    1788,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     3374,
@@ -3632,15 +3851,15 @@
     2227,
     0,
     0,
-    3320,
+    3304,
     0,
     0,
     0,
     0,
     1817,
-    4769,
+    4685,
     0,
-    1568,
+    0,
     0,
     0,
     0,
@@ -3663,7 +3882,7 @@
     0,
     1186,
     0,
-    11394,
+    11504,
     5930,
     602,
     7350,
@@ -3673,7 +3892,7 @@
     0,
     0,
     0,
-    20274,
+    13516,
     0,
     1173,
     0,
@@ -3684,331 +3903,555 @@
   "front": [
     {
       "f1": 0.0,
-      "f2": 11645.027693384925
+      "f2": 11611.19990971
     },
     {
-      "f1": 3607.9588,
-      "f2": 11532.173593384925
+      "f1": 3320.93,
+      "f2": 11609.22400971
+    },
+    {
+      "f1": 6022.4019,
+      "f2": 11588.28770953
     },
     {
       "f1": 6759.41,
-      "f2": 11367.953493384926
+      "f2": 11364.47690971
     },
     {
-      "f1": 10367.3688,
-      "f2": 11255.099393384926
+      "f1": 12781.8119,
+      "f2": 11355.97960953
     },
     {
-      "f1": 16389.7707,
-      "f2": 11246.602093203144
+      "f1": 14797.656,
+      "f2": 11338.98350886
     },
     {
-      "f1": 19027.5036,
-      "f2": 11216.053495568996
+      "f1": 15419.5448,
+      "f2": 11325.4310119
     },
     {
-      "f1": 21942.0248,
-      "f2": 11173.795993384927
+      "f1": 18129.7404,
+      "f2": 11200.67939338
     },
     {
-      "f1": 26905.512300000002,
-      "f2": 11149.805293384927
+      "f1": 19774.4657,
+      "f2": 11194.6215932
     },
     {
-      "f1": 27646.6701,
-      "f2": 11071.773395387218
+      "f1": 21387.8445,
+      "f2": 11192.1820932
     },
     {
-      "f1": 39221.32609999999,
-      "f2": 11047.490595387218
+      "f1": 22761.2261,
+      "f2": 11164.07299557
     },
     {
-      "f1": 39221.3261,
-      "f2": 10990.469995387219
+      "f1": 24017.7706,
+      "f2": 11164.01360079
     },
     {
-      "f1": 44184.8136,
-      "f2": 10966.479295387218
+      "f1": 24038.7113,
+      "f2": 11066.39141171
     },
     {
-      "f1": 51787.3908,
-      "f2": 10963.718308102814
+      "f1": 27359.6413,
+      "f2": 11064.41551171
     },
     {
-      "f1": 53384.008499999996,
-      "f2": 10929.56089538722
+      "f1": 30273.8445,
+      "f2": 11046.66931171
     },
     {
-      "f1": 55759.4696,
-      "f2": 10885.17589538722
+      "f1": 33594.7745,
+      "f2": 11044.69341171
     },
     {
-      "f1": 67561.4163,
-      "f2": 10858.865811895237
+      "f1": 35613.3673,
+      "f2": 10985.08801171
     },
     {
-      "f1": 74904.3123,
-      "f2": 10821.988411895236
+      "f1": 37611.9433,
+      "f2": 10960.17971171
     },
     {
-      "f1": 78656.79430000001,
-      "f2": 10793.359295569002
+      "f1": 43847.0765,
+      "f2": 10940.45761171
     },
     {
-      "f1": 83481.23379999999,
-      "f2": 10759.575911895237
+      "f1": 46155.7012,
+      "f2": 10934.8055932
     },
     {
-      "f1": 88292.806,
-      "f2": 10746.67763925904
+      "f1": 47711.7648,
+      "f2": 10904.07671171
     },
     {
-      "f1": 90824.1298,
-      "f2": 10722.698511895238
+      "f1": 49186.5993,
+      "f2": 10878.87631171
     },
     {
-      "f1": 91083.81099999999,
-      "f2": 10670.516496090275
+      "f1": 54150.0868,
+      "f2": 10855.67531171
     },
     {
-      "f1": 98426.707,
-      "f2": 10633.639096090275
+      "f1": 56529.4953,
+      "f2": 10841.99891171
     },
     {
-      "f1": 102658.46699999999,
-      "f2": 10589.213096090276
+      "f1": 59135.762,
+      "f2": 10796.73869591
     },
     {
-      "f1": 110413.10460110777,
-      "f2": 10565.415344568864
+      "f1": 62456.692,
+      "f2": 10794.76279591
     },
     {
-      "f1": 111566.03380110778,
-      "f2": 10563.816796090276
+      "f1": 65106.4168,
+      "f2": 10779.58641171
     },
     {
-      "f1": 114964.8505,
-      "f2": 10529.134696090272
+      "f1": 65370.8952,
+      "f2": 10777.01659591
     },
     {
-      "f1": 117922.80910110778,
-      "f2": 10505.33631321233
+      "f1": 68691.8252,
+      "f2": 10775.04069591
     },
     {
-      "f1": 119196.61049999998,
-      "f2": 10484.708696090276
+      "f1": 70710.418,
+      "f2": 10715.43529591
     },
     {
-      "f1": 126539.50649999999,
-      "f2": 10447.831296090275
+      "f1": 72708.994,
+      "f2": 10690.52699591
     },
     {
-      "f1": 134460.95260110777,
-      "f2": 10400.83191321233
+      "f1": 75853.49810111,
+      "f2": 10626.38589283
     },
     {
-      "f1": 139678.83330110778,
-      "f2": 10378.008996090275
+      "f1": 79111.60220111,
+      "f2": 10617.88859265
     },
     {
-      "f1": 141452.82740110782,
-      "f2": 10370.78451303055
+      "f1": 82088.63130111,
+      "f2": 10606.66379283
     },
     {
-      "f1": 147021.72930110776,
-      "f2": 10341.131596090276
+      "f1": 85419.29260111,
+      "f2": 10585.36409501
     },
     {
-      "f1": 155377.0806011078,
-      "f2": 10341.021367488518
+      "f1": 86451.42380111,
+      "f2": 10555.50336347
     },
     {
-      "f1": 159279.26440110776,
-      "f2": 10333.149946449836
+      "f1": 87428.15410111,
+      "f2": 10545.08249283
     },
     {
-      "f1": 159505.98345807206,
-      "f2": 10331.99920205008
+      "f1": 90686.25820111,
+      "f2": 10536.58519265
     },
     {
-      "f1": 159667.48350110778,
-      "f2": 10308.196696090276
+      "f1": 92391.64160111,
+      "f2": 10521.88149283
     },
     {
-      "f1": 169705.96785807208,
-      "f2": 10297.09770205008
+      "f1": 93673.01860111,
+      "f2": 10506.03659501
     },
     {
-      "f1": 170558.8326580721,
-      "f2": 10275.54760205008
+      "f1": 95977.23350111,
+      "f2": 10485.61306347
     },
     {
-      "f1": 170775.4440011078,
-      "f2": 10249.665767488517
+      "f1": 99526.55160111,
+      "f2": 10464.07119283
     },
     {
-      "f1": 178118.3400011078,
-      "f2": 10212.788367488518
+      "f1": 102784.65570111,
+      "f2": 10455.57389265
     },
     {
-      "f1": 197341.9814011078,
-      "f2": 10207.212002050079
+      "f1": 105761.68480111,
+      "f2": 10444.34909283
     },
     {
-      "f1": 199170.50740110778,
-      "f2": 10145.532895908493
+      "f1": 105771.41610111,
+      "f2": 10425.02529501
     },
     {
-      "f1": 204827.87637064426,
-      "f2": 10136.517557493222
+      "f1": 107551.88950111,
+      "f2": 10404.30966347
     },
     {
-      "f1": 206007.45400110778,
-      "f2": 10112.59799590849
+      "f1": 110211.16210111,
+      "f2": 10401.53219501
     },
     {
-      "f1": 215442.83757064427,
-      "f2": 10098.888357493222
+      "f1": 111101.20760111,
+      "f2": 10382.76779283
     },
     {
-      "f1": 219283.42100110778,
-      "f2": 10097.907095908491
+      "f1": 112666.48230111,
+      "f2": 10354.96389283
     },
     {
-      "f1": 226405.5762706443,
-      "f2": 10050.522325057285
+      "f1": 117346.07210111,
+      "f2": 10343.72189501
     },
     {
-      "f1": 242024.68040110776,
-      "f2": 10038.096550184677
+      "f1": 118911.34680111,
+      "f2": 10315.91799501
     },
     {
-      "f1": 243850.86347064428,
-      "f2": 10013.644925057284
+      "f1": 122183.41200111,
+      "f2": 10307.42069483
     },
     {
-      "f1": 258004.07660110775,
-      "f2": 9976.434755585275
+      "f1": 124090.03300111,
+      "f2": 10299.80526347
     },
     {
-      "f1": 259593.9913706443,
-      "f2": 9975.106531017089
+      "f1": 124241.13830111,
+      "f2": 10273.66049283
     },
     {
-      "f1": 271008.7009011078,
-      "f2": 9963.164701868294
+      "f1": 127499.24240111,
+      "f2": 10265.16319265
     },
     {
-      "f1": 272869.9583706443,
-      "f2": 9960.41563101709
+      "f1": 129204.62580111,
+      "f2": 10250.45949283
     },
     {
-      "f1": 278920.20460110775,
-      "f2": 9939.557355585277
+      "f1": 130486.00280111,
+      "f2": 10234.61459501
     },
     {
-      "f1": 279063.1855706443,
-      "f2": 9916.047785293275
+      "f1": 133758.06800111,
+      "f2": 10226.11729483
     },
     {
-      "f1": 289678.14677064423,
-      "f2": 9878.418585293275
+      "f1": 135449.49030111,
+      "f2": 10211.41359501
     },
     {
-      "f1": 303268.6178713497,
-      "f2": 9852.621558341361
+      "f1": 138237.27680111,
+      "f2": 10207.38086347
     },
     {
-      "f1": 314548.6950713497,
-      "f2": 9822.57415815958
+      "f1": 138721.55550111,
+      "f2": 10202.91629483
     },
     {
-      "f1": 326009.87727134966,
-      "f2": 9792.811012617547
+      "f1": 140779.28180111,
+      "f2": 10169.15609283
     },
     {
-      "f1": 337289.95447134966,
-      "f2": 9762.763612435767
+      "f1": 144037.38590111,
+      "f2": 10160.65879265
     },
     {
-      "f1": 350565.92147134966,
-      "f2": 9748.072712435765
+      "f1": 147014.41500111,
+      "f2": 10147.60599283
     },
     {
-      "f1": 365296.78647134965,
-      "f2": 9724.331012617547
+      "f1": 147763.08650111,
+      "f2": 10137.49056347
     },
     {
-      "f1": 378572.7534713497,
-      "f2": 9709.640112617548
+      "f1": 150296.21150111,
+      "f2": 10121.61289483
     },
     {
-      "f1": 388045.7082713498,
-      "f2": 9677.081612617549
+      "f1": 153259.27950111,
+      "f2": 10108.56009501
     },
     {
-      "f1": 396131.68380110775,
-      "f2": 9665.996931335774
+      "f1": 156531.34470111,
+      "f2": 10100.06279483
     },
     {
-      "f1": 416352.80290110776,
-      "f2": 9665.429031335774
+      "f1": 159852.27470111,
+      "f2": 10098.08689483
     },
     {
-      "f1": 419010.3364713497,
-      "f2": 9652.917617836365
+      "f1": 166535.24650111,
+      "f2": 10088.83569501
     },
     {
-      "f1": 428998.27600110765,
-      "f2": 9609.098731335773
+      "f1": 166686.74987064,
+      "f2": 10071.632077
     },
     {
-      "f1": 449219.3951011078,
-      "f2": 9608.530831335773
+      "f1": 169765.40570111,
+      "f2": 10070.29964929
     },
     {
-      "f1": 465918.0863011078,
-      "f2": 9583.155031335773
+      "f1": 171416.21407064,
+      "f2": 10029.37457482
     },
     {
-      "f1": 488759.9260304575,
-      "f2": 9574.567923327495
+      "f1": 178261.40587064,
+      "f2": 9990.328677
     },
     {
-      "f1": 512026.8670304576,
-      "f2": 9553.850128546312
+      "f1": 185031.89677064,
+      "f2": 9964.799177
     },
     {
-      "f1": 540865.9248011076,
-      "f2": 9537.269925935178
+      "f1": 189207.59877064,
+      "f2": 9943.24537482
     },
     {
-      "f1": 554201.3926011075,
-      "f2": 9522.579025935178
+      "f1": 196144.73707064,
+      "f2": 9906.36797482
     },
     {
-      "f1": 582863.8195011074,
-      "f2": 9505.788126116957
+      "f1": 202893.11617064,
+      "f2": 9897.87067464
     },
     {
-      "f1": 596816.6081011073,
-      "f2": 9491.097226116957
+      "f1": 203431.34777064,
+      "f2": 9867.07914565
     },
     {
-      "f1": 613087.5782011073,
-      "f2": 9461.861531335775
+      "f1": 209310.11247064,
+      "f2": 9831.19964547
     },
     {
-      "f1": 638336.5562011075,
-      "f2": 9454.589631335775
+      "f1": 216646.66367064,
+      "f2": 9806.02644547
     },
     {
-      "f1": 658557.6753011072,
-      "f2": 9454.021731335775
+      "f1": 224712.33977064,
+      "f2": 9786.30204547
     },
     {
-      "f1": 688997.613230457,
-      "f2": 9453.61752854631
+      "f1": 225603.57977064,
+      "f2": 9774.59784547
+    },
+    {
+      "f1": 236904.09137064,
+      "f2": 9753.75689992
+    },
+    {
+      "f1": 239409.14307064,
+      "f2": 9734.51169974
+    },
+    {
+      "f1": 242945.71627064,
+      "f2": 9708.08734547
+    },
+    {
+      "f1": 249475.15217064,
+      "f2": 9679.70724565
+    },
+    {
+      "f1": 254526.95737064,
+      "f2": 9658.54944547
+    },
+    {
+      "f1": 263432.90307064,
+      "f2": 9638.82504547
+    },
+    {
+      "f1": 274744.63357064,
+      "f2": 9619.89669992
+    },
+    {
+      "f1": 278085.53807064,
+      "f2": 9608.19249992
+    },
+    {
+      "f1": 287588.98177064,
+      "f2": 9588.05794547
+    },
+    {
+      "f1": 292598.95267064,
+      "f2": 9559.71944547
+    },
+    {
+      "f1": 296949.18157064,
+      "f2": 9522.84204547
+    },
+    {
+      "f1": 307991.75637064,
+      "f2": 9503.11764547
+    },
+    {
+      "f1": 317844.21887064,
+      "f2": 9485.08304565
+    },
+    {
+      "f1": 325220.83547064,
+      "f2": 9472.96601699
+    },
+    {
+      "f1": 332937.35537064,
+      "f2": 9436.08861699
+    },
+    {
+      "f1": 338290.02557064,
+      "f2": 9409.55671699
+    },
+    {
+      "f1": 341597.49017064,
+      "f2": 9397.04271917
+    },
+    {
+      "f1": 351171.27150644,
+      "f2": 9390.35201899
+    },
+    {
+      "f1": 356142.84762372,
+      "f2": 9362.01351899
+    },
+    {
+      "f1": 360702.44697064,
+      "f2": 9340.43907327
+    },
+    {
+      "f1": 366964.53617064,
+      "f2": 9323.88647345
+    },
+    {
+      "f1": 373921.36007064,
+      "f2": 9302.20297327
+    },
+    {
+      "f1": 382390.80887064,
+      "f2": 9275.81097345
+    },
+    {
+      "f1": 395315.92037064,
+      "f2": 9249.27907345
+    },
+    {
+      "f1": 404853.39337064,
+      "f2": 9237.89427345
+    },
+    {
+      "f1": 408544.47767064,
+      "f2": 9229.55467345
+    },
+    {
+      "f1": 418129.36037064,
+      "f2": 9218.16987345
+    },
+    {
+      "f1": 424151.76227064,
+      "f2": 9209.67257327
+    },
+    {
+      "f1": 444380.31897064,
+      "f2": 9209.10467327
+    },
+    {
+      "f1": 452524.05827064,
+      "f2": 9193.63267327
+    },
+    {
+      "f1": 473469.38707064,
+      "f2": 9193.54967327
+    },
+    {
+      "f1": 474415.06307064,
+      "f2": 9156.67227327
+    },
+    {
+      "f1": 538659.98197064,
+      "f2": 9134.51873636
+    },
+    {
+      "f1": 542351.03367064,
+      "f2": 9097.64133636
+    },
+    {
+      "f1": 556466.29837064,
+      "f2": 9092.96563636
+    },
+    {
+      "f1": 569588.50957727,
+      "f2": 9077.91693636
+    },
+    {
+      "f1": 575406.73312761,
+      "f2": 9076.47673636
+    },
+    {
+      "f1": 592566.91677064,
+      "f2": 9045.32270467
+    },
+    {
+      "f1": 598589.31867064,
+      "f2": 9036.82540449
+    },
+    {
+      "f1": 605842.88377064,
+      "f2": 9025.59830467
+    },
+    {
+      "f1": 611865.28567064,
+      "f2": 9017.10100449
+    },
+    {
+      "f1": 625640.26507064,
+      "f2": 9006.11000989
+    },
+    {
+      "f1": 639802.94747064,
+      "f2": 9001.43430989
+    },
+    {
+      "f1": 661442.29377064,
+      "f2": 8995.86839202
+    },
+    {
+      "f1": 675217.27317064,
+      "f2": 8984.87739742
+    },
+    {
+      "f1": 689098.94532761,
+      "f2": 8983.43719742
+    },
+    {
+      "f1": 705376.20085696,
+      "f2": 8983.05719463
+    },
+    {
+      "f1": 707343.36637064,
+      "f2": 8977.41669742
+    },
+    {
+      "f1": 721506.04877064,
+      "f2": 8972.74099742
+    },
+    {
+      "f1": 732313.19617064,
+      "f2": 8965.73754315
+    },
+    {
+      "f1": 752534.31527064,
+      "f2": 8965.16964315
+    },
+    {
+      "f1": 759411.43047064,
+      "f2": 8964.98084315
+    },
+    {
+      "f1": 770384.76737064,
+      "f2": 8958.27684315
+    },
+    {
+      "f1": 790605.88647064,
+      "f2": 8957.70894315
+    },
+    {
+      "f1": 870375.79427064,
+      "f2": 8957.60994315
     }
   ],
   "geometry_source": "IBGE MT Municípios 2024",

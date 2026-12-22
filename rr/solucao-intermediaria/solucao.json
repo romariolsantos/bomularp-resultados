@@ -1,0 +1,473 @@
+{
+  "selection": {
+    "source": "RR/Piloto com inicialização própria/semente_1000",
+    "seed": 1000,
+    "index": 2,
+    "selection": "Ponto intermediário da fronteira do NSGA-II mostrada no portal",
+    "source_sha256": "f7a65cdc6c7cc1a42a36b443ccb9281e63f1fd0e8a52980b8bdfd1713f846301"
+  },
+  "solution": {
+    "fixed_counts": [
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "allocations": [
+      {
+        "host": 2,
+        "origin": 2,
+        "quantity": 22337
+      },
+      {
+        "host": 11,
+        "origin": 11,
+        "quantity": 1613
+      },
+      {
+        "host": 12,
+        "origin": 12,
+        "quantity": 386
+      },
+      {
+        "host": 12,
+        "origin": 13,
+        "quantity": 388
+      },
+      {
+        "host": 12,
+        "origin": 6,
+        "quantity": 495
+      },
+      {
+        "host": 10,
+        "origin": 10,
+        "quantity": 740
+      }
+    ],
+    "routes": [
+      {
+        "base": 2,
+        "stops": [
+          0,
+          1,
+          8,
+          7,
+          5,
+          4,
+          3,
+          9
+        ],
+        "quantities": {
+          "0": 534,
+          "1": 855,
+          "8": 956,
+          "7": 496,
+          "5": 1122,
+          "4": 1019,
+          "3": 601,
+          "9": 391
+        },
+        "distance": 1078.0785,
+        "time": 91408.0785,
+        "users": 5974,
+        "utilization": 90.16737541429924
+      },
+      {
+        "base": 2,
+        "stops": [
+          14
+        ],
+        "quantities": {
+          "14": 316
+        },
+        "distance": 632.0528,
+        "time": 5462.0528,
+        "users": 316,
+        "utilization": 5.3879150883838385
+      }
+    ],
+    "f1": 19463.116700000002,
+    "f2": 1710.1312999999998
+  },
+  "audit": {
+    "valid": true,
+    "errors": [],
+    "f1": 19463.116700000002,
+    "f2": 1710.1313,
+    "total_covered": 32249,
+    "fixed_equipment": 8,
+    "mobile_equipment": 2,
+    "mobile_times": [
+      91408.0785,
+      5462.0528
+    ]
+  },
+  "parameters": {
+    "cap": 6758,
+    "access": 60.0,
+    "max_leg": 180.0,
+    "annual_time": 101376.0,
+    "exam_time": 15.0,
+    "setup_time": 90.0,
+    "speed": 1.0
+  },
+  "municipalities": [
+    {
+      "id": 0,
+      "code": "1400027",
+      "name": "Amajari",
+      "demand": 534,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 534,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.416492,
+      "latitude": 3.655025
+    },
+    {
+      "id": 1,
+      "code": "1400050",
+      "name": "Alto Alegre",
+      "demand": 855,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 855,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.31085,
+      "latitude": 2.99205
+    },
+    {
+      "id": 2,
+      "code": "1400100",
+      "name": "Boa Vista",
+      "demand": 22337,
+      "fixed_units": 5,
+      "fixed_local": 22337,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -60.672461,
+      "latitude": 2.820725
+    },
+    {
+      "id": 3,
+      "code": "1400159",
+      "name": "Bonfim",
+      "demand": 601,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 601,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -59.831942,
+      "latitude": 3.357989
+    },
+    {
+      "id": 4,
+      "code": "1400175",
+      "name": "Cantá",
+      "demand": 1019,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1019,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -60.601019,
+      "latitude": 2.610225
+    },
+    {
+      "id": 5,
+      "code": "1400209",
+      "name": "Caracaraí",
+      "demand": 1122,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 1122,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.125469,
+      "latitude": 1.826888
+    },
+    {
+      "id": 6,
+      "code": "1400233",
+      "name": "Caroebe",
+      "demand": 495,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 495,
+      "mobile": 0,
+      "travellers": 495,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 26.195700000000002,
+      "max_travel_km": 26.195700000000002,
+      "mean_all_km": 26.195700000000002,
+      "contribution": 12966.871500000001,
+      "destinations": [
+        {
+          "host": 12,
+          "name": "São João da Baliza",
+          "users": 495,
+          "distance": 26.195700000000002
+        }
+      ],
+      "longitude": -59.698139,
+      "latitude": 0.876283
+    },
+    {
+      "id": 7,
+      "code": "1400282",
+      "name": "Iracema",
+      "demand": 496,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 496,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.055075,
+      "latitude": 2.164461
+    },
+    {
+      "id": 8,
+      "code": "1400308",
+      "name": "Mucajaí",
+      "demand": 956,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 956,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -60.917519,
+      "latitude": 2.443564
+    },
+    {
+      "id": 9,
+      "code": "1400407",
+      "name": "Normandia",
+      "demand": 391,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 391,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -59.631867,
+      "latitude": 3.880494
+    },
+    {
+      "id": 10,
+      "code": "1400456",
+      "name": "Pacaraima",
+      "demand": 740,
+      "fixed_units": 1,
+      "fixed_local": 740,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -61.139194,
+      "latitude": 4.483206
+    },
+    {
+      "id": 11,
+      "code": "1400472",
+      "name": "Rorainópolis",
+      "demand": 1613,
+      "fixed_units": 1,
+      "fixed_local": 1613,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -60.424772,
+      "latitude": 0.947647
+    },
+    {
+      "id": 12,
+      "code": "1400506",
+      "name": "São João da Baliza",
+      "demand": 386,
+      "fixed_units": 1,
+      "fixed_local": 386,
+      "fixed_external": 0,
+      "mobile": 0,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -59.914111,
+      "latitude": 0.948351
+    },
+    {
+      "id": 13,
+      "code": "1400605",
+      "name": "São Luiz",
+      "demand": 388,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 388,
+      "mobile": 0,
+      "travellers": 388,
+      "travellers_pct": 100.0,
+      "mean_travel_km": 16.742900000000002,
+      "max_travel_km": 16.742900000000002,
+      "mean_all_km": 16.742900000000002,
+      "contribution": 6496.245200000001,
+      "destinations": [
+        {
+          "host": 12,
+          "name": "São João da Baliza",
+          "users": 388,
+          "distance": 16.742900000000002
+        }
+      ],
+      "longitude": -60.044628,
+      "latitude": 1.016578
+    },
+    {
+      "id": 14,
+      "code": "1400704",
+      "name": "Uiramutã",
+      "demand": 316,
+      "fixed_units": 0,
+      "fixed_local": 0,
+      "fixed_external": 0,
+      "mobile": 316,
+      "travellers": 0,
+      "travellers_pct": 0.0,
+      "mean_travel_km": 0,
+      "max_travel_km": 0,
+      "mean_all_km": 0.0,
+      "contribution": 0,
+      "destinations": [],
+      "longitude": -60.162602,
+      "latitude": 4.5952
+    }
+  ],
+  "total_demand": 32249,
+  "existing": 5,
+  "additional": 5,
+  "fixed_units": 8,
+  "mobile_units": 2,
+  "travellers": 883,
+  "local_users": 25076,
+  "mobile_users": 6290,
+  "travelling_municipalities": 2,
+  "average_travel_km": 22.042034767836924,
+  "max_travel_km": 26.195700000000002,
+  "fixed_capacity": 54064,
+  "fixed_served": 25959,
+  "fixed_loads": [
+    0,
+    0,
+    22337,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    740,
+    1613,
+    1269,
+    0,
+    0
+  ],
+  "front": [
+    {
+      "f1": 0.0,
+      "f2": 2020.02531653
+    },
+    {
+      "f1": 19463.1167,
+      "f2": 1710.1313
+    },
+    {
+      "f1": 47339.02925694,
+      "f2": 1660.9709
+    }
+  ],
+  "geometry_source": "IBGE RR Municípios 2024",
+  "choropleth_semantics": "Cor atribuída ao município de residência das usuárias"
+}

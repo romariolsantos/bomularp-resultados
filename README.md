@@ -92,3 +92,9 @@ Para atualizar esse estudo a partir da análise local: `python3 analises/CE_prop
 O [tour guiado de Roraima](rr/demonstracao-metodo/index.html?tour=1#populacao) passa por sete etapas e permite comparar seis registros da fronteira da execução original. A página completa também está disponível pelo cartão de Roraima.
 
 A [solução intermediária de ES](es/solucao-intermediaria/index.html) vem da semente 1011 da campanha com inicialização própria. A página detalha o atendimento municipal, as rotas e a capacidade fixa e inclui o mapa de deslocamento por município de residência. A configuração foi auditada quanto à factibilidade.
+
+## Comparação por método
+
+A página inicial leva às comparações de BA, CE, ES, MT, RO, TO e RR. Cada gráfico usa as séries disponíveis do artigo, do NSGA-II da campanha mais recente selecionada e do modelo integrado, com um destaque para a solução intermediária auditada. As páginas indicam quando uma série está indisponível. O sequencial da BA fica fora da série do exato integrado. RR usa o piloto local da semente 1000.
+
+Os arquivos `pareto_portal.json` identificam as séries exibidas. Os conjuntos históricos e os materiais originais permanecem disponíveis no repositório para reprodução. Os pontos do modelo exato são uma referência conhecida e podem incluir incumbentes com prova pendente, conforme indicado em cada relatório.

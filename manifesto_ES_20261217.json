@@ -10,7 +10,7 @@
     "es/inicializacao-propria/snapshot.json": "8f5550fdac90fff3c539607824d91f388e28f8f5f48379791e1ab66816e4d530",
     "es/inicializacao-propria/fronteiras.json": "94d6d51fd69dbc013f2a814d6e7bcd208194c2ef069a334231e63dfc5e2b8176",
     "es/inicializacao-propria/pareto_ES_detalhe.pdf": "65d92f161779187c5b2e4d82c3acb858c4cc962ed32bf72f02587374bc29737b",
-    "es/inicializacao-propria/index.html": "9e44f747607109f0c79e54b315defcbe024a7f3c8b579b6d5ae1736114184bb5",
+    "es/inicializacao-propria/index.html": "349b67214422d5860245405497a3fabc19fa465f4fdbd7af51747582cc0f24dc",
     "es/inicializacao-propria/recuperacao_e_candidatos.json": "827531499dc4cb9f60c7b93abd944118e68f49e97366b01b45cdcf8a3d2f2256",
     "es/inicializacao-propria/pareto_ES.pdf": "f8656531bdd3dc6a91dd0a2ec236ebb01e75c734574937a45c5600a467a963ce",
     "es/inicializacao-propria/relatorio_ES.zip": "d246ec3b195e01979e2ab2579e72dfede043b937117024c26f61d415fa59ffda",
@@ -28,12 +28,12 @@
     "es/inicializacao-propria/estilo.css": "6cb7d1804108d9327224198da0cd8729905269ee38e8f1de483db800fd60ecdb",
     "es/solucao-intermediaria/deslocamento_municipal.csv": "3eb7729fd8b0136f2bf902579917f47a511e0d9a462357d2f7bbf249eb79f95e",
     "es/solucao-intermediaria/deslocamento_municipal.png": "f65bd2a95907722b628e0c0ea3d59652ffaa9223242279c66c56724c37406eb5",
-    "es/solucao-intermediaria/index.html": "f15d408f015323d0af289f1547c8016bc855fc6616f1b591f6d0cc174f9907cb",
+    "es/solucao-intermediaria/index.html": "c3ddb407865f7abda93d6ef11d605a81abaac6de36eda8ab12eebf091102e754",
     "es/solucao-intermediaria/mapas_atendimento.png": "a6dea00e4035cbd27bdd375eaa57bb50b901db12469f45ebdd87fb1088bb327d",
     "es/solucao-intermediaria/municipios.geojson": "4a37a1b5c65d179708b024f69214cd4a4406c2c4e6b7fcfb56facc0a0d675bc0",
-    "es/solucao-intermediaria/pareto_selecao.png": "66e014caa48b8461df2331c5ac286f3939932e4926c4041f37d24eae48ad247d",
+    "es/solucao-intermediaria/pareto_selecao.png": "8654b25410b12e7cf5d78716d419ec080833f374595d84a6837aa229c21e7c23",
     "es/solucao-intermediaria/quantidade_distancia.png": "fcf61eeab90e644f5fae7a0dac261ef715d8344379c854d319b659b15a88813a",
-    "es/solucao-intermediaria/solucao.json": "e8dfc060ce20a800c9cd3e0fb6184156fd39afb463e606e8ee116cd11d85e35f"
+    "es/solucao-intermediaria/solucao.json": "e47db0d420e25f41a7a9abab3aeb408aea1fb43e05bfd8c97bdaa0cb8d61f29d"
   },
   "solucao_intermediaria": "es/solucao-intermediaria/index.html"
 }
